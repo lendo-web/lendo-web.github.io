@@ -7,9 +7,9 @@
 <title>Навесы и металлоконструкции · Аксайский район</title>
 <meta name="description" content="Навесы для дома и машины, металлоконструкции. Замер, проект, изготовление в своём цеху и монтаж. Аксайский район, Ростов и область.">
 <meta name="theme-color" content="#ece7df">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; font-src 'self'; form-action 'self'; base-uri 'self'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="stylesheet" href="fonts/fonts.css">
 <style>
 :root{
   --bg:#ece7df; --paper:#f4f0ea; --ink:#1b1c1a; --muted:#6b675f; --line:rgba(27,28,26,.16);
@@ -181,6 +181,11 @@ form{display:grid;gap:26px;padding-top:12px}
 footer{background:var(--dark-2);color:#8d877d;font-size:13px;border-top:1px solid rgba(235,229,219,.1)}
 footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;padding-top:28px;padding-bottom:28px}
 footer a{color:#cfc8bc}
+.cookie{position:fixed;left:20px;bottom:20px;z-index:50;max-width:420px;background:var(--paper);border:1px solid var(--line);box-shadow:0 18px 40px rgba(27,28,26,.14);padding:18px 20px;display:flex;gap:16px;align-items:center;font-size:13px;line-height:1.5;transform:translateY(130%);transition:transform .6s var(--ease)}
+.cookie.on{transform:none}
+.cookie a{text-decoration:underline}
+.cookie button{flex:none;height:40px;padding:0 18px;background:var(--ink);color:var(--paper);border:0;cursor:pointer;font-weight:600}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 
 /* появление при прокрутке */
 .rv{opacity:0;transform:translateY(24px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
@@ -204,6 +209,7 @@ footer a{color:#cfc8bc}
 }
 @media (max-width:600px){
   :root{--pad:20px}
+  .cookie{left:12px;right:12px;bottom:12px;max-width:none}
   .head .wrap{height:68px}
   .hero{padding:32px 0 56px}.hero h1{margin-top:20px}
   .hero-meta{gap:24px}.hero-meta b{font-size:26px}
@@ -377,10 +383,11 @@ footer a{color:#cfc8bc}
         </div>
       </div>
       <form class="rv" onsubmit="return false">
+        <label class="hp" aria-hidden="true">Сайт<input name="website" tabindex="-1" autocomplete="off"></label>
         <label class="field"><span>Имя</span><input name="name" autocomplete="name"></label>
         <label class="field"><span>Телефон</span><input name="phone" type="tel" autocomplete="tel" required></label>
         <label class="field"><span>Что нужно</span><select name="what"><option>Навес для машины</option><option>Навес у дома</option><option>Терраса и двор</option><option>Металлоконструкция</option></select></label>
-        <label class="agree"><input type="checkbox" required>Согласен на обработку персональных данных</label>
+        <label class="agree"><input type="checkbox" required>Согласен на обработку персональных данных по <a href="privacy.html" style="text-decoration:underline">политике</a></label>
         <button class="btn" type="submit">Получить расчёт <span class="arr">→</span></button>
       </form>
     </div>
@@ -390,9 +397,10 @@ footer a{color:#cfc8bc}
 <footer>
   <div class="wrap">
     <span>Ваше название · навесы и металлоконструкции · Аксайский район</span>
-    <span><a href="#">Политика обработки данных</a> · <a href="#">Реквизиты</a></span>
+    <span><a href="privacy.html">Политика обработки данных</a> · <a href="#">Реквизиты</a></span>
   </div>
 </footer>
+<div class="cookie" id="cookie" role="region" aria-label="Cookie"><span>Сайт использует cookie для статистики посещений. Подробнее в <a href="privacy.html">политике</a>.</span><button id="cookieOk">Понятно</button></div>
 
 <script>
 // слайдер
@@ -430,6 +438,10 @@ if('IntersectionObserver' in window){
   const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
   document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 }else document.querySelectorAll('.rv').forEach(el=>el.classList.add('in'));
+// плашка cookie: один раз
+const ck=document.getElementById('cookie');let seen=null;try{seen=localStorage.getItem('ck')}catch(e){}
+if(!seen)setTimeout(()=>ck.classList.add('on'),1500);
+document.getElementById('cookieOk').onclick=()=>{ck.classList.remove('on');try{localStorage.setItem('ck','1')}catch(e){}};
 </script>
 </body>
 </html>
