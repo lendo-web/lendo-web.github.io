@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="robots" content="noindex,nofollow">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Юг Мастер Ковки · ковка, навесы, трубогиб · Ставрополь</title>
-<meta name="description" content="Кованые балконы, козырьки, ворота и перила. Навесы, мангалы и услуги трубогиба. Делаем на своём станке под ваши размеры.">
+<title>Юг Мастер Ковки · ковка, заборы, объекты · Ставрополь</title>
+<meta name="description" content="Кованые балконы и козырьки, навесы, заборы и ворота. Проектируем металлические объекты: павильоны и каркасы. Своя мастерская, свой станок и трубогиб.">
 <meta name="theme-color" content="#ece7df">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; font-src 'self'; form-action 'self'; base-uri 'self'; object-src 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -224,26 +224,46 @@ footer a{color:#cfc8bc}
   .steps{grid-template-columns:1fr}
   .stage-bar{left:16px;right:16px;bottom:16px;gap:12px}.stage-cap{display:none}
 }
+.objects{padding:130px 0;background:var(--bg)}
+.objects .wrap{display:grid;grid-template-columns:.95fr 1.05fr;gap:80px;align-items:center}
+.objects h2{font-size:clamp(40px,4.4vw,64px);margin-top:20px}
+.objects .txt{color:var(--muted);margin-top:24px;max-width:46ch;font-size:17px}
+.objects ol{list-style:none;margin-top:36px;border-top:1px solid var(--line)}
+.objects li{padding:18px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:48px 1fr;gap:8px}
+.objects li em{font-style:normal;color:var(--bronze);font-size:13px;font-weight:600;padding-top:3px}
+.objects li b{display:block;font-weight:600}.objects li span{color:var(--muted);font-size:15px}
+.objects .btn{margin-top:40px}
+.obj-img{aspect-ratio:4/5;overflow:hidden;border-radius:2px}
+.obj-img img,.works figure img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease)}
+.obj-img:hover img,.works figure:hover img{transform:scale(1.03)}
+.works{padding:130px 0;background:var(--paper)}
+.works h2{font-size:clamp(40px,4.6vw,68px);margin-top:20px;max-width:16ch}
+.works .grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:300px;gap:14px;margin-top:56px}
+.works figure{overflow:hidden;border-radius:2px}
+.works figure.tall{grid-row:span 2}.works figure.wide{grid-column:span 2}
+@media(max-width:1000px){.objects .wrap{grid-template-columns:1fr;gap:48px}.works .grid{grid-template-columns:repeat(2,1fr);grid-auto-rows:220px}}
+@media(max-width:600px){.objects,.works{padding:88px 0}.works .grid{grid-auto-rows:170px;gap:8px}}
 </style>
 </head>
 <body>
 
 <header class="head" id="head">
   <div class="wrap">
-    <a href="#top" class="logo"><span class="logo-mark">Ю</span><span>ЮГ МАСТЕР КОВКИ<small>ковка, навесы, трубогиб</small></span></a>
+    <a href="#top" class="logo"><span class="logo-mark">Ю</span><span>ЮГ МАСТЕР КОВКИ<small>ковка, заборы, объекты</small></span></a>
     <ul class="nav">
       <li><a href="#dirs">Изделия <i class="caret"></i></a>
         <div class="drop">
           <a href="#dirs">Балконы и козырьки <span>→</span></a>
-          <a href="#dirs">Навесы <span>→</span></a>
-          <a href="#dirs">Ворота и перила <span>→</span></a>
+          <a href="#zakaz">Навесы <span>→</span></a>
+          <a href="#metal">Заборы и ворота <span>→</span></a>
           </div></li>
-      <li><a href="#metal">Трубогиб <i class="caret"></i></a>
+      <li><a href="#objects">Объекты <i class="caret"></i></a>
         <div class="drop">
-          <a href="#metal">Арки для навесов <span>→</span></a>
-          <a href="#metal">Дуги для козырьков <span>→</span></a>
-          <a href="#metal">Гибка по чертежу <span>→</span></a>
+          <a href="#objects">Павильоны <span>→</span></a>
+          <a href="#objects">Металлокаркасы <span>→</span></a>
+          <a href="#zakaz">Трубогиб <span>→</span></a>
           </div></li>
+      <li><a href="#works">Работы</a></li>
       <li><a href="#steps">Как работаем</a></li>
       <li><a href="#order">Контакты</a></li>
     </ul>
@@ -258,11 +278,12 @@ footer a{color:#cfc8bc}
     <button class="close" data-close aria-label="Закрыть меню">✕</button>
     <nav>
       <a href="#dirs" data-close><em>01</em>Изделия</a>
-      <a href="#metal" data-close><em>02</em>Трубогиб</a>
-      <a href="#steps" data-close><em>03</em>Как работаем</a>
-      <a href="#order" data-close><em>04</em>Расчёт стоимости</a>
+      <a href="#objects" data-close><em>02</em>Объекты</a>
+      <a href="#works" data-close><em>03</em>Наши работы</a>
+      <a href="#steps" data-close><em>04</em>Как работаем</a>
+      <a href="#order" data-close><em>05</em>Расчёт стоимости</a>
     </nav>
-    <div class="side-foot">Ставрополь<br>Ковка, навесы и трубогиб<br><a href="tel:+79283255050">+7 928 325-50-50</a></div>
+    <div class="side-foot">Ставрополь<br>Ковка, заборы, проектирование объектов<br><a href="tel:+79283255050">+7 928 325-50-50</a></div>
   </aside>
 </div>
 
@@ -272,8 +293,8 @@ footer a{color:#cfc8bc}
       <div class="hero-copy">
         <div>
           <p class="eyebrow" data-enter>Ставрополь · своя мастерская</p>
-          <h1 class="serif" data-enter="2">Ковка и навесы <i>для вашего дома</i></h1>
-          <p class="lead" data-enter="3">Кованые балконы, козырьки, ворота и перила. Навесы, мангалы и услуги трубогиба. Делаем на своём станке под ваши размеры.</p>
+          <h1 class="serif" data-enter="2">Ковка и металл <i>для дома и бизнеса</i></h1>
+          <p class="lead" data-enter="3">Кованые балконы и козырьки, навесы, заборы и ворота. Проектируем металлические объекты: павильоны и каркасы. Своя мастерская, свой станок и трубогиб.</p>
           <div class="cta" data-enter="3">
             <a class="btn btn-dark" href="#order">Рассчитать заказ <span class="arr">→</span></a>
             <a class="btn btn-ghost" href="#dirs">Что делаем</a>
@@ -281,7 +302,7 @@ footer a{color:#cfc8bc}
         </div>
         <div class="hero-meta" data-enter="3">
           <div><b>Ковка</b><span>на своём станке</span></div>
-          <div><b>Трубогиб</b><span>гнём трубу и профиль</span></div>
+          <div><b>Проектирование</b><span>объектов</span></div>
           <div><b>Акция</b><span>мангал к навесу</span></div>
           </div>
       </div>
@@ -289,8 +310,8 @@ footer a{color:#cfc8bc}
         <div class="progress" id="prog"></div>
         <div class="slide on"><img class="photo" src="img/s1.jpg" alt="Кованый балкон и козырёк"></div>
         <div class="slide"><img class="photo" src="img/s2.jpg" alt="Навес над двором"></div>
-        <div class="slide"><img class="photo" src="img/s3.jpg" alt="Ворота с ковкой"></div>
-        <div class="slide"><img class="photo" src="img/s4.jpg" alt="Перила для крыльца"></div>
+        <div class="slide"><img class="photo" src="img/s3.jpg" alt="Забор и откатные ворота"></div>
+        <div class="slide"><img class="photo" src="img/s4.jpg" alt="Павильон шиномонтажа"></div>
         <div class="stage-bar">
           <span class="stage-cap" id="cap">Кованый балкон и козырёк</span>
           <span class="count"><span id="cur">01</span> <s>/ 04</s></span>
@@ -317,8 +338,8 @@ footer a{color:#cfc8bc}
       <div class="dir-list">
         <a class="dir rv" href="#zakaz" data-img="img/s1.jpg"><span class="n">01</span><img class="thumb photo" src="img/s1.jpg" alt=""><h3>Балконы и козырьки</h3><p>Кованые ограждения балконов и козырьки над входом.</p><span class="go">→</span></a>
         <a class="dir rv" href="#zakaz" data-img="img/s2.jpg"><span class="n">02</span><img class="thumb photo" src="img/s2.jpg" alt=""><h3>Навесы</h3><p>Над двором, машиной и зоной отдыха. Мангал в подарок.</p><span class="go">→</span></a>
-        <a class="dir rv" href="#zakaz" data-img="img/s3.jpg"><span class="n">03</span><img class="thumb photo" src="img/s3.jpg" alt=""><h3>Ворота с ковкой</h3><p>Распашные и откатные ворота, калитки.</p><span class="go">→</span></a>
-        <a class="dir rv" href="#metal" data-img="img/s4.jpg"><span class="n">04</span><img class="thumb photo" src="img/s4.jpg" alt=""><h3>Перила и ограждения</h3><p>Для крыльца, лестниц и вдоль дома.</p><span class="go">→</span></a>
+        <a class="dir rv" href="#metal" data-img="img/s3.jpg"><span class="n">03</span><img class="thumb photo" src="img/s3.jpg" alt=""><h3>Заборы и ворота</h3><p>Заборы из профлиста, откатные и распашные ворота, калитки.</p><span class="go">→</span></a>
+        <a class="dir rv" href="#objects" data-img="img/s4.jpg"><span class="n">04</span><img class="thumb photo" src="img/s4.jpg" alt=""><h3>Проектирование объектов</h3><p>Павильоны, торговые точки и металлокаркасы по вашему заданию.</p><span class="go">→</span></a>
         </div>
     </div>
     <div class="peek" id="peek"><img src="img/p3.jpg" alt=""></div>
@@ -333,7 +354,7 @@ footer a{color:#cfc8bc}
       <div class="rv">
         <p class="eyebrow">Ковка</p>
         <h2 class="serif">Ассортимент ковки <i>со своего станка</i></h2>
-        <p class="txt">Кованые элементы делаем сами: завитки, пики, узоры. Из них собираем балконы, перила, ворота, мангалы и садовую мебель.</p>
+        <p class="txt">Кованые элементы делаем сами: завитки, пики, узоры. Из них собираем балконы, перила, мангалы и садовую мебель. Трубу для арок гнём на своём трубогибе.</p>
         <div class="points">
           <div><em>01</em><p><strong>Свой станок</strong><span>Кованые элементы делаем сами</span></p></div>
           <div><em>02</em><p><strong>Узор под вас</strong><span>Подбираем рисунок под дом и ворота</span></p></div>
@@ -344,17 +365,50 @@ footer a{color:#cfc8bc}
   </section>
 
   <section class="metal" id="metal">
-    <div class="metal-img"><img class="photo" src="img/s7.jpg" alt="Услуги трубогиба" loading="lazy"></div>
+    <div class="metal-img"><img class="photo" src="img/s7.jpg" alt="Заборы и ворота" loading="lazy"></div>
     <div class="metal-copy rv">
-      <p class="eyebrow">Трубогиб</p>
-      <h2 class="serif">Услуги трубогиба <i>под ваши размеры</i></h2>
-      <p>Гнём профильную трубу для арочных навесов, козырьков и каркасов. Размеры и радиус под ваш проект.</p>
+      <p class="eyebrow">Заборы и ворота</p>
+      <h2 class="serif">Заборы и ворота <i>по вашим размерам</i></h2>
+      <p>Заборы из профлиста по всей длине участка, откатные и распашные ворота, калитки. Варим в своём цехе, красим и устанавливаем.</p>
       <ul>
-        <li>Арки для навесов <span>01</span></li>
-        <li>Дуги для козырьков <span>02</span></li>
-        <li>Гибка по вашему чертежу <span>03</span></li>
+        <li>Заборы из профлиста <span>01</span></li>
+        <li>Откатные и распашные ворота <span>02</span></li>
+        <li>Калитки и ковка на воротах <span>03</span></li>
         </ul>
-      <a class="btn" href="#order">Узнать цену гибки <span class="arr">→</span></a>
+      <a class="btn" href="#order">Рассчитать забор <span class="arr">→</span></a>
+    </div>
+  </section>
+
+  <section class="objects" id="objects">
+    <div class="wrap">
+      <div class="obj-img rv"><img class="photo" src="img/s4.jpg" alt="Павильон шиномонтажа" loading="lazy"></div>
+      <div class="rv">
+        <p class="eyebrow">Для бизнеса</p>
+        <h2 class="serif">Проектирование <i>объектов</i></h2>
+        <p class="txt">Проектируем и строим металлические объекты: павильоны, торговые точки, каркасы и навесы для бизнеса. Пример на фото: павильон шиномонтажа.</p>
+        <ol>
+          <li><em>01</em><p><b>Проект</b><span>Размеры, каркас и материалы под ваш участок и задачу</span></p></li>
+          <li><em>02</em><p><b>Изготовление</b><span>Варим каркас в своём цехе, гнём трубу на трубогибе</span></p></li>
+          <li><em>03</em><p><b>Монтаж</b><span>Ставим объект на месте и сдаём готовым к работе</span></p></li>
+        </ol>
+        <a class="btn" href="#order">Обсудить объект <span class="arr">→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="works" id="works">
+    <div class="wrap">
+      <p class="eyebrow rv">Наши работы</p>
+      <h2 class="serif rv">Сделали <i>в Ставрополе</i></h2>
+      <div class="grid">
+        <figure class="tall rv"><img class="photo" src="img/w10.jpg" alt="Забор из профлиста" loading="lazy"></figure>
+        <figure class="wide rv"><img class="photo" src="img/s1.jpg" alt="Кованый балкон и козырёк" loading="lazy"></figure>
+        <figure class="tall rv"><img class="photo" src="img/w4.jpg" alt="Перила у крыльца" loading="lazy"></figure>
+        <figure class="rv"><img class="photo" src="img/w11.jpg" alt="Ограждение с ковкой" loading="lazy"></figure>
+        <figure class="rv"><img class="photo" src="img/w13.jpg" alt="Кованая скамейка" loading="lazy"></figure>
+        <figure class="wide rv"><img class="photo" src="img/w12.jpg" alt="Откатные ворота" loading="lazy"></figure>
+        <figure class="wide rv"><img class="photo" src="img/w3.jpg" alt="Кованая арка" loading="lazy"></figure>
+      </div>
     </div>
   </section>
 
@@ -386,7 +440,7 @@ footer a{color:#cfc8bc}
         <label class="hp" aria-hidden="true">Сайт<input name="website" tabindex="-1" autocomplete="off"></label>
         <label class="field"><span>Имя</span><input name="name" autocomplete="name"></label>
         <label class="field"><span>Телефон</span><input name="phone" type="tel" autocomplete="tel" required></label>
-        <label class="field"><span>Что нужно</span><select name="what"><option>Навес</option><option>Балкон или козырёк</option><option>Ворота</option><option>Перила</option><option>Трубогиб</option><option>Другое</option></select></label>
+        <label class="field"><span>Что нужно</span><select name="what"><option>Навес</option><option>Балкон или козырёк</option><option>Забор или ворота</option><option>Перила</option><option>Проектирование объекта</option><option>Трубогиб</option></select></label>
         <label class="agree"><input type="checkbox" required>Согласен на обработку персональных данных по <a href="#" style="text-decoration:underline">политике</a></label>
         <button class="btn" type="submit">Получить расчёт <span class="arr">→</span></button>
       </form>
@@ -396,14 +450,14 @@ footer a{color:#cfc8bc}
 
 <footer>
   <div class="wrap">
-    <span>Юг Мастер Ковки · ковка, навесы, трубогиб · Ставрополь</span>
+    <span>Юг Мастер Ковки · ковка, заборы, объекты · Ставрополь</span>
     <span><a href="#">Политика обработки данных</a> · <a href="#">Реквизиты</a></span>
   </div>
 </footer>
 
 <script>
 // слайдер
-const slides=[...document.querySelectorAll('.slide')],caps=["Кованый балкон и козырёк", "Навес над двором", "Ворота с ковкой", "Перила для крыльца"];
+const slides=[...document.querySelectorAll('.slide')],caps=["Кованый балкон и козырёк", "Навес над двором", "Забор и откатные ворота", "Павильон шиномонтажа"];
 const cur=document.getElementById('cur'),cap=document.getElementById('cap'),prog=document.getElementById('prog');
 let i=0,timer;
 function go(n){
