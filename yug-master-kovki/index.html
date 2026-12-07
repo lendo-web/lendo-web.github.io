@@ -238,10 +238,10 @@ footer a{color:#cfc8bc}
 .obj-img:hover img,.works figure:hover img{transform:scale(1.03)}
 .works{padding:130px 0;background:var(--paper)}
 .works h2{font-size:clamp(40px,4.6vw,68px);margin-top:20px;max-width:16ch}
-.works .grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:300px;gap:14px;margin-top:56px}
+.works .grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:300px;gap:14px;margin-top:56px;grid-auto-flow:dense}
 .works figure{overflow:hidden;border-radius:2px}
 .works figure.tall{grid-row:span 2}.works figure.wide{grid-column:span 2}
-@media(max-width:1000px){.objects .wrap{grid-template-columns:1fr;gap:48px}.works .grid{grid-template-columns:repeat(2,1fr);grid-auto-rows:220px}}
+@media(max-width:1000px){.objects .wrap{grid-template-columns:1fr;gap:48px}.works .grid{grid-template-columns:repeat(2,1fr);grid-auto-rows:220px}.works figure.wide{grid-column:auto}}
 @media(max-width:600px){.objects,.works{padding:88px 0}.works .grid{grid-auto-rows:170px;gap:8px}}
 </style>
 </head>
@@ -301,8 +301,8 @@ footer a{color:#cfc8bc}
           </div>
         </div>
         <div class="hero-meta" data-enter="3">
-          <div><b>Ковка</b><span>на своём станке</span></div>
-          <div><b>Проектирование</b><span>объектов</span></div>
+          <div><b>Ковка</b><span>свой станок</span></div>
+          <div><b>Объекты</b><span>проектируем</span></div>
           <div><b>Акция</b><span>мангал к навесу</span></div>
           </div>
       </div>
