@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex">
+  <!--
+    ОБЩИЙ КАРКАС ВСЕХ СТРАНИЦ САЙТА StroyMetallDon
+    Здесь: шапка, меню, боковая панель, мобильное меню, подвал, окно «Заказать звонок», плашка cookie.
+    Содержимое конкретной страницы подставляется на место $content.
+    Не править готовые страницы в папке dist/: они перезаписываются. Править здесь и запускать: python3 build.py
+  -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Забор из габионов: цена и расчёт | StroyMetallDon</title>
+  <meta name="description" content="Забор из габионов под ключ в Ростове и области. Рассчитайте стоимость онлайн.">
+  <!-- Защита: скрипты, стили и шрифты только с нашего домена -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; frame-src https://yandex.ru; form-action 'self'">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+</head>
+<body>
+
+<!-- Шапка сайта -->
+<header class="header" id="header">
+  <div class="container header__inner">
+
+    <!-- Логотип: ведёт на главную -->
+    <a class="logo" href="../../">StroyMetallDon</a>
+
+    <!-- Город -->
+    <span class="header__city">Ростов-на-Дону и область</span>
+
+    <!-- Главное меню (на компьютере). Пункты собираются из data/catalog.json -->
+    <nav class="menu" aria-label="Главное меню">
+      <ul class="menu__list">
+        <li class="menu__item menu__item--dropdown">
+          <a class="menu__link" href="../../navesy/">Навесы</a>
+          <!-- Выпадающее меню: типы направления «Навесы» -->
+          <ul class="menu__dropdown">
+            <li><a href="../../navesy/arochnye/">Арочные</a></li>
+            <li><a href="../../navesy/odnoskatnye/">Односкатные</a></li>
+            <li><a href="../../navesy/dvuskatnye/">Двускатные</a></li>
+            <li><a href="../../navesy/valmovye/">Вальмовые</a></li>
+            <li><a href="../../navesy/s-kovkoy/">С ковкой</a></li>
+          </ul>
+        </li>
+        <li class="menu__item menu__item--dropdown">
+          <a class="menu__link" href="../../zabory/">Заборы</a>
+          <!-- Выпадающее меню: типы направления «Заборы» -->
+          <ul class="menu__dropdown">
+            <li><a href="../../zabory/iz-proflista/">Из профлиста</a></li>
+            <li><a href="../../zabory/iz-metallosaydinga/">Из металлосайдинга</a></li>
+            <li><a href="../../zabory/metallicheskiy-shtaketnik/">Металлический штакетник</a></li>
+            <li><a href="../../zabory/derevyannyy-shtaketnik/">Деревянный штакетник</a></li>
+            <li><a href="../../zabory/iz-gabionov/">Из габионов</a></li>
+            <li><a href="../../zabory/kovanye/">Кованые</a></li>
+            <li><a href="../../zabory/kirpichnye/">Кирпичные</a></li>
+          </ul>
+        </li>
+        <li class="menu__item"><a class="menu__link" href="../../raboty/">Наши работы</a></li>
+        <li class="menu__item"><a class="menu__link" href="../../kontakty/">Контакты</a></li>
+      </ul>
+    </nav>
+
+    <!-- Телефон и мессенджеры -->
+    <div class="header__contacts">
+      <a class="header__phone" href="tel:+79518368085">+7 951 836-80-85</a>
+      <a class="header__messenger" href="https://wa.me/79518368085" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+
+    <!-- Кнопка «Заказать звонок»: открывает окно с формой (окно ниже) -->
+    <button class="button header__callback" type="button" data-open-callback>Заказать звонок</button>
+
+    <!-- Бургер: открывает мобильное меню, виден только на телефоне -->
+    <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-menu" data-open-mobile-menu>
+      <span></span>
+    </button>
+  </div>
+</header>
+
+
+<!-- Мобильное меню (выезжает сбоку) -->
+<div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+  <div class="mobile-menu__overlay" data-close-mobile-menu></div>
+  <aside class="mobile-menu__panel">
+    <button class="mobile-menu__close" type="button" aria-label="Закрыть меню" data-close-mobile-menu>✕</button>
+    <nav aria-label="Мобильное меню">
+      <a class="mobile-menu__link" href="../../navesy/">Навесы</a>
+      <a class="mobile-menu__link" href="../../zabory/">Заборы</a>
+      <a class="mobile-menu__link" href="../../raboty/">Наши работы</a>
+      <a class="mobile-menu__link" href="../../kontakty/">Контакты</a>
+    </nav>
+    <a class="mobile-menu__phone" href="tel:+79518368085">+7 951 836-80-85</a>
+  </aside>
+</div>
+
+
+<!-- Боковая панель (закреплена справа на всех страницах) -->
+<aside class="side-panel" aria-label="Быстрая связь">
+  <button class="side-panel__item" type="button" data-open-callback>Узнать цену</button>
+      <a class="side-panel__item" href="https://wa.me/79518368085" target="_blank" rel="noopener">WhatsApp</a>
+</aside>
+
+
+<!-- Содержимое страницы -->
+<main id="main">
+<!--
+  СТРАНИЦА ТИПА (например «Арочные навесы» или «Забор из профлиста»)
+  Одна страница на каждый тип из data/catalog.json.
+  Порядок блоков: заголовок, описание, примеры работ, калькулятор, заявка.
+-->
+
+<!-- Хлебные крошки -->
+<nav class="breadcrumbs container" aria-label="Вы здесь">
+  <a href="../../">Главная</a> / <a href="../../zabory/">Заборы</a> / <span>Забор из габионов</span>
+</nav>
+
+<!-- Заголовок -->
+<section class="page-head">
+  <div class="container">
+    <h1 class="page-head__title">Забор из габионов</h1>
+    <!-- ТЕКСТ: описание типа уточнить у клиента -->
+  </div>
+</section>
+
+<!-- Примеры работ этого типа (галерея) -->
+<section class="section">
+  <div class="container">
+    <h2 class="section__title">Примеры работ</h2>
+    <p class="placeholder">Фото появятся после съёмки.</p>
+  </div>
+</section>
+
+<!-- Калькулятор стоимости
+     Поля зависят от направления: навесы считаются по площади (длина × ширина) + кровля,
+     заборы по длине. Цены берутся из data/catalog.json (поле price).
+     Пока цен нет, калькулятор предлагает оставить заявку. Логика: assets/js/calculator.js -->
+<section class="section section--alt" id="calculator">
+  <div class="container container--narrow">
+    <h2 class="section__title">Рассчитать стоимость</h2>
+    <form class="calculator" data-calculator data-measure="length" data-type="iz-gabionov" data-direction="zabory">
+      <label class="calculator__field"><span>Длина забора, м</span><input type="number" name="length" min="1" step="1" value="30"></label>
+      <label class="calculator__field"><span>Высота, м</span><input type="number" name="height" min="1" step="0.1" value="2"></label>
+      <label class="calculator__check"><input type="checkbox" name="pokraska" checked> Покраска каркаса</label>
+      <label class="calculator__check"><input type="checkbox" name="montazh" checked> Монтаж</label>
+      <p class="calculator__result" data-calc-result aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+<!-- Заявка
+     Параметры из калькулятора автоматически дописываются в комментарий заявки -->
+<section class="section">
+  <div class="container container--narrow">
+    <h2 class="section__title">Получить точный расчёт</h2>
+<!--
+  ФОРМА ЗАЯВКИ (одна на весь сайт, вставляется в разные места)
+  $form_id: уникальный id формы, $form_source: откуда заявка (видно в Telegram, например «Арочные навесы»).
+  Поле website скрыто от людей: его заполняют только боты, такие заявки отбрасываются (защита от спама).
+-->
+<form class="lead-form" id="type-form" data-lead-form novalidate>
+  <input type="hidden" name="source" value="Забор из габионов">
+  <label class="lead-form__trap" aria-hidden="true">Сайт <input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+
+  <label class="lead-form__field">
+    <span>Имя</span>
+    <input type="text" name="name" autocomplete="name" required>
+  </label>
+  <label class="lead-form__field">
+    <span>Телефон</span>
+    <input type="tel" name="phone" autocomplete="tel" placeholder="+7" required>
+  </label>
+  <label class="lead-form__field">
+    <span>Что нужно</span>
+    <textarea name="comment" rows="3"></textarea>
+  </label>
+
+  <!-- Галочка согласия: по закону не ставится заранее, без неё форма не отправится -->
+  <label class="lead-form__agree">
+    <input type="checkbox" name="agree" required>
+    <span>Даю <a href="../../consent/">согласие на обработку персональных данных</a>. <a href="../../privacy/">Политика конфиденциальности</a></span>
+  </label>
+
+  <button class="button" type="submit">Отправить заявку</button>
+  <p class="lead-form__status" role="status" aria-live="polite"></p>
+</form>
+
+  </div>
+</section>
+
+<!-- Данные для калькулятора (цены). Генерируется из data/catalog.json -->
+<script type="application/json" id="calc-data">{"measure": "length", "type": {"slug": "iz-gabionov", "title": "Забор из габионов", "short": "Из габионов", "price": null}, "options": [], "extras": [{"slug": "pokraska", "title": "Покраска каркаса", "price": null}, {"slug": "montazh", "title": "Монтаж", "price": null}]}</script>
+
+</main>
+
+
+<!-- Подвал сайта -->
+<footer class="footer">
+  <div class="container footer__inner">
+    <div class="footer__col">
+      <a class="logo" href="../../">StroyMetallDon</a>
+      <p class="footer__text">Навесы и заборы под ключ. Ростов-на-Дону и область</p>
+    </div>
+    <nav class="footer__col" aria-label="Разделы">
+      <a href="../../navesy/">Навесы</a>
+      <a href="../../zabory/">Заборы</a>
+      <a href="../../raboty/">Наши работы</a>
+      <a href="../../kontakty/">Контакты</a>
+    </nav>
+    <div class="footer__col">
+      <a href="tel:+79518368085">+7 951 836-80-85</a>
+      <a href="../../privacy/">Политика конфиденциальности</a>
+      <a href="../../consent/">Согласие на обработку данных</a>
+      <!-- Реквизиты обязательны по закону, берутся из data/catalog.json (company.requisites) -->
+      <p class="footer__text">© 2026 StroyMetallDon. Реквизиты уточняются</p>
+    </div>
+  </div>
+</footer>
+
+
+<!-- Окно «Заказать звонок» -->
+<div class="modal" id="callback" aria-hidden="true" role="dialog" aria-labelledby="callback-title">
+  <div class="modal__overlay" data-close-callback></div>
+  <div class="modal__box">
+    <button class="modal__close" type="button" aria-label="Закрыть" data-close-callback>✕</button>
+    <h2 class="modal__title" id="callback-title">Заказать звонок</h2>
+    <p>Перезвоним, ответим на вопросы и посчитаем стоимость.</p>
+<!--
+  ФОРМА ЗАЯВКИ (одна на весь сайт, вставляется в разные места)
+  $form_id: уникальный id формы, $form_source: откуда заявка (видно в Telegram, например «Арочные навесы»).
+  Поле website скрыто от людей: его заполняют только боты, такие заявки отбрасываются (защита от спама).
+-->
+<form class="lead-form" id="callback-form" data-lead-form novalidate>
+  <input type="hidden" name="source" value="Заказать звонок">
+  <label class="lead-form__trap" aria-hidden="true">Сайт <input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+
+  <label class="lead-form__field">
+    <span>Имя</span>
+    <input type="text" name="name" autocomplete="name" required>
+  </label>
+  <label class="lead-form__field">
+    <span>Телефон</span>
+    <input type="tel" name="phone" autocomplete="tel" placeholder="+7" required>
+  </label>
+  <label class="lead-form__field">
+    <span>Что нужно</span>
+    <textarea name="comment" rows="3"></textarea>
+  </label>
+
+  <!-- Галочка согласия: по закону не ставится заранее, без неё форма не отправится -->
+  <label class="lead-form__agree">
+    <input type="checkbox" name="agree" required>
+    <span>Даю <a href="../../consent/">согласие на обработку персональных данных</a>. <a href="../../privacy/">Политика конфиденциальности</a></span>
+  </label>
+
+  <button class="button" type="submit">Отправить заявку</button>
+  <p class="lead-form__status" role="status" aria-live="polite"></p>
+</form>
+
+  </div>
+</div>
+
+
+<!-- Плашка cookie. Яндекс Метрика включается только после «Принять» (см. initCookie в main.js) -->
+<div class="cookie" id="cookie" hidden>
+  <span>Мы используем cookie для статистики посещений через Яндекс Метрику. Подробнее в <a href="../../privacy/">политике</a>.</span>
+  <button class="button button--small" type="button" data-cookie="all">Принять</button>
+  <button class="button button--small button--ghost" type="button" data-cookie="necessary">Только необходимые</button>
+</div>
+
+<script src="../../assets/js/main.js" defer></script>
+<script src="../../assets/js/calculator.js" defer></script>
+</body>
+</html>
