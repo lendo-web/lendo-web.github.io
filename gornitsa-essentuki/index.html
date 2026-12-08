@@ -1,0 +1,442 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Горница · банкетный зал · Ессентуки</title>
+<meta name="description" content="Свадьбы, юбилеи и дни рождения в Ессентуках. Своя кухня, просторный зал и место для танцев.">
+<meta name="theme-color" content="#ece7df">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; font-src 'self'; form-action 'self'; base-uri 'self'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+:root{
+  --bg:#ece7df; --paper:#f4f0ea; --ink:#1b1c1a; --muted:#6b675f; --line:rgba(27,28,26,.16);
+  --dark:#1a1b19; --dark-2:#232421; --bronze:#9a7247; --bronze-2:#b8905f;
+  --ease:cubic-bezier(.23,1,.32,1); --wrap:1280px; --pad:40px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.6 'Manrope',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--pad)}
+.serif{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;letter-spacing:-.01em;line-height:1.02}
+.serif i{font-style:italic;color:var(--bronze)}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.photo{filter:saturate(.82) contrast(1.04) sepia(.08)}
+
+/* ---------- шапка ---------- */
+.head{position:sticky;top:0;z-index:40;background:rgba(236,231,223,.86);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:border-color .4s var(--ease)}
+.head.solid{border-color:var(--line)}
+.head .wrap{display:flex;align-items:center;gap:40px;height:78px}
+.logo{display:flex;align-items:center;gap:12px;font-weight:600;font-size:14px;letter-spacing:.04em;line-height:1.2}
+.logo-mark{width:36px;height:36px;border:1px solid var(--ink);display:grid;place-items:center;font-family:'Cormorant Garamond';font-size:20px;font-style:italic}
+.logo small{display:block;font-weight:500;font-size:11px;color:var(--muted);letter-spacing:.02em}
+.nav{display:flex;gap:30px;margin-left:auto;font-size:14px;font-weight:500;white-space:nowrap}
+.nav>li{list-style:none;position:relative}
+.nav>li>a{display:inline-flex;align-items:center;gap:7px;padding:28px 0;position:relative}
+.nav>li>a::after{content:"";position:absolute;left:0;right:0;bottom:22px;height:1px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .4s var(--ease)}
+.nav>li:hover>a::after{transform:scaleX(1)}
+.caret{width:6px;height:6px;border-right:1.2px solid currentColor;border-bottom:1.2px solid currentColor;transform:rotate(45deg) translateY(-2px);transition:transform .35s var(--ease)}
+.nav>li:hover .caret{transform:rotate(225deg) translateY(-1px)}
+.drop{position:absolute;top:100%;left:-22px;min-width:280px;background:var(--paper);padding:12px;border:1px solid var(--line);box-shadow:0 24px 50px rgba(27,28,26,.12);opacity:0;visibility:hidden;transform:translateY(6px);transition:opacity .35s var(--ease),transform .35s var(--ease),visibility .35s}
+.nav>li:hover .drop,.nav>li:focus-within .drop{opacity:1;visibility:visible;transform:none}
+.drop a{display:flex;justify-content:space-between;padding:12px 14px;font-size:14px;transition:background .2s,padding .3s var(--ease)}
+.drop a:hover{background:var(--bg);padding-left:18px}
+.head-phone{font-weight:600;font-size:14px;white-space:nowrap}
+.burger{width:46px;height:46px;border:1px solid var(--ink);background:none;color:inherit;cursor:pointer;display:grid;place-items:center;flex:none;transition:background .25s,color .25s}
+.burger:hover{background:var(--ink);color:var(--bg)}
+.burger span{display:block;width:16px;height:1.2px;background:currentColor;box-shadow:0 -5px 0 currentColor,0 5px 0 currentColor}
+
+/* ---------- полупрозрачное боковое меню ---------- */
+.side{position:fixed;inset:0;z-index:60;pointer-events:none}
+.side .veil{position:absolute;inset:0;background:rgba(15,15,14,.3);opacity:0;transition:opacity .5s var(--ease)}
+.side .panel{position:absolute;top:0;right:0;height:100%;width:min(460px,90vw);background:rgba(26,27,25,.66);backdrop-filter:blur(20px) saturate(1.1);-webkit-backdrop-filter:blur(20px);color:#f1ece4;padding:28px 40px 40px;transform:translateX(100%);transition:transform .6s var(--ease);display:flex;flex-direction:column}
+.side.open{pointer-events:auto}.side.open .veil{opacity:1}.side.open .panel{transform:none}
+.side .close{align-self:flex-end;width:46px;height:46px;border:1px solid rgba(241,236,228,.35);background:none;color:inherit;font-size:18px;cursor:pointer}
+.side nav{margin-top:48px;display:flex;flex-direction:column}
+.side nav a{font-family:'Cormorant Garamond';font-size:clamp(24px,6.6vw,38px);line-height:1.1;padding:14px 0;border-bottom:1px solid rgba(241,236,228,.14);display:flex;align-items:baseline;gap:16px;transition:color .3s,padding .35s var(--ease)}
+.side nav a em{font:500 12px 'Manrope';letter-spacing:.12em;color:var(--bronze-2);font-style:normal}
+.side nav a:hover{padding-left:10px;color:#fff}
+.side .side-foot{margin-top:auto;font-size:14px;line-height:1.8;color:rgba(241,236,228,.75)}
+.side .side-foot a{color:#fff;font-weight:600}
+
+/* ---------- первый экран: текст + высокий слайдер ---------- */
+.hero{padding:56px 0 72px}
+.hero .wrap{display:grid;grid-template-columns:1fr 1.02fr;gap:64px;align-items:stretch;height:clamp(560px,calc(100svh - 206px),780px)}
+.hero-copy{display:flex;flex-direction:column;justify-content:space-between;padding:12px 0}
+.hero h1{font-size:clamp(52px,6.6vw,104px);margin-top:28px}
+.hero .lead{font-size:18px;max-width:40ch;color:var(--muted);margin-top:28px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:36px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;height:56px;padding:0 30px;font-weight:600;font-size:15px;cursor:pointer;border:1px solid var(--ink);transition:background .3s var(--ease),color .3s var(--ease),border-color .3s,transform .2s var(--ease)}
+.btn:active{transform:scale(.98)}
+.btn-dark{background:var(--ink);color:var(--paper)}.btn-dark:hover{background:var(--bronze);border-color:var(--bronze)}
+.btn-ghost{background:none}.btn-ghost:hover{background:var(--ink);color:var(--paper)}
+.btn .arr{transition:transform .35s var(--ease)}.btn:hover .arr{transform:translateX(4px)}
+.hero-meta{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:40px;border-top:1px solid var(--line);padding-top:22px;margin-top:48px}
+.hero-meta b{display:block;font-family:'Cormorant Garamond';font-weight:500;font-size:30px;line-height:1}
+.hero-meta span{font-size:13px;color:var(--muted)}
+
+.stage{position:relative;overflow:hidden;background:var(--dark);min-height:520px}
+.slide{position:absolute;inset:0;opacity:0;transition:opacity 1.2s var(--ease)}
+.slide.on{opacity:1;z-index:1}
+.slide img{width:100%;height:100%;object-fit:cover;transform:scale(1.08);transition:transform 8s linear}
+.slide.on img{transform:scale(1)}
+.stage::after{content:"";position:absolute;inset:auto 0 0;height:40%;background:linear-gradient(0deg,rgba(20,20,18,.55),rgba(20,20,18,0));z-index:2;pointer-events:none}
+.stage-bar{position:absolute;left:28px;right:28px;bottom:24px;z-index:3;display:flex;align-items:center;gap:20px;color:#f1ece4}
+.stage-cap{font-size:13px;letter-spacing:.04em;min-width:0}
+.count{font-family:'Cormorant Garamond';font-size:22px;margin-left:auto;font-variant-numeric:tabular-nums}
+.count s{text-decoration:none;opacity:.55}
+.stage-bar button{width:48px;height:48px;border:1px solid rgba(241,236,228,.5);background:rgba(20,20,18,.2);color:inherit;cursor:pointer;font-size:18px;transition:background .25s}
+.stage-bar button:hover{background:rgba(241,236,228,.16)}
+.progress{position:absolute;left:0;top:0;height:2px;background:var(--bronze-2);z-index:3;width:0}
+.progress.run{animation:prog 6.5s linear forwards}
+@keyframes prog{to{width:100%}}
+
+/* ---------- заявление ---------- */
+.statement{padding:120px 0;border-top:1px solid var(--line)}
+.statement .wrap{display:grid;grid-template-columns:240px 1fr;gap:64px}
+.statement p.serif{font-size:clamp(32px,3.6vw,54px);line-height:1.12;max-width:22ch}
+
+/* ---------- разделы: список с фото ---------- */
+.dirs{padding:0 0 130px}
+.dirs-head{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:40px}
+.dirs-head h2{font-size:clamp(40px,4.6vw,68px)}
+.dirs-head p{max-width:34ch;color:var(--muted)}
+.dir-list{border-top:1px solid var(--line);position:relative}
+.dir{display:grid;grid-template-columns:80px 1fr 1fr 60px;align-items:center;gap:24px;padding:30px 0;border-bottom:1px solid var(--line);position:relative}
+.dir .n{font-size:13px;color:var(--muted);letter-spacing:.08em}
+.dir h3{font-family:'Cormorant Garamond';font-weight:500;font-size:clamp(30px,3.2vw,48px);line-height:1;transition:transform .5s var(--ease),color .3s}
+.dir p{color:var(--muted);font-size:15px;max-width:38ch}
+.dir .go{justify-self:end;width:48px;height:48px;border:1px solid var(--line);display:grid;place-items:center;transition:background .3s,color .3s,border-color .3s}
+.dir:hover h3{transform:translateX(14px);color:var(--bronze)}
+.dir:hover .go{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.dir .thumb{display:none}
+.peek{position:fixed;left:0;top:0;width:280px;aspect-ratio:3/4;pointer-events:none;z-index:30;opacity:0;transform:translate(-50%,-50%) scale(.92);transition:opacity .35s var(--ease),transform .45s var(--ease);overflow:hidden}
+.peek.on{opacity:1;transform:translate(-50%,-50%) scale(1)}
+.peek img{width:100%;height:100%;object-fit:cover}
+
+/* ---------- навесы: фото со сдвигом ---------- */
+.feature{background:var(--paper);padding:130px 0}
+.feature .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:80px;align-items:center}
+.collage{position:relative;height:720px}
+.collage img{position:absolute;object-fit:cover}
+.collage .a{left:0;top:0;width:62%;height:84%}
+.collage .b{right:0;bottom:0;width:46%;height:56%;outline:14px solid var(--paper)}
+.feature h2{font-size:clamp(40px,4.4vw,64px);margin-top:20px}
+.feature .txt{color:var(--muted);margin-top:24px;max-width:44ch;font-size:17px}
+.points{margin-top:40px;border-top:1px solid var(--line)}
+.points div{display:grid;grid-template-columns:48px 1fr;gap:16px;padding:20px 0;border-bottom:1px solid var(--line)}
+.points em{font-style:normal;font-size:13px;color:var(--bronze);letter-spacing:.06em;padding-top:3px}
+.points strong{display:block;font-weight:600;font-size:16px}
+.points span{font-size:15px;color:var(--muted)}
+
+/* ---------- металлоконструкции: тёмный блок ---------- */
+.metal{background:var(--dark);color:#ebe5db;padding:0;display:grid;grid-template-columns:1fr 1fr;min-height:820px}
+.metal-img{position:relative;overflow:hidden}
+.metal-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.metal-copy{padding:120px 72px;display:flex;flex-direction:column;justify-content:center;max-width:620px}
+.metal .eyebrow{color:#a29c91}
+.metal h2{font-size:clamp(40px,4.4vw,64px);margin-top:20px}
+.metal h2 i{color:var(--bronze-2)}
+.metal p{color:#b3ada2;margin-top:24px;font-size:17px;max-width:42ch}
+.metal ul{list-style:none;margin-top:36px;border-top:1px solid rgba(235,229,219,.14)}
+.metal li{padding:16px 0;border-bottom:1px solid rgba(235,229,219,.14);display:flex;justify-content:space-between;font-size:15px}
+.metal li span{color:#8d877d}
+.metal .btn{margin-top:40px;align-self:flex-start;border-color:#ebe5db;color:#ebe5db;background:none}
+.metal .btn:hover{background:#ebe5db;color:var(--dark)}
+
+/* ---------- этапы ---------- */
+.steps-sec{padding:130px 0}
+.steps-sec h2{font-size:clamp(40px,4.6vw,68px);max-width:14ch}
+.steps{margin-top:64px;display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.steps div{padding:28px 28px 0 0;border-top:1px solid var(--ink)}
+.steps em{font-family:'Cormorant Garamond';font-style:italic;font-size:44px;line-height:1;color:var(--bronze)}
+.steps h3{font-size:17px;font-weight:600;margin:22px 0 8px}
+.steps p{font-size:15px;color:var(--muted);max-width:24ch}
+
+/* ---------- заявка ---------- */
+.order{background:var(--dark-2);color:#ebe5db;padding:130px 0}
+.order .wrap{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start}
+.order .eyebrow{color:#a29c91}
+.order h2{font-size:clamp(44px,5vw,76px);margin-top:20px}
+.order h2 i{color:var(--bronze-2)}
+.order .intro{color:#b3ada2;margin-top:24px;max-width:38ch;font-size:17px}
+.order .contact{margin-top:48px;display:grid;gap:6px;font-size:15px;color:#b3ada2}
+.order .contact a{font-family:'Cormorant Garamond';font-size:34px;color:#ebe5db;line-height:1.1}
+form{display:grid;gap:26px;padding-top:12px}
+.field{display:grid;gap:6px}
+.field span{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#8d877d}
+.field input,.field select{height:52px;background:none;border:0;border-bottom:1px solid rgba(235,229,219,.3);color:#ebe5db;font:inherit;font-size:18px;padding:0;border-radius:0;transition:border-color .3s;appearance:none}
+.field select option{color:#111}
+.field input:focus,.field select:focus{outline:none;border-color:var(--bronze-2)}
+.agree{display:flex;gap:12px;font-size:13px;color:#8d877d;align-items:flex-start;cursor:pointer}
+.agree input{accent-color:var(--bronze-2);width:16px;height:16px;margin-top:2px}
+.order .btn{background:#ebe5db;color:var(--dark);border-color:#ebe5db;justify-self:start}
+.order .btn:hover{background:var(--bronze-2);border-color:var(--bronze-2)}
+
+footer{background:var(--dark-2);color:#8d877d;font-size:13px;border-top:1px solid rgba(235,229,219,.1)}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;padding-top:28px;padding-bottom:28px}
+footer a{color:#cfc8bc}
+.cookie{position:fixed;left:20px;bottom:20px;z-index:50;max-width:420px;background:var(--paper);border:1px solid var(--line);box-shadow:0 18px 40px rgba(27,28,26,.14);padding:18px 20px;display:flex;gap:16px;align-items:center;font-size:13px;line-height:1.5;transform:translateY(130%);transition:transform .6s var(--ease)}
+.cookie.on{transform:none}
+.cookie a{text-decoration:underline}
+.cookie button{flex:none;height:40px;padding:0 18px;background:var(--ink);color:var(--paper);border:0;cursor:pointer;font-weight:600}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+
+/* появление при прокрутке */
+.rv{opacity:0;transform:translateY(24px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.rv.in{opacity:1;transform:none}
+[data-enter]{animation:enter 1.1s var(--ease) both}
+[data-enter="2"]{animation-delay:.12s}[data-enter="3"]{animation-delay:.24s}
+@keyframes enter{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.slide img{transform:none}}
+
+@media (max-width:1100px){
+  .nav,.head-phone{display:none}.burger{margin-left:auto}
+  .hero .wrap,.feature .wrap,.order .wrap{grid-template-columns:1fr;gap:48px}
+  .hero .wrap{height:auto}
+  .stage{min-height:0;aspect-ratio:4/5}
+  .statement .wrap{grid-template-columns:1fr;gap:20px}
+  .metal{grid-template-columns:1fr;min-height:0}.metal-img{aspect-ratio:4/5}
+  .metal-copy{padding:80px var(--pad);max-width:none}
+  .steps{grid-template-columns:1fr 1fr;row-gap:40px}
+  .dir{grid-template-columns:56px 1fr 48px}.dir p{display:none}
+  .peek{display:none}
+}
+@media (max-width:600px){
+  :root{--pad:20px}
+  .cookie{left:12px;right:12px;bottom:12px;max-width:none}
+  .head .wrap{height:68px}
+  .hero{padding:32px 0 56px}.hero h1{margin-top:20px}
+  .hero-meta{gap:24px}.hero-meta b{font-size:26px}
+  .btn{width:100%}
+  .statement,.feature,.steps-sec,.order{padding:88px 0}.dirs{padding-bottom:88px}
+  .dirs-head{flex-direction:column;align-items:start;gap:14px}
+  .dir{grid-template-columns:92px 1fr;gap:16px;padding:18px 0}
+  .dir .n,.dir .go{display:none}
+  .dir .thumb{display:block;width:92px;aspect-ratio:1;object-fit:cover}
+  .dir h3{font-size:clamp(24px,7vw,30px)}
+  .collage{height:480px}
+  .steps{grid-template-columns:1fr}
+  .stage-bar{left:16px;right:16px;bottom:16px;gap:12px}.stage-cap{display:none}
+}
+</style>
+</head>
+<body>
+
+<header class="head" id="head">
+  <div class="wrap">
+    <a href="#top" class="logo"><span class="logo-mark">Г</span><span>ГОРНИЦА<small>банкетный зал</small></span></a>
+    <ul class="nav">
+      <li><a href="#dirs">Праздники <i class="caret"></i></a>
+        <div class="drop">
+          <a href="#dirs">Свадьбы <span>→</span></a>
+          <a href="#dirs">Юбилеи <span>→</span></a>
+          <a href="#dirs">Корпоративы <span>→</span></a>
+          </div></li>
+      <li><a href="#metal">Кухня <i class="caret"></i></a>
+        <div class="drop">
+          <a href="#metal">Банкетное меню <span>→</span></a>
+          <a href="#metal">Горячее <span>→</span></a>
+          <a href="#metal">Салаты <span>→</span></a>
+          </div></li>
+      <li><a href="#steps">Как работаем</a></li>
+      <li><a href="#order">Контакты</a></li>
+    </ul>
+    <a class="head-phone" href="tel:+79283017415">+7 928 301-74-15</a>
+    <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false"><span></span></button>
+  </div>
+</header>
+
+<div class="side" id="side" aria-hidden="true">
+  <div class="veil" data-close></div>
+  <aside class="panel">
+    <button class="close" data-close aria-label="Закрыть меню">✕</button>
+    <nav>
+      <a href="#dirs" data-close><em>01</em>Праздники</a>
+      <a href="#metal" data-close><em>02</em>Кухня</a>
+      <a href="#steps" data-close><em>03</em>Как работаем</a>
+      <a href="#order" data-close><em>04</em>Расчёт стоимости</a>
+    </nav>
+    <div class="side-foot">Ессентуки, Набережная улица<br>Ессентуки и КМВ<br><a href="tel:+79283017415">+7 928 301-74-15</a></div>
+  </aside>
+</div>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-copy">
+        <div>
+          <p class="eyebrow" data-enter>Ессентуки · Набережная улица</p>
+          <h1 class="serif" data-enter="2">Банкетный зал <i>для свадеб и праздников</i></h1>
+          <p class="lead" data-enter="3">Свадьбы, юбилеи и дни рождения в Ессентуках. Своя кухня, просторный зал и место для танцев.</p>
+          <div class="cta" data-enter="3">
+            <a class="btn btn-dark" href="#order">Узнать свободную дату <span class="arr">→</span></a>
+            <a class="btn btn-ghost" href="#dirs">Что делаем</a>
+          </div>
+        </div>
+        <div class="hero-meta" data-enter="3">
+          <div><b>4,7</b><span>на Яндекс Картах</span></div>
+          <div><b>312</b><span>оценок</span></div>
+          <div><b>До 00:00</b><span>каждый день</span></div>
+          </div>
+      </div>
+      <div class="stage" id="stage" data-enter="2">
+        <div class="progress" id="prog"></div>
+        <div class="slide on"><img class="photo" src="img/s1.jpg" alt="Банкетный зал"></div>
+        <div class="slide"><img class="photo" src="img/s2.jpg" alt="Зал до гостей"></div>
+        <div class="slide"><img class="photo" src="img/s3.jpg" alt="Зал к празднику"></div>
+        <div class="slide"><img class="photo" src="img/s4.jpg" alt="Вход в Горницу"></div>
+        <div class="stage-bar">
+          <span class="stage-cap" id="cap">Банкетный зал</span>
+          <span class="count"><span id="cur">01</span> <s>/ 04</s></span>
+          <button id="prev" aria-label="Предыдущее фото">←</button>
+          <button id="next" aria-label="Следующее фото">→</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="statement">
+    <div class="wrap">
+      <p class="eyebrow rv">О работе</p>
+      <p class="serif rv">Вы выбираете дату и меню. <i>Всё остальное</i> мы берём на себя: зал, кухню и обслуживание.</p>
+    </div>
+  </section>
+
+  <section class="dirs" id="dirs">
+    <div class="wrap">
+      <div class="dirs-head rv">
+        <h2 class="serif">Что празднуем</h2>
+        <p>Проводим любые мероприятия, от свадьбы до тихого семейного вечера.</p>
+      </div>
+      <div class="dir-list">
+        <a class="dir rv" href="#zakaz" data-img="img/s1.jpg"><span class="n">01</span><img class="thumb photo" src="img/s1.jpg" alt=""><h3>Свадьбы</h3><p>Просторный зал, банкетный стол и место для танцев.</p><span class="go">→</span></a>
+        <a class="dir rv" href="#zakaz" data-img="img/s2.jpg"><span class="n">02</span><img class="thumb photo" src="img/s2.jpg" alt=""><h3>Юбилеи</h3><p>Семейные праздники с музыкой и вкусным столом.</p><span class="go">→</span></a>
+        <a class="dir rv" href="#zakaz" data-img="img/s3.jpg"><span class="n">03</span><img class="thumb photo" src="img/s3.jpg" alt=""><h3>Дни рождения</h3><p>Оформим зал шарами и фотозоной, приготовим торт к столу.</p><span class="go">→</span></a>
+        <a class="dir rv" href="#metal" data-img="img/s4.jpg"><span class="n">04</span><img class="thumb photo" src="img/s4.jpg" alt=""><h3>Корпоративы</h3><p>Новый год и праздники компании. Поможем с меню и рассадкой.</p><span class="go">→</span></a>
+        </div>
+    </div>
+    <div class="peek" id="peek"><img src="img/s1.jpg" alt=""></div>
+  </section>
+
+  <section class="feature" id="zakaz">
+    <div class="wrap">
+      <div class="collage rv">
+        <img class="a photo" src="img/s5.jpg" alt="Свадьбы" loading="lazy">
+        <img class="b photo" src="img/s6.jpg" alt="Юбилеи" loading="lazy">
+      </div>
+      <div class="rv">
+        <p class="eyebrow">Праздники</p>
+        <h2 class="serif">Праздник, <i>который запомнят</i></h2>
+        <p class="txt">Накроем стол, оформим зал и включим музыку. Вам остаётся только праздновать.</p>
+        <div class="points">
+          <div><em>01</em><p><strong>Зал</strong><span>столы, сервировка, место для танцев</span></p></div>
+          <div><em>02</em><p><strong>Меню</strong><span>горячее, закуски, салаты</span></p></div>
+          <div><em>03</em><p><strong>Обслуживание</strong><span>официанты весь вечер</span></p></div>
+          </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="metal" id="metal">
+    <div class="metal-img"><img class="photo" src="img/s7.jpg" alt="Своя кухня" loading="lazy"></div>
+    <div class="metal-copy rv">
+      <p class="eyebrow">Кухня</p>
+      <h2 class="serif">Своя кухня <i>и банкетное меню</i></h2>
+      <p>Гости особенно хвалят буженину с клюквенным соусом, куриные бёдра в медовом соусе и фирменный салат «Горница».</p>
+      <ul>
+        <li>Банкетное меню <span>01</span></li>
+        <li>Горячее и закуски <span>02</span></li>
+        <li>Фирменные салаты <span>03</span></li>
+        </ul>
+      <a class="btn" href="#order">Спросить меню <span class="arr">→</span></a>
+    </div>
+  </section>
+
+  <section class="steps-sec" id="steps">
+    <div class="wrap">
+      <p class="eyebrow rv">Как работаем</p>
+      <h2 class="serif rv" style="margin-top:20px">От звонка <i>до праздника</i></h2>
+      <div class="steps">
+        <div class="rv"><em>01</em><h3>Звонок</h3><p>Называете дату и число гостей, проверяем, свободен ли зал.</p></div>
+        <div class="rv"><em>02</em><h3>Встреча</h3><p>Показываем зал, обсуждаем меню и оформление.</p></div>
+        <div class="rv"><em>03</em><h3>Подготовка</h3><p>Готовим зал и кухню к вашему дню.</p></div>
+        <div class="rv"><em>04</em><h3>Праздник</h3><p>Вы отдыхаете, мы встречаем гостей и обслуживаем.</p></div>
+        </div>
+    </div>
+  </section>
+
+  <section class="order" id="order">
+    <div class="wrap">
+      <div class="rv">
+        <p class="eyebrow">Расчёт</p>
+        <h2 class="serif">Узнайте <i>свободную дату</i></h2>
+        <p class="intro">Оставьте номер, перезвоним, скажем, свободна ли дата, и пришлём меню.</p>
+        <div class="contact">
+          <a href="tel:+79283017415">+7 928 301-74-15</a>
+          <span>Ессентуки, Набережная улица</span>
+        </div>
+      </div>
+      <form class="rv" onsubmit="return false">
+        <label class="hp" aria-hidden="true">Сайт<input name="website" tabindex="-1" autocomplete="off"></label>
+        <label class="field"><span>Имя</span><input name="name" autocomplete="name"></label>
+        <label class="field"><span>Телефон</span><input name="phone" type="tel" autocomplete="tel" required></label>
+        <label class="field"><span>Что нужно</span><select name="what"><option>Свадьба</option><option>Юбилей</option><option>День рождения</option><option>Корпоратив</option></select></label>
+        <label class="agree"><input type="checkbox" required>Согласен на обработку персональных данных по <a href="#" style="text-decoration:underline">политике</a></label>
+        <button class="btn" type="submit">Получить расчёт <span class="arr">→</span></button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Горница · банкетный зал · Ессентуки</span>
+    <span><a href="#">Политика обработки данных</a> · <a href="#">Реквизиты</a></span>
+  </div>
+</footer>
+
+<script>
+// слайдер
+const slides=[...document.querySelectorAll('.slide')],caps=["Банкетный зал", "Зал до гостей", "Зал к празднику", "Вход в Горницу"];
+const cur=document.getElementById('cur'),cap=document.getElementById('cap'),prog=document.getElementById('prog');
+let i=0,timer;
+function go(n){
+  i=(n+slides.length)%slides.length;
+  slides.forEach((s,k)=>s.classList.toggle('on',k===i));
+  cur.textContent=String(i+1).padStart(2,'0');cap.textContent=caps[i];
+  prog.classList.remove('run');void prog.offsetWidth;prog.classList.add('run');
+  clearTimeout(timer);timer=setTimeout(()=>go(i+1),6500);
+}
+document.getElementById('next').onclick=()=>go(i+1);
+document.getElementById('prev').onclick=()=>go(i-1);
+go(0);
+// шапка
+const head=document.getElementById('head');
+addEventListener('scroll',()=>head.classList.toggle('solid',scrollY>10),{passive:true});
+// боковое меню
+const side=document.getElementById('side'),burger=document.getElementById('burger');
+function menu(o){side.classList.toggle('open',o);side.setAttribute('aria-hidden',!o);burger.setAttribute('aria-expanded',o)}
+burger.onclick=()=>menu(true);
+side.querySelectorAll('[data-close]').forEach(e=>e.addEventListener('click',()=>menu(false)));
+addEventListener('keydown',e=>{if(e.key==='Escape')menu(false)});
+// фото рядом с курсором у списка разделов
+const peek=document.getElementById('peek'),pimg=peek.querySelector('img');
+if(matchMedia('(hover:hover)').matches)document.querySelectorAll('.dir').forEach(d=>{
+  d.addEventListener('mouseenter',()=>{pimg.src=d.dataset.img;peek.classList.add('on')});
+  d.addEventListener('mouseleave',()=>peek.classList.remove('on'));
+  d.addEventListener('mousemove',e=>{peek.style.left=e.clientX+'px';peek.style.top=e.clientY+'px'});
+});
+// появление при прокрутке; без поддержки — всё видно сразу
+if('IntersectionObserver' in window){
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+  document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+}else document.querySelectorAll('.rv').forEach(el=>el.classList.add('in'));
+</script>
+</body>
+</html>
