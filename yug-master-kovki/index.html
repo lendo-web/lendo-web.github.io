@@ -402,7 +402,7 @@ footer a{color:#cfc8bc}
       <h2 class="serif rv">Сделали <i>в Ставрополе</i></h2>
       <div class="grid">
         <figure class="tall rv"><img class="photo" src="img/w10.jpg" alt="Забор из профлиста" loading="lazy"></figure>
-        <figure class="wide rv"><img class="photo" src="img/s1.jpg" alt="Кованый балкон и козырёк" loading="lazy"></figure>
+        <figure class="wide rv"><img class="photo" src="img/s2.jpg" alt="Навес над двором" loading="lazy"></figure>
         <figure class="tall rv"><img class="photo" src="img/w4.jpg" alt="Перила у крыльца" loading="lazy"></figure>
         <figure class="rv"><img class="photo" src="img/w11.jpg" alt="Ограждение с ковкой" loading="lazy"></figure>
         <figure class="rv"><img class="photo" src="img/w13.jpg" alt="Кованая скамейка" loading="lazy"></figure>
@@ -433,15 +433,15 @@ footer a{color:#cfc8bc}
         <p class="intro">Оставьте телефон. Перезвоним, уточним размеры и назовём стоимость.</p>
         <div class="contact">
           <a href="tel:+79283255050">+7 928 325-50-50</a>
-          <span>Ставрополь</span>
+          <span>Ставрополь · <a href="https://wa.me/79283255050" target="_blank" rel="noopener" style="font:inherit;color:inherit;text-decoration:underline">написать в WhatsApp</a></span>
         </div>
       </div>
-      <form class="rv" onsubmit="return false">
+      <form class="rv" id="lead">
         <label class="hp" aria-hidden="true">Сайт<input name="website" tabindex="-1" autocomplete="off"></label>
         <label class="field"><span>Имя</span><input name="name" autocomplete="name"></label>
         <label class="field"><span>Телефон</span><input name="phone" type="tel" autocomplete="tel" required></label>
         <label class="field"><span>Что нужно</span><select name="what"><option>Навес</option><option>Балкон или козырёк</option><option>Забор или ворота</option><option>Перила</option><option>Проектирование объекта</option><option>Трубогиб</option></select></label>
-        <label class="agree"><input type="checkbox" required>Согласен на обработку персональных данных по <a href="#" style="text-decoration:underline">политике</a></label>
+        <label class="agree"><input type="checkbox" required>Согласен на обработку персональных данных по <a href="privacy.html" style="text-decoration:underline">политике</a></label>
         <button class="btn" type="submit">Получить расчёт <span class="arr">→</span></button>
       </form>
     </div>
@@ -451,7 +451,7 @@ footer a{color:#cfc8bc}
 <footer>
   <div class="wrap">
     <span>Юг Мастер Ковки · ковка, заборы, объекты · Ставрополь</span>
-    <span><a href="#">Политика обработки данных</a> · <a href="#">Реквизиты</a></span>
+    <span><a href="privacy.html">Политика обработки данных</a></span>
   </div>
 </footer>
 
@@ -491,6 +491,12 @@ if('IntersectionObserver' in window){
   const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
   document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 }else document.querySelectorAll('.rv').forEach(el=>el.classList.add('in'));
+</script>
+<script>
+document.getElementById('lead').addEventListener('submit',e=>{e.preventDefault();const f=e.target;
+if(f.website.value)return;
+const t='Заявка с сайта%0AИмя: '+encodeURIComponent(f.name.value||'-')+'%0AТелефон: '+encodeURIComponent(f.phone.value)+'%0AНужно: '+encodeURIComponent(f.what.value);
+window.open('https://wa.me/79283255050?text='+t,'_blank');f.querySelector('button').firstChild.textContent='Заявка отправлена ';});
 </script>
 </body>
 </html>
