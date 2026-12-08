@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>StroyMetallDon: навесы и заборы в Ростове и области</title>
+<style>
+@font-face { font-family: "Cormorant"; src: url(fonts/CormorantGaramond-500-cyrillic.woff2) format("woff2"); font-weight: 500; unicode-range: U+0400-04FF; }
+@font-face { font-family: "Cormorant"; src: url(fonts/CormorantGaramond-500-latin.woff2) format("woff2"); font-weight: 500; unicode-range: U+0000-00FF; }
+@font-face { font-family: "Cormorant"; src: url(fonts/CormorantGaramond-500i-cyrillic.woff2) format("woff2"); font-weight: 500; font-style: italic; unicode-range: U+0400-04FF; }
+@font-face { font-family: "Cormorant"; src: url(fonts/CormorantGaramond-500i-latin.woff2) format("woff2"); font-weight: 500; font-style: italic; unicode-range: U+0000-00FF; }
+@font-face { font-family: "Manrope"; src: url(fonts/Manrope-400-cyrillic.woff2) format("woff2"); font-weight: 400; unicode-range: U+0400-04FF; }
+@font-face { font-family: "Manrope"; src: url(fonts/Manrope-400-latin.woff2) format("woff2"); font-weight: 400; unicode-range: U+0000-00FF; }
+@font-face { font-family: "Manrope"; src: url(fonts/Manrope-600-cyrillic.woff2) format("woff2"); font-weight: 600; unicode-range: U+0400-04FF; }
+@font-face { font-family: "Manrope"; src: url(fonts/Manrope-600-latin.woff2) format("woff2"); font-weight: 600; unicode-range: U+0000-00FF; }
+
+/* Вариант 2: светлый и дорогой. Тёплый крем, графит, бронза, антиква в заголовках, тонкие линии */
+:root {
+  --bg: #efeae2; --paper: #f6f2ec; --ink: #1c1d1b; --muted: #6d6961; --line: rgba(28,29,27,.16);
+  --dark: #1c1d1b; --accent: #946c43;
+  --ease: cubic-bezier(.23,1,.32,1); --wrap: 1280px;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: var(--bg); color: var(--ink); font: 400 16px/1.65 Manrope, system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+img { display: block; width: 100%; height: 100%; object-fit: cover; }
+a { color: inherit; text-decoration: none; }
+button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.wrap { max-width: var(--wrap); margin: 0 auto; padding: 0 40px; }
+.serif { font-family: Cormorant, Georgia, serif; font-weight: 500; line-height: 1.02; letter-spacing: -.015em; }
+.btn { display: inline-flex; align-items: center; height: 52px; padding: 0 28px; background: var(--dark); color: var(--paper); font-weight: 600; font-size: 15px; transition: background .25s, transform .25s var(--ease); }
+.btn:hover { background: var(--accent); }
+.btn:active { transform: scale(.97); }
+.link { border-bottom: 1px solid currentColor; padding-bottom: 2px; font-weight: 600; font-size: 15px; transition: color .2s; }
+.link:hover { color: var(--accent); }
+
+/* Шапка: светлая, тонкая линия снизу при прокрутке */
+.head { position: sticky; top: 0; z-index: 50; background: rgba(239,234,226,.9); backdrop-filter: blur(10px); border-bottom: 1px solid transparent; transition: border-color .3s; }
+.head.is-scrolled { border-color: var(--line); }
+.head__in { display: flex; align-items: center; gap: 40px; height: 80px; }
+.logo { font-family: Cormorant; font-size: 28px; font-weight: 500; letter-spacing: .01em; }
+.nav { display: flex; gap: 32px; font-size: 15px; font-weight: 500; }
+.nav__item { position: relative; }
+.nav__item > a { display: block; padding: 28px 0; }
+.mega { position: absolute; top: 100%; left: -28px; width: 300px; padding: 20px 28px; background: var(--paper); border: 1px solid var(--line); opacity: 0; visibility: hidden; transform: translateY(6px); transition: .3s var(--ease); }
+.nav__item:hover .mega, .nav__item:focus-within .mega { opacity: 1; visibility: visible; transform: none; }
+.mega a { display: block; padding: 8px 0; border-bottom: 1px solid var(--line); color: var(--muted); transition: color .2s, padding .3s var(--ease); }
+.mega a:last-child { border: 0; }
+.mega a:hover { color: var(--ink); padding-left: 6px; }
+.head__right { margin-left: auto; display: flex; align-items: center; gap: 24px; }
+.head__phone { font-weight: 600; }
+.burger { display: none; width: 44px; height: 44px; }
+.burger i, .burger i::before, .burger i::after { display: block; width: 22px; height: 1.5px; margin: auto; background: var(--ink); position: relative; }
+.burger i::before, .burger i::after { content: ""; position: absolute; left: 0; }
+.burger i::before { top: -7px; } .burger i::after { top: 7px; }
+
+/* Первый экран: крупный заголовок и коллаж из двух фото со сдвигом */
+.hero { padding: 72px 0 120px; }
+.hero__grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 64px; align-items: center; }
+.hero__title { font-size: clamp(56px, 7vw, 108px); margin-bottom: 32px; }
+.hero__title i { color: var(--accent); }
+.hero__lead { max-width: 420px; color: var(--muted); font-size: 18px; margin-bottom: 40px; }
+.hero__actions { display: flex; align-items: center; gap: 28px; }
+.collage { position: relative; height: 640px; }
+.collage figure { position: absolute; overflow: hidden; }
+.collage figure:first-child { inset: 0 22% 12% 0; }
+.collage figure:last-child { inset: 30% 0 0 50%; border: 10px solid var(--bg); }
+.collage img { animation: settle 1.6s var(--ease) both; }
+@keyframes settle { from { transform: scale(1.08); } }
+
+/* Направления: список с крупными строками, фото рядом */
+.section { padding: 120px 0; }
+.section--paper { background: var(--paper); }
+.section__title { font-size: clamp(44px, 5vw, 72px); margin-bottom: 56px; }
+.dirs { display: grid; grid-template-columns: repeat(2, 1fr); gap: 40px; }
+.dir { display: block; }
+.dir figure { aspect-ratio: 4 / 5; overflow: hidden; margin-bottom: 24px; }
+.dir img { transition: transform .9s var(--ease); }
+.dir:hover img { transform: scale(1.03); }
+.dir__row { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding-bottom: 14px; border-bottom: 1px solid var(--line); }
+.dir__name { font-family: Cormorant; font-size: 44px; line-height: 1; }
+.dir__count { color: var(--muted); font-size: 14px; }
+.dir__types { margin-top: 14px; color: var(--muted); font-size: 15px; }
+.ask { margin-top: 56px; display: flex; justify-content: space-between; align-items: center; gap: 32px; padding: 40px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.ask p { font-family: Cormorant; font-size: 36px; line-height: 1.1; }
+
+/* Работы */
+.works { display: grid; grid-template-columns: 2fr 1fr 1fr; grid-template-rows: 300px 300px; gap: 16px; }
+.works figure { overflow: hidden; }
+.works figure:first-child { grid-row: span 2; }
+.works img { transition: transform .9s var(--ease); }
+.works figure:hover img { transform: scale(1.03); }
+.works__foot { margin-top: 32px; }
+
+/* Как работаем: тёмный блок */
+.dark { background: var(--dark); color: var(--paper); }
+.dark .section__title { color: var(--paper); }
+.steps { display: grid; grid-template-columns: repeat(5, 1fr); gap: 0; }
+.step { padding: 0 24px 0 0; border-top: 1px solid rgba(255,255,255,.18); padding-top: 24px; }
+.step span { display: block; font-family: Cormorant; font-size: 40px; color: #c7a17a; line-height: 1; margin-bottom: 12px; }
+.step p { color: rgba(246,242,236,.75); font-size: 15px; }
+
+/* Заявка: форма с линиями */
+.order { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; }
+.order__text p { color: var(--muted); max-width: 380px; }
+.order__phone { display: block; margin-top: 32px; font-family: Cormorant; font-size: 40px; }
+.form { display: grid; gap: 8px; }
+.form input, .form textarea { width: 100%; padding: 18px 0; background: none; border: 0; border-bottom: 1px solid var(--line); font: inherit; color: var(--ink); transition: border-color .2s; }
+.form input:focus, .form textarea:focus { outline: none; border-color: var(--ink); }
+.form .btn { justify-self: start; margin-top: 24px; }
+
+.foot { padding: 40px 0; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+.foot .wrap { display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
+
+.reveal { opacity: 0; transform: translateY(24px); transition: opacity 1s var(--ease), transform 1s var(--ease); }
+.reveal.is-visible { opacity: 1; transform: none; }
+
+.drawer { position: fixed; inset: 0; z-index: 60; visibility: hidden; }
+.drawer.is-open { visibility: visible; }
+.drawer__bg { position: absolute; inset: 0; background: rgba(28,29,27,.35); opacity: 0; transition: opacity .3s; }
+.drawer.is-open .drawer__bg { opacity: 1; }
+.drawer__panel { position: absolute; inset: 0 0 0 auto; width: min(360px, 86vw); padding: 96px 32px 32px; display: flex; flex-direction: column; background: rgba(246,242,236,.86); backdrop-filter: blur(14px); transform: translateX(100%); transition: transform .45s var(--ease); }
+.drawer.is-open .drawer__panel { transform: none; }
+.drawer__panel a { padding: 14px 0; font-family: Cormorant; font-size: 34px; border-bottom: 1px solid var(--line); }
+
+@media (max-width: 1080px) {
+  .nav, .head__right .btn { display: none; }
+  .burger { display: block; }
+}
+@media (max-width: 760px) {
+  .wrap { padding: 0 20px; }
+  .head__phone { display: none; }
+  .hero { padding: 32px 0 72px; }
+  .hero__grid { grid-template-columns: 1fr; gap: 40px; }
+  .collage { height: 460px; }
+  .section { padding: 72px 0; }
+  .section__title { margin-bottom: 36px; }
+  .dirs { grid-template-columns: 1fr; }
+  .ask { flex-direction: column; align-items: start; }
+  .works { grid-template-columns: 1fr 1fr; grid-template-rows: 220px 220px 220px; }
+  .works figure:first-child { grid-column: span 2; grid-row: auto; }
+  .steps { grid-template-columns: 1fr; } .step { padding-bottom: 20px; }
+  .order { grid-template-columns: 1fr; gap: 40px; }
+}
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration: .01ms !important; animation: none !important; } }
+</style>
+</head>
+<body>
+
+<!-- Шапка -->
+<header class="head" data-header>
+  <div class="wrap head__in">
+    <a class="logo" href="#">StroyMetallDon</a>
+    <nav class="nav" aria-label="Главное меню">
+      <div class="nav__item"><a href="#">Навесы</a>
+        <div class="mega"><a href="#">Арочные</a><a href="#">Односкатные</a><a href="#">Двускатные</a><a href="#">Вальмовые</a><a href="#">С элементами ковки</a></div>
+      </div>
+      <div class="nav__item"><a href="#">Заборы</a>
+        <div class="mega"><a href="#">Из профлиста</a><a href="#">Из металлосайдинга</a><a href="#">Металлический штакетник</a><a href="#">Деревянный штакетник</a><a href="#">Из габионов</a><a href="#">Кованые</a><a href="#">Кирпичные</a></div>
+      </div>
+      <div class="nav__item"><a href="#works">Работы</a></div>
+      <div class="nav__item"><a href="#order">Контакты</a></div>
+    </nav>
+    <div class="head__right">
+      <a class="head__phone" href="tel:+79518368085">+7 951 836-80-85</a>
+      <a class="btn" href="#order">Заказать звонок</a>
+      <button class="burger" type="button" aria-label="Меню" aria-expanded="false" data-burger><i></i></button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- Первый экран -->
+  <section class="hero">
+    <div class="wrap hero__grid">
+      <div>
+        <h1 class="serif hero__title">Навесы и заборы <i>под ключ</i></h1>
+        <p class="hero__lead">Ростов-на-Дону и область. Замер, проект, изготовление и монтаж одной командой.</p>
+        <div class="hero__actions"><a class="btn" href="#order">Рассчитать стоимость</a><a class="link" href="#works">Наши работы</a></div>
+      </div>
+      <div class="collage">
+        <figure><img src="img/p2.jpg" alt="Арочный навес у кирпичного дома"></figure>
+        <figure><img src="img/p5.jpg" alt="Навес из поликарбоната"></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Направления -->
+  <section class="section section--paper">
+    <div class="wrap">
+      <h2 class="serif section__title reveal">Чем занимаемся</h2>
+      <div class="dirs">
+        <a class="dir reveal" href="#">
+          <figure><img src="img/p4.jpg" alt="Навес у входа"></figure>
+          <div class="dir__row"><span class="dir__name">Навесы</span><span class="dir__count">5 форм</span></div>
+          <p class="dir__types">Арочные, односкатные, двускатные, вальмовые, с элементами ковки</p>
+        </a>
+        <a class="dir reveal" href="#">
+          <figure><img src="img/p3.jpg" alt="Забор из профлиста"></figure>
+          <div class="dir__row"><span class="dir__name">Заборы</span><span class="dir__count">7 видов</span></div>
+          <p class="dir__types">Профлист, металлосайдинг, штакетник, габионы, ковка, кирпич</p>
+        </a>
+      </div>
+      <div class="ask reveal"><p>Не знаете, что выбрать?<br>Подскажем по телефону</p><a class="btn" href="#order">Заказать звонок</a></div>
+    </div>
+  </section>
+
+  <!-- Наши работы -->
+  <section class="section" id="works">
+    <div class="wrap">
+      <h2 class="serif section__title reveal">Наши работы</h2>
+      <div class="works">
+        <figure class="reveal"><img src="img/p2.jpg" alt="Арочный навес у дома"></figure>
+        <figure class="reveal"><img src="img/p1.jpg" alt="Навес с профлистом"></figure>
+        <figure class="reveal"><img src="img/p3.jpg" alt="Двускатный навес"></figure>
+        <figure class="reveal"><img src="img/p4.jpg" alt="Навес у входа"></figure>
+        <figure class="reveal"><img src="img/p5.jpg" alt="Навес из поликарбоната"></figure>
+      </div>
+      <p class="works__foot"><a class="link" href="#">Все объекты</a></p>
+    </div>
+  </section>
+
+  <!-- Как работаем -->
+  <section class="section dark">
+    <div class="wrap">
+      <h2 class="serif section__title reveal">Как работаем</h2>
+      <div class="steps reveal">
+        <div class="step"><span>1</span><p>Заявка или звонок</p></div>
+        <div class="step"><span>2</span><p>Замер на участке</p></div>
+        <div class="step"><span>3</span><p>Проект и смета</p></div>
+        <div class="step"><span>4</span><p>Изготовление</p></div>
+        <div class="step"><span>5</span><p>Монтаж</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Заявка -->
+  <section class="section" id="order">
+    <div class="wrap order">
+      <div class="order__text reveal">
+        <h2 class="serif section__title">Расскажите, что нужно</h2>
+        <p>Перезвоним, уточним размеры и назовём стоимость.</p>
+        <a class="order__phone" href="tel:+79518368085">+7 951 836-80-85</a>
+      </div>
+      <form class="form reveal" onsubmit="return false">
+        <input type="text" placeholder="Имя" aria-label="Имя">
+        <input type="tel" placeholder="Телефон" aria-label="Телефон">
+        <textarea rows="2" placeholder="Навес или забор, примерные размеры" aria-label="Что нужно"></textarea>
+        <button class="btn" type="submit">Отправить</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="foot"><div class="wrap"><span>StroyMetallDon, Ростов-на-Дону и область</span><a href="tel:+79518368085">+7 951 836-80-85</a></div></footer>
+
+<div class="drawer" data-drawer>
+  <div class="drawer__bg" data-close></div>
+  <nav class="drawer__panel" aria-label="Меню"><a href="#">Навесы</a><a href="#">Заборы</a><a href="#works">Работы</a><a href="#order">Контакты</a></nav>
+</div>
+
+<script src="common.js"></script>
+</body>
+</html>
