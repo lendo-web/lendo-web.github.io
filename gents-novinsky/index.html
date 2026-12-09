@@ -15,7 +15,7 @@
 <meta property="og:locale" content="ru_RU">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<meta name="theme-color" content="#151413">
+<meta name="theme-color" content="#141312">
 <meta name="color-scheme" content="light">
 <link rel="canonical" href="https://lendo-web.github.io/gents-novinsky/">
 <link rel="preload" href="fonts/eb-garamond-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
@@ -27,23 +27,26 @@
 <link rel="stylesheet" href="css/site.css">
 <style>
 :root {
-  --p-bg: #efefee; --p-surface: #e3dfd8; --p-ink: #151413; --p-muted: #5a5650;
-  --p-accent: #8c4a24; --p-accent-ink: #ffffff; --p-action: #151413; --p-action-ink: #ffffff;
-  --p-inv-bg: #151413; --p-inv-surface: #24221f; --p-inv-ink: #f1efeb; --p-inv-muted: #a39d94;
-  --p-inv-accent: #c98a5a; --p-inv-accent-ink: #151413; --p-inv-action: #f1efeb; --p-inv-action-ink: #151413;
+  --p-bg: #141312; --p-surface: #1f1d1b; --p-ink: #ece6dd; --p-muted: #a59d92;
+  --p-accent: #c29a62; --p-accent-ink: #141312; --p-action: #c29a62; --p-action-ink: #141312;
+  --p-inv-bg: #e8e2d8; --p-inv-surface: #dcd5c9; --p-inv-ink: #141312; --p-inv-muted: #5c564e;
+  --p-inv-accent: #6e5229; --p-inv-accent-ink: #ffffff; --p-inv-action: #141312; --p-inv-action-ink: #e8e2d8;
   --font-display: "EB Garamond", Georgia, serif;
   --font-text: "Jost", system-ui, sans-serif;
   --display-weight: 400;
   --display-tracking: -0.018em;
 }
 .brand { font-family: var(--font-text); font-weight: 600; font-size: 1.05rem; letter-spacing: .22em; text-transform: uppercase; }
-main > .hero--place, footer.closing { background: var(--p-inv-bg); color: var(--p-inv-ink); --ink: var(--p-inv-ink); --muted: var(--p-inv-muted); }
-main > .hero--place .hero__lead, footer.closing :is(p, label, h3, li, a, span) { color: var(--p-inv-ink); }
-main > .hero--place .btn--primary, footer.closing .btn--primary { background: var(--p-inv-action); color: var(--p-inv-action-ink); border-color: var(--p-inv-action); }
-#hero-h em, #visit .type-moment { color: var(--p-accent); }
-#hero-h em { color: var(--p-inv-accent); font-style: normal; }
-footer.closing .booking__form { background: var(--p-inv-surface); }
-footer.closing input { background: #fff; color: var(--p-ink); }
+#hero-h, #visit-h, #prices-h, #first-h, #close-h { text-transform: uppercase; letter-spacing: -0.01em; line-height: .95; }
+.hero.hero--place #hero-h { font-size: clamp(3rem, 6vw, 6.25rem); }
+#hero-h em { font-style: normal; color: var(--p-accent); }
+#visit .type-moment { color: var(--p-ink); }
+#prices.ground-surface { background: var(--p-inv-bg); color: var(--p-inv-ink); --ink: var(--p-inv-ink); --muted: var(--p-inv-muted); }
+#prices .prices__label { color: var(--p-inv-accent); }
+#prices .link { color: var(--p-inv-ink); }
+.strip img { filter: grayscale(.25); }
+footer.closing .booking__form { background: var(--p-surface); }
+footer.closing input { background: #fff; color: #141312; }
 .hero.hero--place #hero-h { font-size: clamp(2.5rem, 4.4vw, 4.25rem); }
 #first[data-moment] .mo-ph__pic > picture { display: block; width: 100%; height: 100%; }
 #first[data-moment] .mo-ph__pic img { width: 100%; height: 100%; object-fit: cover; aspect-ratio: auto; border-radius: 0; }
