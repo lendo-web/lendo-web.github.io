@@ -15,7 +15,7 @@
 <meta property="og:locale" content="ru_RU">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<meta name="theme-color" content="#f6f3f2">
+<meta name="theme-color" content="#e8326f">
 <meta name="color-scheme" content="light">
 <link rel="canonical" href="https://lendo-web.github.io/clubnails-arbat/">
 <link rel="preload" href="fonts/eb-garamond-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
@@ -25,6 +25,7 @@
 <link rel="stylesheet" href="assets/motion/motion.css">
 <link rel="stylesheet" href="assets/layout/layout.css">
 <link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/dopamine.css">
 <style>
 :root {
   --p-bg: #f6f3f2; --p-surface: #ece4e3; --p-ink: #231c1e; --p-muted: #625659;
@@ -35,6 +36,7 @@
   --font-text: "Jost", system-ui, sans-serif;
   --display-weight: 400;
   --display-tracking: -0.018em;
+  --d-bg: #fff1f6; --d-1: #c81d5c; --d-2: #ffc9a8; --d-3: #ffe45e; --d-4: #ffd8e6;
 }
 .brand { font-family: var(--font-display); font-style: italic; font-size: 1.35rem; letter-spacing: -0.01em; }
 .hero.hero--place #hero-h { font-size: clamp(2.5rem, 4.4vw, 4.25rem); }
@@ -72,7 +74,7 @@
               <span class="t-small muted">С гель-лаком от 3&nbsp;200&nbsp;₽</span>
             </a>
             <a class="menu-card span-4" href="#first">
-              <div class="panel"><img class="frame__img" src="img/menu-brovi.webp" width="800" height="600" alt="Рука с бледно-голубым маникюром держит розу"></div>
+              <div class="panel"><img class="frame__img" src="img/menu-brovi.webp" width="768" height="576" alt="Бежевый маникюр на коротких ногтях"></div>
               <span class="t-card">Работы мастеров</span>
               <span class="t-small muted">Нюд, френч и дизайн</span>
             </a>
@@ -95,16 +97,19 @@
   <section class="hero hero--place" data-enter aria-labelledby="hero-h">
     <picture class="hero__bg" data-phone-fill>
       <source media="(max-width: 639px)" srcset="img/hero-phone.webp" width="768" height="960">
-      <img src="img/hero.webp" width="1024" height="683" alt="Светлый зал студии: мраморный пол, ряд маникюрных столов с лампами" style="--ly-pos: 50% 55%" fetchpriority="high" decoding="async">
+      <img src="img/hero.webp" width="1024" height="683" alt="Маникюр в бледно-голубом оттенке, в руке роза" style="--ly-pos: 50% 50%" fetchpriority="high" decoding="async">
     </picture>
+    <div class="sticker" aria-hidden="true"><b>5,0</b><span>Хорошее<br>место 2026</span></div>
     <div class="wrap"><div class="hero-text">
       <div class="hero__text">
-        <h1 id="hero-h">Ногтевая студия на Арбате</h1>
+        <h1 id="hero-h">Ногтевая студия <em>на&nbsp;Арбате</em></h1>
         <p class="hero__lead">Маникюр, педикюр, брови и ресницы в двух минутах от Арбатской. Хорошее место 2026 на Яндекс Картах, 5,0 по 600 оценкам.</p>
         <div class="btn-row"><a class="btn btn--primary" href="#booking">Записаться со скидкой 15%<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a></div>
       </div>
     </div></div>
   </section>
+
+  <div class="ticker" aria-hidden="true"><div class="ticker__row"><span>Маникюр</span><span>Педикюр</span><span>Брови</span><span>Ресницы</span><span>Френч</span><span>Кошачий глаз</span></div></div>
 
   <section class="section" id="visit" data-place="visit" aria-labelledby="visit-h">
     <div class="wrap">

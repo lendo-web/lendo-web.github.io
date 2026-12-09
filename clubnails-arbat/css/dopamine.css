@@ -1,0 +1,65 @@
+@font-face { font-family: "Jost Display"; src: url("../fonts/jost-cyrillic.woff2") format("woff2"); font-weight: 100 900; font-display: swap; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: "Jost Display"; src: url("../fonts/jost-latin.woff2") format("woff2"); font-weight: 100 900; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2122, U+2212; }
+:root { --font-display: "Jost Display", "Jost", system-ui, sans-serif; --display-weight: 600; --display-tracking: -0.035em; }
+:root { --r-lg: 28px; }
+body { background: var(--d-bg); }
+.btn { border-radius: 999px; }
+.btn--primary { background: var(--d-1); color: #fff; border-color: var(--d-1); }
+.nav { background: color-mix(in srgb, var(--d-bg) 88%, transparent); }
+.brand { color: var(--d-1); }
+
+main > .hero--place { background: var(--d-1); color: #fff; position: relative; --ink: #fff; }
+main > .hero--place .hero__lead { color: color-mix(in srgb, #fff 88%, var(--d-1)); }
+main > .hero--place .btn--primary { background: var(--d-3); color: var(--p-ink); border-color: var(--d-3); }
+.hero.hero--place #hero-h { font-size: clamp(2.75rem, 5.6vw, 5.5rem); line-height: .98; }
+#hero-h em { color: var(--d-3); }
+.sticker { position: absolute; z-index: 3; right: clamp(16px, 5vw, 80px); top: calc(var(--photo, 60vh) - 70px); width: 132px; height: 132px; border-radius: 50%; background: var(--d-3); color: var(--p-ink); display: grid; place-content: center; text-align: center; rotate: -10deg; box-shadow: 0 10px 30px rgb(0 0 0 / .18); pointer-events: none; }
+.sticker b { display: block; font: 400 2.6rem/1 var(--font-display); }
+.sticker span { font: 600 .72rem/1.25 var(--font-text); letter-spacing: .06em; text-transform: uppercase; }
+
+.ticker { overflow: hidden; background: var(--d-3); color: var(--p-ink); padding: 18px 0; border-block: 2px solid var(--p-ink); }
+.ticker__row { display: flex; gap: 48px; width: max-content; flex-wrap: wrap; justify-content: center; width: auto; row-gap: 10px; font: 600 clamp(28px, 3.4vw, 46px)/1 var(--font-display); white-space: nowrap; }
+.ticker__row span::after { content: ""; display: inline-block; width: .32em; height: .32em; margin-left: 48px; border-radius: 50%; background: var(--d-1); vertical-align: middle; }
+
+#visit .type-moment { color: var(--d-1); }
+#visit .visit--card { background: var(--d-4); }
+#visit .pl-photo, #visit .pl-photo img { border-radius: var(--r-lg); }
+
+#prices.ground-surface { background: var(--d-2); }
+#prices .prices__label { color: var(--d-1); font-size: clamp(28px, 2.6vw, 38px); }
+#prices .rows__value { background: #fff; border-radius: 999px; padding: 2px 12px; }
+#prices h2 { font-size: clamp(44px, 6vw, 88px); }
+.strip > figure { border-radius: var(--r-lg); box-shadow: 0 10px 28px rgb(0 0 0 / .12); }
+.strip > figure:nth-child(odd) { rotate: -2.5deg; }
+.strip > figure:nth-child(even) { rotate: 2deg; translate: 0 14px; }
+
+#first { background: var(--d-bg); }
+#first h2 { color: var(--d-1); font-size: clamp(44px, 6vw, 88px); }
+#first .mo-ph__pic, #first .mo-ph__pic img { border-radius: var(--r-lg); }
+#first .mo-ph__ch h3 { color: var(--d-1); }
+
+footer.closing { background: var(--d-1); color: #fff; --ink: #fff; --muted: #fff; }
+footer.closing .booking__head h2 { font-size: clamp(44px, 6vw, 88px); }
+footer.closing .btn--primary { background: var(--d-3); color: var(--p-ink); border-color: var(--d-3); }
+footer.closing input { background: #fff; color: var(--p-ink); border-radius: 14px; }
+footer.closing a, footer.closing .muted, footer.closing .footer__legal { color: #fff; }
+footer.closing .booking__photo, footer.closing .booking__photo img { border-radius: var(--r-lg); }
+.actionbar .btn--primary { background: var(--d-1); }
+@media (max-width: 639px) { .sticker { width: 104px; height: 104px; top: calc(var(--photo) - 60px); } .sticker b { font-size: 2rem; } .strip > figure:nth-child(even) { translate: 0 8px; } }
+#prices .rows li { align-items: center; }
+#prices .rows__value { align-self: center; height: auto; line-height: 1.5; }
+#first h2 { font-size: clamp(40px, 4.2vw, 64px); }
+#first .mo-ph__panel { background: #fff; border-radius: 18px; }
+@media (max-width: 1023px) { #visit .visit--card { padding: 22px; border-radius: var(--r-lg); } }
+footer.closing :is(p, h3, label, .footer__lede, .footer__col li) { color: #fff; }
+footer.closing .brand { color: #fff; }
+footer.closing .booking__form { background: #fff; border-radius: var(--r-lg); }
+footer.closing .booking__form :is(label, p) { color: var(--p-ink); }
+footer.closing .booking__form input { border: 1.5px solid color-mix(in srgb, var(--p-ink) 25%, transparent); }
+
+footer.closing .booking__form { --ink: var(--p-ink); --muted: var(--p-muted); }
+.ticker { padding: 22px 24px; }
+#hero-h em { font-style: normal; }
+.brand { color: var(--p-ink); }
+.ticker__row span:last-child::after { display: none; }
+@media (max-width: 639px) { .ticker__row { font-size: 22px; gap: 10px 22px; } .ticker__row span::after { margin-left: 22px; } }
