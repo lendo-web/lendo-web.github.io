@@ -37,6 +37,7 @@
   --display-tracking: -0.018em;
 }
 </style>
+<script>if (matchMedia('(pointer: coarse)').matches) { const set = () => document.documentElement.style.setProperty('--vh0', innerHeight + 'px'); set(); addEventListener('orientationchange', () => setTimeout(set, 300)); }</script>
 <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
 <script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
 <link rel="modulepreload" href="assets/moments/moments.js">
@@ -101,7 +102,7 @@
     </div></div>
   </section>
 
-  <section class="section" id="visit" aria-labelledby="visit-h">
+  <section class="section" id="visit" data-place="visit" aria-labelledby="visit-h">
     <div class="wrap">
       <h2 id="visit-h" class="type-moment">Рашпилевская улица, центр</h2>
       <div class="grid grid--top visit__split">
