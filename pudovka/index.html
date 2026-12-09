@@ -191,7 +191,7 @@
       </ol>
     </div>
   </section>
-  <script>if (matchMedia('(pointer: coarse)').matches) { const s = document.getElementById('first'); s.removeAttribute('data-moment'); s.classList.add('first--still'); }</script>
+  <script>if (matchMedia('(pointer: coarse)').matches) { const s = document.getElementById('first'); s.removeAttribute('data-moment'); s.classList.add('first--still'); document.querySelector('#visit [data-moment]')?.removeAttribute('data-moment'); }</script>
 
 </main>
 
