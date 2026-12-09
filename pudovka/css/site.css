@@ -49,7 +49,10 @@
 }
 @media (max-width: 639px) {
   .booking__photo { display: none; }
-  .type-moment { font-size: clamp(40px, 11vw, 56px); margin: 0 0 var(--s-6); }
+  .type-moment { font-size: 30px; margin: 0 0 var(--s-6); }
+  .prices__label { font-size: 18px; }
+  .visit .hours { grid-template-columns: minmax(0, 1fr) auto; }
+  .visit .hours dd { text-align: right; }
 }
 .credits > summary::after { content: "Авторы"; }
 .booking__form .form { column-gap: var(--gutter); }
@@ -57,9 +60,6 @@
   #prices { --h: 2; }
   #visit .develop { aspect-ratio: 16 / 9; }
   .strip > figure { aspect-ratio: 4 / 5; }
-}
-@media (max-width: 639px) {
-  #visit .develop { aspect-ratio: 16 / 9; }
 }
 @media (min-width: 1024px) and (max-width: 1279px) {
   .type-moment { margin: 0 0 var(--s-5); }
@@ -91,3 +91,6 @@ html { -webkit-tap-highlight-color: transparent; }
 .first--still .mo-ph__ch h3 { font: var(--display-weight) var(--t-h3)/1.2 var(--font-display); letter-spacing: var(--display-tracking); margin: 0 0 var(--s-2); }
 .first--still .mo-ph__ch p { margin: 0; max-width: 52ch; }
 @media (min-width: 640px) { .first--still .mo-ph__list { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gutter); } }
+@media (pointer: coarse) {
+  .hero .hero__bg, .hero .hero__bg > img { clip-path: none !important; scale: none !important; transition: none !important; }
+}
