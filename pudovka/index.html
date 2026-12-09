@@ -37,7 +37,7 @@
   --font-display: "EB Garamond", Georgia, serif;
   --font-text: "Jost", system-ui, sans-serif;
   --display-weight: 400;
-  --display-tracking: -0.012em;
+  --display-tracking: -0.018em;
 }
 </style>
 <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
@@ -52,7 +52,7 @@
 <header class="nav">
   <div class="wrap nav__bar">
     <a class="skip-link" href="#top">К содержанию</a>
-    <a class="nav__logo" href="#top"><span class="mark" data-mark="arc" aria-hidden="true"></span>Пудовка</a>
+    <a class="nav__logo" href="#top"><span class="mark" data-mark="arc" aria-hidden="true"></span><span translate="no">Пудовка</span></a>
     <nav class="nav__links" id="site-menu" aria-label="Основное меню">
       <div class="nav__item"><a class="nav__link" href="#visit">Адрес</a></div>
       <div class="nav__item">
@@ -62,7 +62,7 @@
             <a class="menu-card span-4" href="#prices-gym">
               <div class="panel"><img class="frame__img" src="img/giri-400.webp" srcset="img/giri-400.webp 400w, img/giri-800.webp 800w" sizes="384px" width="800" height="600" alt="Зелёные гири разного веса на резиновом полу" data-source="stand-in" data-subject="гири"></div>
               <span class="t-card">Зал</span>
-              <span class="t-small muted">Месяц без ограничений, 4 900 ₽</span>
+              <span class="t-small muted">Месяц без ограничений, 4&nbsp;900&nbsp;₽</span>
             </a>
             <a class="menu-card span-4" href="#prices-coach">
               <div class="panel"><img class="frame__img" src="img/doska-400.webp" srcset="img/doska-400.webp 400w, img/doska-800.webp 800w" sizes="384px" width="800" height="600" alt="Таблица весов, написанная мелом на чёрной доске" data-source="stand-in" data-subject="доска с весами"></div>
@@ -72,7 +72,7 @@
             <a class="menu-card span-4" href="#prices-sauna">
               <div class="panel"><img class="frame__img" src="img/kamenka-400.webp" srcset="img/kamenka-400.webp 400w, img/kamenka-800.webp 800w" sizes="384px" width="800" height="600" alt="Каменка и полок в деревянной бане" data-source="stand-in" data-subject="баня"></div>
               <span class="t-card">Баня</span>
-              <span class="t-small muted">После тренировки, 450 ₽</span>
+              <span class="t-small muted">После тренировки, 450&nbsp;₽</span>
             </a>
           </div>
         </div>
@@ -138,28 +138,28 @@
         <div class="prices__group span-4" id="prices-gym">
           <h3 class="prices__label">Зал</h3>
           <ul class="rows" data-assumed>
-            <li><span class="rows__name">Разовое посещение</span><span class="rows__value" data-assumed>690 ₽</span></li>
-            <li><span class="rows__name">Месяц без ограничений</span><span class="rows__value" data-assumed>4 900 ₽</span></li>
-            <li><span class="rows__name">Три месяца</span><span class="rows__value" data-assumed>12 600 ₽</span></li>
-            <li><span class="rows__name">Утренний месяц, до 12:00</span><span class="rows__value" data-assumed>3 300 ₽</span></li>
+            <li><span class="rows__name">Разовое посещение</span><span class="rows__value" data-assumed>690&nbsp;₽</span></li>
+            <li><span class="rows__name">Месяц без ограничений</span><span class="rows__value" data-assumed>4&nbsp;900&nbsp;₽</span></li>
+            <li><span class="rows__name">Три месяца</span><span class="rows__value" data-assumed>12&nbsp;600&nbsp;₽</span></li>
+            <li><span class="rows__name">Утренний месяц, до 12:00</span><span class="rows__value" data-assumed>3&nbsp;300&nbsp;₽</span></li>
           </ul>
         </div>
         <div class="prices__group span-4" id="prices-coach">
           <h3 class="prices__label">С тренером</h3>
           <ul class="rows">
             <li><span class="rows__name">Первая тренировка, 90 минут</span><span class="rows__value">бесплатно</span></li>
-            <li><span class="rows__name">Персональная тренировка</span><span class="rows__value" data-assumed>2 200 ₽</span></li>
-            <li><span class="rows__name">Восемь персональных</span><span class="rows__value" data-assumed>15 800 ₽</span></li>
-            <li><span class="rows__name">Группа до четырёх, 8 занятий</span><span class="rows__value" data-assumed>9 600 ₽</span></li>
+            <li><span class="rows__name">Персональная тренировка</span><span class="rows__value" data-assumed>2&nbsp;200&nbsp;₽</span></li>
+            <li><span class="rows__name">8 персональных тренировок</span><span class="rows__value" data-assumed>15&nbsp;800&nbsp;₽</span></li>
+            <li><span class="rows__name">Группа до 4 человек, 8 занятий</span><span class="rows__value" data-assumed>9&nbsp;600&nbsp;₽</span></li>
           </ul>
         </div>
         <div class="prices__group span-4" id="prices-sauna">
           <h3 class="prices__label">Баня</h3>
           <ul class="rows">
-            <li><span class="rows__name">После тренировки, 90 минут</span><span class="rows__value" data-assumed>450 ₽</span></li>
-            <li><span class="rows__name">На компанию до шести, 2 часа</span><span class="rows__value" data-assumed>3 900 ₽</span></li>
-            <li><span class="rows__name">Дубовый веник</span><span class="rows__value" data-assumed>350 ₽</span></li>
-            <li><span class="rows__name">Полотенце и простыня</span><span class="rows__value" data-assumed>150 ₽</span></li>
+            <li><span class="rows__name">После тренировки, 90 минут</span><span class="rows__value" data-assumed>450&nbsp;₽</span></li>
+            <li><span class="rows__name">На компанию до 6 человек, 2 часа</span><span class="rows__value" data-assumed>3&nbsp;900&nbsp;₽</span></li>
+            <li><span class="rows__name">Дубовый веник</span><span class="rows__value" data-assumed>350&nbsp;₽</span></li>
+            <li><span class="rows__name">Полотенце и простыня</span><span class="rows__value" data-assumed>150&nbsp;₽</span></li>
           </ul>
         </div>
       </div>
@@ -179,7 +179,7 @@
         <li class="mo-ph__ch">
           <figure class="mo-ph__pic"><picture><source media="(max-width: 1023px)" srcset="img/doska-pt-800.webp 800w, img/doska-pt-1200.webp 1200w" sizes="100vw" width="1200" height="1500"><img src="img/doska-1920.webp" srcset="img/doska-1000.webp 1000w, img/doska-1920.webp 1920w" sizes="100vw" alt="Рука указывает на таблицу результатов, написанную мелом на чёрной доске" width="1920" height="1280" loading="lazy" decoding="async" data-source="stand-in" data-subject="доска с весами"></picture></figure>
           <h3>Разговор и разминка</h3>
-          <p>Тренер спросит, чем вы занимались раньше и что беспокоит, и запишет мелом веса, с которых начнёте. Потом двадцать минут разминки.</p>
+          <p>Тренер спросит, чем вы занимались раньше и что беспокоит, и запишет мелом веса, с которых начнёте. Потом 20 минут разминки.</p>
         </li>
         <li class="mo-ph__ch">
           <figure class="mo-ph__pic"><picture><source media="(max-width: 1023px)" srcset="img/stoika-pt-800.webp 800w, img/stoika-pt-1200.webp 1200w" sizes="100vw" width="1200" height="1500"><img src="img/stoika-1920.webp" srcset="img/stoika-1000.webp 1000w, img/stoika-1920.webp 1920w" sizes="100vw" alt="Силовая рама с грифом и скамьёй, за ней ряд таких же рам" width="1920" height="1325" loading="lazy" decoding="async" data-source="stand-in" data-subject="силовая рама"></picture></figure>
@@ -206,7 +206,7 @@
       </div>
       <div class="grid grid--top booking__grid">
         <div class="booking__form span-6">
-          <form class="form" action="mailto:zapis@pudovka.example" method="post" enctype="text/plain" data-endpoint="" data-sent="Заявка на пробную тренировку принята. Перезвоним в течение двух часов." data-sending="Отправляем" data-failed="Не отправилось: пропала связь. Всё, что вы написали, на месте, попробуйте ещё раз." data-fix="Осталось поправить: {n}." novalidate>
+          <form class="form" action="mailto:zapis@pudovka.example" method="post" enctype="text/plain" data-endpoint="" data-sent="Заявка на пробную тренировку принята. Перезвоним в течение двух часов." data-sending="Отправляем…" data-failed="Не отправилось: пропала связь. Всё, что вы написали, на месте, попробуйте ещё раз." data-fix="Осталось поправить: {n}." novalidate>
             <div class="field"><label for="f-name">Имя</label>
               <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="f-name-err">
               <p class="field__error" id="f-name-err" hidden>Напишите, как к вам обращаться.</p></div>
@@ -227,7 +227,7 @@
     <div class="closing__links">
       <div class="grid">
         <div class="span-4 stack-4">
-          <a class="nav__logo" href="#top"><span class="mark" data-mark="arc" aria-hidden="true"></span>Пудовка</a>
+          <a class="nav__logo" href="#top"><span class="mark" data-mark="arc" aria-hidden="true"></span><span translate="no">Пудовка</span></a>
           <p class="footer__lede">Силовой зал и баня на дровах в центре Краснодара.</p>
         </div>
         <div class="span-2 footer__col"><h3>Зал</h3><ul><li><a href="#prices">Цены</a></li><li><a href="#first">Первый визит</a></li></ul></div>

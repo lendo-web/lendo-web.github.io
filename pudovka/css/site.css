@@ -82,3 +82,5 @@ a, button, label, summary { touch-action: manipulation; }
 @media (min-width: 800px) and (max-width: 1023px) and (min-height: 1100px) {
   .strip > figure { aspect-ratio: 2 / 3; }
 }
+html { -webkit-tap-highlight-color: transparent; }
+.prices__group, .booking { scroll-margin-top: calc(var(--nav, 72px) + var(--s-5)); }
