@@ -1,0 +1,211 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "К содержанию" [ref=e4] [cursor=pointer]:
+        - /url: "#top"
+      - link "Пудовка" [ref=e5] [cursor=pointer]:
+        - /url: "#top"
+      - navigation "Основное меню" [ref=e8]:
+        - link "Адрес" [ref=e10] [cursor=pointer]:
+          - /url: "#visit"
+        - link "Цены" [ref=e12] [cursor=pointer]:
+          - /url: "#prices"
+        - link "Первый визит" [ref=e16] [cursor=pointer]:
+          - /url: "#first"
+        - link "Баня" [ref=e18] [cursor=pointer]:
+          - /url: "#prices-sauna"
+      - link "Записаться на пробную" [ref=e20] [cursor=pointer]:
+        - /url: "#booking"
+  - main [ref=e21]:
+    - region "Силовой зал с баней на Рашпилевской" [ref=e22]:
+      - img "Бамперные блины в стойках на резиновом полу силового зала, за ними ряды гантелей" [ref=e24]
+      - generic [ref=e27]:
+        - heading "Силовой зал с баней на Рашпилевской" [level=1] [ref=e28]
+        - paragraph [ref=e29]: Помосты, свободные веса и баня на дровах. Каждый день с 7:00 до 23:00.
+        - link "Записаться на пробную" [ref=e31] [cursor=pointer]:
+          - /url: "#booking"
+    - region "Рашпилевская улица, центр" [ref=e34]:
+      - generic [ref=e35]:
+        - heading "Рашпилевская улица, центр" [level=2] [ref=e36]
+        - generic [ref=e37]:
+          - generic [ref=e38]:
+            - generic [ref=e39]:
+              - generic [ref=e40]:
+                - generic [ref=e41]: Рашпилевская улица,Центральный округ, Краснодар
+                - link "Проложить маршрут →" [ref=e42] [cursor=pointer]:
+                  - /url: https://www.openstreetmap.org/search?query=%D0%A0%D0%B0%D1%88%D0%BF%D0%B8%D0%BB%D0%B5%D0%B2%D1%81%D0%BA%D0%B0%D1%8F%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D0%B4%D0%B0%D1%80
+              - generic [ref=e44]:
+                - term [ref=e45]: Зал
+                - definition [ref=e46]: 7:00–23:00
+                - term [ref=e47]: Баня
+                - definition [ref=e48]: 12:00–22:30
+            - list [ref=e49]:
+              - listitem [ref=e50]:
+                - generic [ref=e51]: Вход
+                - generic [ref=e52]: Со двора, без ступенек
+              - listitem [ref=e53]:
+                - generic [ref=e54]: Раздевалка
+                - generic [ref=e55]: Душ, фен, шкафчик на замке
+          - figure [ref=e56]:
+            - img "Силовой зал с красными рамами и зеркалами вдоль стены, на полу гантели и скамьи" [ref=e57]
+    - region "Абонементы и цены" [ref=e58]:
+      - generic [ref=e59]:
+        - generic [ref=e60]:
+          - heading "Абонементы и цены" [level=2] [ref=e62]
+          - paragraph [ref=e63]:
+            - text: Первая тренировка с тренером бесплатно.
+            - link "Как она проходит →" [ref=e64] [cursor=pointer]:
+              - /url: "#first"
+        - generic [ref=e65]:
+          - generic [ref=e66]:
+            - heading "Зал" [level=3] [ref=e67]
+            - list [ref=e68]:
+              - listitem [ref=e69]:
+                - generic [ref=e70]: Разовое посещение
+                - generic [ref=e71]: 690 ₽
+              - listitem [ref=e72]:
+                - generic [ref=e73]: Месяц без ограничений
+                - generic [ref=e74]: 4 900 ₽
+              - listitem [ref=e75]:
+                - generic [ref=e76]: Три месяца
+                - generic [ref=e77]: 12 600 ₽
+              - listitem [ref=e78]:
+                - generic [ref=e79]: Утренний месяц, до 12:00
+                - generic [ref=e80]: 3 300 ₽
+          - generic [ref=e81]:
+            - heading "С тренером" [level=3] [ref=e82]
+            - list [ref=e83]:
+              - listitem [ref=e84]:
+                - generic [ref=e85]: Первая тренировка, 90 минут
+                - generic [ref=e86]: бесплатно
+              - listitem [ref=e87]:
+                - generic [ref=e88]: Персональная тренировка
+                - generic [ref=e89]: 2 200 ₽
+              - listitem [ref=e90]:
+                - generic [ref=e91]: 8 персональных тренировок
+                - generic [ref=e92]: 15 800 ₽
+              - listitem [ref=e93]:
+                - generic [ref=e94]: Группа до 4 человек, 8 занятий
+                - generic [ref=e95]: 9 600 ₽
+          - generic [ref=e96]:
+            - heading "Баня" [level=3] [ref=e97]
+            - list [ref=e98]:
+              - listitem [ref=e99]:
+                - generic [ref=e100]: После тренировки, 90 минут
+                - generic [ref=e101]: 450 ₽
+              - listitem [ref=e102]:
+                - generic [ref=e103]: На компанию до 6 человек, 2 часа
+                - generic [ref=e104]: 3 900 ₽
+              - listitem [ref=e105]:
+                - generic [ref=e106]: Дубовый веник
+                - generic [ref=e107]: 350 ₽
+              - listitem [ref=e108]:
+                - generic [ref=e109]: Полотенце и простыня
+                - generic [ref=e110]: 150 ₽
+        - generic [ref=e111]:
+          - figure [ref=e112]:
+            - img "Олимпийский гриф с красными блинами на полу" [ref=e113]
+          - figure [ref=e114]:
+            - img "Чугунный блин на двадцать килограммов, подсвеченный снизу" [ref=e115]
+          - figure [ref=e116]:
+            - img "Металлическая чаша с магнезией у помоста" [ref=e117]
+          - figure [ref=e118]:
+            - img "Отлитая цифра 10 на чугунной гантели крупным планом" [ref=e119]
+    - region "Как проходит первая тренировка" [ref=e120]:
+      - generic [ref=e121]:
+        - generic [ref=e122]:
+          - heading "Как проходит первая тренировка" [level=2] [ref=e123]
+          - paragraph [ref=e124]: Полтора часа с тренером, потом баня. Возьмите удобную обувь, остальное есть в зале.
+        - generic [ref=e125]:
+          - figure [ref=e126]:
+            - img "Рука указывает на таблицу результатов, написанную мелом на чёрной доске" [ref=e128]
+          - figure [ref=e129]:
+            - img "Силовая рама с грифом и скамьёй, за ней ряд таких же рам" [ref=e131]
+          - figure [ref=e132]:
+            - img "Деревянная парилка с полками в два яруса и печью у стены" [ref=e134]
+          - generic [ref=e135]:
+            - paragraph [aria-hidden] [ref=e136]: 01 / 03
+            - list [ref=e137]:
+              - listitem [ref=e138]:
+                - generic [ref=e139]:
+                  - heading "Разговор и разминка" [level=3] [ref=e140]
+                  - paragraph [ref=e141]: Тренер спросит, чем вы занимались раньше и что беспокоит, и запишет мелом веса, с которых начнёте. Потом 20 минут разминки.
+              - listitem [ref=e142]:
+                - generic:
+                  - heading "Первые подходы в раме" [level=3]
+                  - paragraph: "Присед, жим и тяга: сначала с пустым грифом, потом с весом. Магнезия, лямки и пояс лежат на полке, тренер страхует каждый подход."
+              - listitem [ref=e143]:
+                - generic:
+                  - heading "Баня после зала" [level=3]
+                  - paragraph: Парилка до 85 градусов и купель с холодной водой. Баня после пробной тренировки за наш счёт.
+  - contentinfo "Запись на пробную тренировку" [ref=e144]:
+    - generic [ref=e145]:
+      - generic [ref=e146]:
+        - generic [ref=e147]:
+          - heading "Запись на пробную тренировку" [level=2] [ref=e148]
+          - paragraph [ref=e149]: Перезвоним в течение двух часов, с 9:00 до 21:00, и подберём время.
+        - generic [ref=e150]:
+          - generic [ref=e152]:
+            - generic [ref=e153]:
+              - generic [ref=e154]: Имя
+              - textbox "Имя" [ref=e155]
+              - text: "!"
+            - generic [ref=e156]:
+              - generic [ref=e157]: Телефон
+              - textbox "Телефон" [ref=e158]
+              - text: "!"
+            - generic [ref=e159]:
+              - checkbox "Даю согласие на обработку персональных данных и принимаю политику конфиденциальности" [ref=e160]
+              - generic [ref=e161]:
+                - text: Даю
+                - link "согласие на обработку персональных данных" [ref=e162] [cursor=pointer]:
+                  - /url: consent.html
+                - text: и принимаю
+                - link "политику конфиденциальности" [ref=e163] [cursor=pointer]:
+                  - /url: privacy.html
+              - text: "!"
+            - button "Записаться на пробную" [ref=e165] [cursor=pointer]
+            - status
+          - figure [ref=e166]:
+            - img "Человек хлопает ладонями в магнезии над мешочком" [ref=e167]
+      - generic [ref=e168]:
+        - generic [ref=e169]:
+          - generic [ref=e170]:
+            - link "Пудовка" [ref=e171] [cursor=pointer]:
+              - /url: "#top"
+            - paragraph [ref=e174]: Силовой зал и баня на дровах в центре Краснодара.
+          - generic [ref=e175]:
+            - heading "Зал" [level=3] [ref=e176]
+            - list [ref=e177]:
+              - listitem [ref=e178]:
+                - link "Цены" [ref=e179] [cursor=pointer]:
+                  - /url: "#prices"
+              - listitem [ref=e180]:
+                - link "Первый визит" [ref=e181] [cursor=pointer]:
+                  - /url: "#first"
+          - generic [ref=e182]:
+            - heading "Адрес" [level=3] [ref=e183]
+            - list [ref=e184]:
+              - listitem [ref=e185]:
+                - link "Рашпилевская улица" [ref=e186] [cursor=pointer]:
+                  - /url: "#visit"
+              - listitem [ref=e187]:
+                - link "Как добраться" [ref=e188] [cursor=pointer]:
+                  - /url: https://www.openstreetmap.org/search?query=%D0%A0%D0%B0%D1%88%D0%BF%D0%B8%D0%BB%D0%B5%D0%B2%D1%81%D0%BA%D0%B0%D1%8F%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D0%B4%D0%B0%D1%80
+          - generic [ref=e189]:
+            - heading "Часы" [level=3] [ref=e190]
+            - list [ref=e191]:
+              - listitem [ref=e192]: Зал 7:00–23:00
+              - listitem [ref=e193]: Баня 12:00–22:30
+          - generic [ref=e194]:
+            - heading "Документы" [level=3] [ref=e195]
+            - list [ref=e196]:
+              - listitem [ref=e197]:
+                - link "Политика" [ref=e198] [cursor=pointer]:
+                  - /url: privacy.html
+              - listitem [ref=e199]:
+                - link "Согласие" [ref=e200] [cursor=pointer]:
+                  - /url: consent.html
+        - generic [ref=e201]:
+          - generic [ref=e202]: "© 2026 Пудовка. Учебный макет: название, адрес, часы и цены вымышлены."
+          - group [ref=e203]: Фотографии с Wikimedia Commons, изменён цвет и кадрАвторы

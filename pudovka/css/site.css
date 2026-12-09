@@ -84,3 +84,10 @@ a, button, label, summary { touch-action: manipulation; }
 }
 html { -webkit-tap-highlight-color: transparent; }
 .prices__group, .booking { scroll-margin-top: calc(var(--nav, 72px) + var(--s-5)); }
+.first--still .mo-ph__head p { margin-top: var(--s-3); max-width: 52ch; }
+.first--still .mo-ph__list { list-style: none; margin: var(--s-7) 0 0; padding: 0; display: grid; gap: var(--s-8); }
+.first--still .mo-ph__pic { margin: 0 0 var(--s-4); }
+.first--still .mo-ph__pic img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--r-lg); }
+.first--still .mo-ph__ch h3 { font: var(--display-weight) var(--t-h3)/1.2 var(--font-display); letter-spacing: var(--display-tracking); margin: 0 0 var(--s-2); }
+.first--still .mo-ph__ch p { margin: 0; max-width: 52ch; }
+@media (min-width: 640px) { .first--still .mo-ph__list { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gutter); } }
