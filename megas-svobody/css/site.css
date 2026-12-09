@@ -94,3 +94,12 @@ html { -webkit-tap-highlight-color: transparent; }
 @media (pointer: coarse) {
   .hero .hero__bg, .hero .hero__bg > img { clip-path: none !important; scale: none !important; transition: none !important; }
 }
+@media (max-width: 639px) {
+  main > .hero--place { --photo: min(118vw, 480px); }
+  main > .hero--place:has(> .hero__bg[data-phone-fill]):has(> .wrap) { grid-template-rows: calc(var(--photo) + var(--hgap)) auto; }
+  main > .hero--place:has(> .wrap) > .hero__bg[data-phone-fill] { height: var(--photo); }
+}
+@media (pointer: coarse) {
+  main > :is(section, .section):not(.hero), footer.closing { min-height: calc(var(--hm, var(--h, 1)) * var(--vh0, 100svh)); }
+  main > .hero { min-height: var(--vh0, 100svh); }
+}
