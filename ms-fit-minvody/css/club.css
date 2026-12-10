@@ -10,3 +10,4 @@ footer.closing input { background: #fff; color: #131313; }
 
 .footer__lede { font-family: var(--font-text); font-weight: 400; }
 .field--check input { accent-color: var(--p-ink); }
+@media (max-width: 639px) { .hero.hero--place #hero-h { font-size: 2.3rem; } }
