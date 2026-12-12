@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="ru" data-type="place" data-radius="soft" data-buttons="block" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; font-src 'self'; form-action 'self' mailto:; base-uri 'self'; object-src 'none'">
+<title>Фитнес-клуб, Минеральные Воды: пример сайта</title>
+<meta name="description" content="Фитнес-клуб, Минеральные Воды. Пример сайта, название и контакты скрыты.">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Фитнес-клуб, Минеральные Воды: пример сайта">
+<meta property="og:description" content="Фитнес-клуб, Минеральные Воды: пример сайта">
+<meta property="og:image" content="https://lendo-web.github.io/works/fitness/share.jpg">
+<meta property="og:url" content="https://lendo-web.github.io/works/fitness/">
+<meta property="og:locale" content="ru_RU">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#f4f3f1">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://lendo-web.github.io/works/fitness/">
+<link rel="preload" href="fonts/eb-garamond-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/jost-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/club.css">
+<style>
+:root {
+  --p-bg: #f4f3f1; --p-surface: #e7e5e1; --p-ink: #171717; --p-muted: #56534f;
+  --p-accent: #c8141c; --p-accent-ink: #ffffff; --p-action: #c8141c; --p-action-ink: #ffffff;
+  --p-inv-bg: #171717; --p-inv-surface: #242322; --p-inv-ink: #f4f3f1; --p-inv-muted: #a9a59f;
+  --p-inv-accent: #f4f3f1; --p-inv-accent-ink: #171717; --p-inv-action: #f4f3f1; --p-inv-action-ink: #171717;
+  --font-display: "EB Garamond", Georgia, serif;
+  --font-text: "Jost", system-ui, sans-serif;
+  --display-weight: 400;
+  --display-tracking: -0.018em;
+}
+.brand { font-family: var(--font-text); font-weight: 600; font-size: 1.05rem; letter-spacing: .22em; text-transform: uppercase; }
+.hero.hero--place #hero-h { font-size: clamp(2.5rem, 4vw, 3.9rem); }
+#dirs.ground-surface { --line: rgb(244 243 241 / .16); }
+#dirs .link { color: var(--p-inv-ink); }
+#first[data-moment] .mo-ph__pic > picture { display: block; width: 100%; height: 100%; }
+#first[data-moment] .mo-ph__pic img { width: 100%; height: 100%; object-fit: cover; aspect-ratio: auto; border-radius: 0; }
+</style>
+<script>if (matchMedia('(pointer: coarse)').matches) { const set = () => document.documentElement.style.setProperty('--vh0', innerHeight + 'px'); set(); addEventListener('orientationchange', () => setTimeout(set, 300)); }</script>
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="assets/moments/moments.js">
+<link rel="modulepreload" href="assets/moments/lib.js">
+<link rel="modulepreload" href="assets/moments/picture-develops/moment.js">
+<link rel="modulepreload" href="assets/moments/photo-chapters/moment.js">
+</head>
+<body>
+<header class="nav">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">К содержанию</a>
+    <a class="nav__logo" href="#top"><span class="brand" translate="no">Клуб</span></a>
+    <nav class="nav__links" id="site-menu" aria-label="Основное меню">
+      <div class="nav__item"><a class="nav__link" href="#visit">Адрес</a></div>
+      <div class="nav__item">
+        <a class="nav__link" href="#dirs">Направления <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="nav__menu">
+          <div class="wrap grid">
+            <a class="menu-card span-4" href="#dirs-gym">
+              <div class="panel"><img class="frame__img" src="img/menu-zal.webp" width="768" height="576" alt="Силовые рамы с цветными блинами у зеркальной стены"></div>
+              <span class="t-card">Силовая зона</span>
+              <span class="t-small muted">Рамы, рычажные тренажёры</span>
+            </a>
+            <a class="menu-card span-4" href="#dirs-gym">
+              <div class="panel"><img class="frame__img" src="img/menu-kardio.webp" width="768" height="576" alt="Беговые дорожки и эллипсы в светлом зале"></div>
+              <span class="t-card">Кардио</span>
+              <span class="t-small muted">Дорожки, эллипсы, велотренажёры</span>
+            </a>
+            <a class="menu-card span-4" href="#dirs-coach">
+              <div class="panel"><img class="frame__img" src="img/menu-trener.webp" width="768" height="576" alt="Гантельный ряд и скамьи на фоне красного баннера"></div>
+              <span class="t-card">С тренером</span>
+              <span class="t-small muted">Персональные и онлайн-занятия</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="nav__item"><a class="nav__link" href="#first">Внутри</a></div>
+      <div class="nav__item"><a class="nav__link" href="#contact">Контакты</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="#booking">Записаться</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Меню">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero hero--place" data-enter aria-labelledby="hero-h">
+    <picture class="hero__bg" data-phone-fill>
+      <source media="(max-width: 639px)" srcset="img/hero-phone.webp" width="768" height="960">
+      <img src="img/hero.webp" width="1400" height="910" alt="Силовая зона с рычажными тренажёрами и шахматным полом" style="--ly-pos: 50% 55%" fetchpriority="high" decoding="async">
+    </picture>
+    <div class="wrap"><div class="hero-text">
+      <div class="hero__text">
+        <h1 id="hero-h">Фитнес&#8209;клуб <em>в&nbsp;Минеральных Водах</em></h1>
+        <p class="hero__lead">Силовая зона, свободные веса и кардио. 5,0 на Яндекс Картах по 170 оценкам, открыто каждый день до 22:00.</p>
+        <div class="btn-row"><a class="btn btn--primary" href="#booking">Записаться на тренировку<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a></div>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="section" id="visit" data-place="visit" aria-labelledby="visit-h">
+    <div class="wrap">
+      <h2 id="visit-h" class="type-moment">Адрес и часы</h2>
+      <div class="grid grid--top visit__split">
+        <div class="visit visit--card span-6">
+          <div class="visit__cols">
+            <div class="visit__col stack-4">
+              <address class="visit__address">Улица, дом и как найти вход</address>
+              <a class="link" href="#contact">Проложить маршрут</a>
+            </div>
+            <div class="visit__col">
+              <dl class="hours" data-tz="Europe/Moscow"><dt data-days="mon-fri">Пн–Пт</dt><dd>9:00–22:00</dd><dt data-days="sat-sun">Сб–Вс</dt><dd>10:00–22:00</dd></dl>
+            </div>
+          </div>
+          <ul class="visit__rows">
+            <li><span>Телефон</span><span><a class="link" href="#contact">по телефону</a></span></li>
+            <li><span>Городской</span><span><a class="link" href="#contact">+7 87922 5-00-18</a></span></li>
+            <li><span>Вход</span><span>Красный фасад с вывеской</span></li>
+          </ul>
+        </div>
+        <figure class="pl-photo pl-photo--end develop span-6 start-7" style="--pl-r: 1.3333" data-moment="picture-develops"><img src="img/visit.webp" width="1024" height="768" alt="Зал клуба" decoding="async"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section ground-surface" id="dirs" aria-labelledby="dirs-h">
+    <div class="wrap">
+      <div class="section-head">
+        <div><h2 id="dirs-h">Направления клуба</h2></div>
+        <p>Стоимость абонемента зависит от срока и занятий с тренером. Администратор подскажет, <a class="link" href="#booking">оставьте телефон</a>.</p>
+      </div>
+      <div class="grid grid--top prices__groups">
+        <div class="prices__group span-6" id="dirs-gym">
+          <h3 class="prices__label">Зал</h3>
+          <ul class="rows">
+            <li><span class="rows__name">Силовая зона</span><span class="rows__value">рамы, блоки</span></li>
+            <li><span class="rows__name">Свободные веса</span><span class="rows__value">гантели</span></li>
+            <li><span class="rows__name">Кардиозона</span><span class="rows__value">дорожки у окон</span></li>
+          </ul>
+        </div>
+        <div class="prices__group span-6" id="dirs-coach">
+          <h3 class="prices__label">С тренером</h3>
+          <ul class="rows">
+            <li><span class="rows__name">Персональный тренер</span><span class="rows__value">один на один</span></li>
+            <li><span class="rows__name">Онлайн-занятия</span><span class="rows__value">из дома</span></li>
+            <li><span class="rows__name">Для беременных</span><span class="rows__value">мягкая нагрузка</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="strip">
+        <figure><img src="img/sq-1.webp" width="600" height="600" alt="Тренажёр для спины в длинном светлом зале" loading="lazy" decoding="async"></figure>
+        <figure><img src="img/sq-2.webp" width="600" height="600" alt="Панель беговой дорожки крупным планом" loading="lazy" decoding="async"></figure>
+        <figure><img src="img/sq-3.webp" width="600" height="600" alt="Тренажёры и скамьи вдоль зеркал с красной полосой" loading="lazy" decoding="async"></figure>
+        <figure><img src="img/sq-4.webp" width="600" height="600" alt="Тренажёрный зал" loading="lazy" decoding="async"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="first" data-moment="photo-chapters" aria-labelledby="first-h">
+    <div class="wrap mo-ph">
+      <div class="mo-ph__head"><h2 id="first-h">Что внутри клуба</h2><p>Шахматный пол, красная подсветка и ухоженные тренажёры: в отзывах отдельно пишут, что за залом следят.</p></div>
+      <ol class="mo-ph__list">
+        <li class="mo-ph__ch">
+          <figure class="mo-ph__pic"><picture><source media="(max-width: 1023px)" srcset="img/ch-sila-pt.webp" width="768" height="960"><img src="img/ch-sila.webp" alt="Силовая зона со скамьями и рамой с блинами" width="1024" height="682" loading="lazy" decoding="async"></picture></figure>
+          <h3>Силовая зона</h3>
+          <p>Рамы, скамьи и рычажные тренажёры на все группы мышц.</p>
+        </li>
+        <li class="mo-ph__ch">
+          <figure class="mo-ph__pic"><picture><source media="(max-width: 1023px)" srcset="img/ch-kardio-pt.webp" width="768" height="960"><img src="img/ch-kardio.webp" alt="Ряд беговых дорожек у окон под красной подсветкой" width="1024" height="682" loading="lazy" decoding="async"></picture></figure>
+          <h3>Кардиозона</h3>
+          <p>Ряд беговых дорожек вдоль окон, рядом эллипсы и велотренажёры.</p>
+        </li>
+        <li class="mo-ph__ch">
+          <figure class="mo-ph__pic"><picture><source media="(max-width: 1023px)" srcset="img/ch-vesa-pt.webp" width="768" height="960"><img src="img/ch-vesa.webp" alt="Гантельный ряд, регулируемые скамьи и скамья Скотта" width="1024" height="682" loading="lazy" decoding="async"></picture></figure>
+          <h3>Свободные веса</h3>
+          <p>Гантельный ряд, регулируемые скамьи и скамья Скотта у красной стены.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+  <script>if (matchMedia('(pointer: coarse)').matches) { const s = document.getElementById('first'); s.removeAttribute('data-moment'); s.classList.add('first--still'); document.querySelector('#visit [data-moment]')?.removeAttribute('data-moment'); }</script>
+
+</main>
+
+<footer class="footer closing" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta booking" id="booking">
+      <div class="booking__head">
+        <h2 id="close-h">Запись в</h2>
+        <p>Оставьте телефон, администратор перезвонит и подберёт время для первой тренировки.</p>
+      </div>
+      <div class="grid grid--top booking__grid">
+        <div class="booking__form span-6">
+          <form class="form" action="#" method="post" enctype="text/plain" data-endpoint="" data-sent="Заявка принята. Администратор перезвонит вам." data-sending="Отправляем…" data-failed="Не отправилось: пропала связь. Всё, что вы написали, на месте, попробуйте ещё раз." data-fix="Осталось поправить: {n}." novalidate>
+            <div class="field"><label for="f-name">Имя</label>
+              <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="f-name-err">
+              <p class="field__error" id="f-name-err" hidden>Напишите, как к вам обращаться.</p></div>
+            <div class="field"><label for="f-phone">Телефон</label>
+              <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required pattern="[0-9+()\-\s]{10,}" aria-describedby="f-phone-err">
+              <p class="field__error" id="f-phone-err" hidden>Напишите телефон с кодом, минимум десять цифр.</p></div>
+            <div class="field field--check">
+              <input id="f-consent" name="consent" type="checkbox" required aria-describedby="f-consent-err">
+              <label for="f-consent">Даю согласие на обработку персональных данных</label>
+              <p class="field__error" id="f-consent-err" hidden>Без согласия мы не сможем перезвонить.</p></div>
+            <div class="btn-row"><button class="btn btn--primary" type="submit">Записаться</button></div>
+            <p class="form__status" role="status" data-form-status></p>
+          </form>
+        </div>
+        <figure class="pl-photo pl-photo--end booking__photo span-6 start-7" style="--pl-r: 1.3333"><img src="img/booking.webp" width="768" height="576" alt="Силовые тренажёры у зеркал с красной полосой" loading="lazy" decoding="async"></figure>
+      </div>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-4 stack-4">
+          <a class="nav__logo" href="#top"><span class="brand" translate="no">Клуб</span></a>
+          <p class="footer__lede">Фитнес-клуб в Минеральных Водах.</p>
+        </div>
+        <div class="span-2 footer__col"><h3>Клуб</h3><ul><li><a href="#dirs">Направления</a></li><li><a href="#first">Внутри</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Адрес</h3><ul><li><a href="#visit">22-го Партсъезда</a></li><li><a href="#contact">Как добраться</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Часы</h3><ul><li>Пн–Пт 9:00–22:00</li><li>Сб–Вс 10:00–22:00</li></ul></div>
+        <div class="span-2 footer__col"><h3>Телефон</h3><ul><li><a href="#contact">по телефону</a></li></ul></div>
+      </div>
+      <div class="footer__legal">
+        <span>Пример сайта, название и контакты заведения скрыты. &copy; 2026, Минеральные Воды</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<nav class="actionbar" aria-label="Быстрые действия">
+  <a class="btn btn--primary" href="#booking">Записаться</a>
+</nav>
+
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
+</body>
+</html>

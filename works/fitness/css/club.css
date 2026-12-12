@@ -1,0 +1,14 @@
+
+#hero-h, #visit-h, #dirs-h, #first-h, #close-h { text-transform: uppercase; letter-spacing: -0.01em; line-height: .95; }
+#hero-h em { font-style: normal; color: var(--p-accent); }
+#hero-h, .type-moment { hyphens: manual; overflow-wrap: normal; word-break: normal; }
+#dirs.ground-surface { background: var(--p-inv-bg); color: var(--p-inv-ink); --ink: var(--p-inv-ink); --muted: var(--p-inv-muted); --line: rgb(19 19 19 / .14); }
+#dirs .prices__label { color: #ff7a7f; }
+#dirs .link { color: var(--p-inv-ink); }
+
+footer.closing .booking__form { background: var(--p-surface); }
+footer.closing input { background: #fff; color: #131313; }
+
+.footer__lede { font-family: var(--font-text); font-weight: 400; }
+.field--check input { accent-color: var(--p-ink); }
+@media (max-width: 639px) { html .hero.hero--place #hero-h { font-size: 2.1rem; } }

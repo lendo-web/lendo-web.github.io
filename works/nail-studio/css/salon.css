@@ -1,0 +1,31 @@
+:root { --r-lg: 22px; }
+body { background: var(--d-bg); }
+.btn { border-radius: 999px; }
+.btn--primary { background: var(--d-1); color: #fff; border-color: var(--d-1); }
+.nav { background: color-mix(in srgb, var(--d-bg) 92%, transparent); }
+.brand { color: var(--p-ink); }
+
+main > .hero--place { background: var(--d-2); position: relative; }
+.hero.hero--place #hero-h { font-size: clamp(2.6rem, 4.6vw, 4.5rem); line-height: 1.02; }
+#hero-h em { font-style: normal; color: var(--d-1); }
+.sticker { position: absolute; z-index: 3; right: clamp(16px, 5vw, 80px); top: calc(var(--photo, 60vh) - 66px); width: 124px; height: 124px; border-radius: 50%; background: var(--d-bg); border: 1px solid var(--d-1); outline: 6px solid var(--d-bg); color: var(--d-1); display: grid; place-content: center; text-align: center; pointer-events: none; }
+.sticker b { display: block; font: 400 2.4rem/1 var(--font-display); }
+.sticker span { font: 500 .66rem/1.35 var(--font-text); letter-spacing: .14em; text-transform: uppercase; }
+
+#visit .type-moment { color: var(--p-ink); }
+#visit .visit--card { background: var(--d-2); border-radius: var(--r-lg); }
+#visit .pl-photo, #visit .pl-photo img { border-radius: 999px 999px var(--r-lg) var(--r-lg); }
+
+#prices.ground-surface { background: var(--d-2); }
+#prices .prices__label { color: var(--d-1); }
+.strip > figure { border-radius: 999px 999px var(--r-lg) var(--r-lg); }
+
+#first .mo-ph__pic, #first .mo-ph__pic img { border-radius: var(--r-lg); }
+#first .mo-ph__panel { background: var(--d-bg); border-radius: 16px; }
+#first .mo-ph__ch h3 { color: var(--d-1); }
+
+footer.closing { background: var(--d-2); }
+footer.closing .booking__form { background: var(--d-bg); border-radius: var(--r-lg); }
+footer.closing .booking__photo, footer.closing .booking__photo img { border-radius: 999px 999px var(--r-lg) var(--r-lg); }
+@media (max-width: 1023px) { #visit .visit--card { padding: 22px; } }
+@media (max-width: 639px) { .sticker { width: 100px; height: 100px; top: calc(var(--photo) - 56px); } .sticker b { font-size: 1.9rem; } }

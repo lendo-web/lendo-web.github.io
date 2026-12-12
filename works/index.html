@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Давид: сайты для местного бизнеса</title>
+<meta name="description" content="Примеры сайтов для барбершопов, ногтевых студий, залов и сервисов. Названия и контакты заведений скрыты.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f4f1ec">
+<style>
+@font-face { font-family: "EB Garamond"; src: url("fonts/eb-garamond-cyrillic.woff2") format("woff2"); font-weight: 400 500; font-display: swap; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: "EB Garamond"; src: url("fonts/eb-garamond-latin.woff2") format("woff2"); font-weight: 400 500; font-display: swap; unicode-range: U+0000-00FF, U+2000-206F; }
+@font-face { font-family: "Jost"; src: url("fonts/jost-cyrillic.woff2") format("woff2"); font-weight: 400 500; font-display: swap; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: "Jost"; src: url("fonts/jost-latin.woff2") format("woff2"); font-weight: 400 500; font-display: swap; unicode-range: U+0000-00FF, U+2000-206F; }
+:root { --bg: #f4f1ec; --ink: #1c1a17; --muted: #6a645c; --accent: #8a5a2b; --line: #ddd6cc; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 400 17px/1.55 "Jost", system-ui, sans-serif; }
+.wrap { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+header { padding: 72px 0 56px; }
+h1 { font: 400 clamp(2.4rem, 6vw, 4.6rem)/1.02 "EB Garamond", Georgia, serif; letter-spacing: -0.02em; margin: 0 0 24px; max-width: 14ch; }
+h1 em { font-style: italic; color: var(--accent); }
+.lead { max-width: 52ch; color: var(--muted); margin: 0; }
+.grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px 32px; padding-bottom: 96px; }
+.work { display: block; color: inherit; text-decoration: none; }
+.work figure { margin: 0 0 16px; border-radius: 14px; overflow: hidden; aspect-ratio: 16 / 10; background: var(--line); }
+.work img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top; transition: scale .5s cubic-bezier(.2,.7,.2,1); }
+.work:hover img { scale: 1.02; }
+.work h2 { font: 400 1.6rem/1.2 "EB Garamond", Georgia, serif; margin: 0 0 4px; }
+.work p { margin: 0; color: var(--muted); font-size: 15px; }
+.work span { display: inline-block; margin-top: 10px; border-bottom: 1px solid var(--accent); color: var(--ink); font-weight: 500; font-size: 15px; }
+footer { border-top: 1px solid var(--line); padding: 40px 0 56px; color: var(--muted); font-size: 15px; }
+footer b { color: var(--ink); font-weight: 500; }
+@media (max-width: 720px) { header { padding: 48px 0 40px; } .grid { grid-template-columns: minmax(0, 1fr); gap: 40px; padding-bottom: 64px; } }
+@media (prefers-reduced-motion: reduce) { .work img { transition: none; } }
+</style>
+</head>
+<body>
+<header class="wrap">
+  <h1>Сайты для <em>местного</em> бизнеса</h1>
+  <p class="lead">Делаю сайты для барбершопов, студий красоты, залов и автосервисов. Сначала собираю черновик из ваших фото и цен с Яндекс Карт, бесплатно. Ниже примеры, названия и контакты заведений скрыты.</p>
+</header>
+<main class="wrap grid">
+  <a class="work" href="barbershop/"><figure><img src="img/barbershop.webp" width="1200" height="750" alt="Сайт барбершопа: тёмный зал, кожаные кресла"></figure><h2>Барбершоп</h2><p>Москва. Прайс, атмосфера зала, запись.</p><span>Открыть сайт</span></a>
+  <a class="work" href="nail-studio/"><figure><img src="img/nail-studio.webp" width="1200" height="750" alt="Сайт ногтевой студии в розовых тонах"></figure><h2>Ногтевая студия</h2><p>Москва. Работы мастеров крупно, цены, запись.</p><span>Открыть сайт</span></a>
+  <a class="work" href="manicure/"><figure><img src="img/manicure.webp" width="1200" height="750" alt="Сайт студии маникюра со светлым залом"></figure><h2>Студия маникюра</h2><p>Москва. Зал, цены за комплекс, работы.</p><span>Открыть сайт</span></a>
+  <a class="work" href="beauty-salon/"><figure><img src="img/beauty-salon.webp" width="1200" height="750" alt="Сайт студии красоты в стиле лофт"></figure><h2>Студия красоты</h2><p>Москва. Маникюр, педикюр, брови и волосы.</p><span>Открыть сайт</span></a>
+  <a class="work" href="gym/"><figure><img src="img/gym.webp" width="1200" height="750" alt="Сайт силового зала с баней"></figure><h2>Силовой зал</h2><p>Краснодар. Абонементы, первая тренировка, баня.</p><span>Открыть сайт</span></a>
+  <a class="work" href="fitness-club/"><figure><img src="img/fitness-club.webp" width="1200" height="750" alt="Сайт фитнес-клуба с видом на горы"></figure><h2>Фитнес-клуб</h2><p>Пятигорск. Зал, группы, бар, абонементы.</p><span>Открыть сайт</span></a>
+  <a class="work" href="fitness/"><figure><img src="img/fitness.webp" width="1200" height="750" alt="Сайт фитнес-клуба в красно-белых тонах"></figure><h2>Фитнес-клуб</h2><p>Минеральные Воды. Кардио, силовая зона, цены.</p><span>Открыть сайт</span></a>
+  <a class="work" href="auto-body/"><figure><img src="img/auto-body.webp" width="1200" height="750" alt="Сайт кузовного сервиса с синим капотом"></figure><h2>Кузовной ремонт</h2><p>Краснодар. Цены, этапы ремонта, мото.</p><span>Открыть сайт</span></a>
+</main>
+<footer class="wrap"><b>Давид.</b> Хотите такой же для своего бизнеса? Напишите в Директ, соберу черновик под вас.</footer>
+</body>
+</html>
