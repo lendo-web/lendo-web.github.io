@@ -123,3 +123,4 @@ p { margin: 0; }
 ::selection { background: var(--action); color: var(--action-ink); }
 h1, h2 { text-wrap: balance; }
 .hero__lead, .order__steps p { text-wrap: pretty; }
+.pair__note { margin-top: var(--s-1); font-size: var(--t-small); color: var(--muted); }
