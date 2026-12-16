@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Matreshka: файлы</title>
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<style>
+@font-face { font-family: "EB Garamond"; src: url("../fonts/eb-garamond-cyrillic.woff2") format("woff2"); font-weight: 400 500; font-display: swap; unicode-range: U+0400-045F; }
+@font-face { font-family: "EB Garamond"; src: url("../fonts/eb-garamond-latin.woff2") format("woff2"); font-weight: 400 500; font-display: swap; unicode-range: U+0000-00FF, U+2000-206F; }
+@font-face { font-family: "Jost"; src: url("../fonts/jost-cyrillic.woff2") format("woff2"); font-weight: 400 500; font-display: swap; unicode-range: U+0400-045F; }
+@font-face { font-family: "Jost"; src: url("../fonts/jost-latin.woff2") format("woff2"); font-weight: 400 500; font-display: swap; unicode-range: U+0000-00FF, U+2000-206F; }
+:root { --bg: #211e23; --bg-2: #2b272e; --text: #f3ebe1; --soft: #cfc4bb; --line: rgba(243,235,225,.16); --gold: #c8a46c; --serif: "EB Garamond", Georgia, serif; --sans: "Jost", system-ui, sans-serif; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 400 18px/1.5 var(--sans); -webkit-font-smoothing: antialiased; }
+.page { max-width: 520px; margin: 0 auto; padding: 36px 20px calc(40px + env(safe-area-inset-bottom)); }
+h1 { font: 500 36px/1.05 var(--serif); margin: 0 0 12px; }
+.how { color: var(--soft); margin: 0 0 8px; }
+h2 { font: 500 24px/1.2 var(--serif); margin: 36px 0 12px; }
+.files { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.files a { display: block; padding: 16px 18px; border-radius: 10px; box-shadow: inset 0 0 0 1px var(--line); color: var(--text); text-decoration: none; font-weight: 500; }
+.files a:active { background: var(--bg-2); }
+.files a:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+.files span { display: block; font-weight: 400; font-size: 15px; color: var(--soft); margin-top: 2px; }
+.back { display: inline-block; margin-top: 36px; color: var(--gold); }
+</style>
+</head>
+<body>
+<main class="page">
+  <h1>Файлы Matreshka</h1>
+  <p class="how">Нажмите на файл и выберите «Загрузить». Он сохранится в телефон: приложение «Файлы», папка «Загрузки». Если файл просто откроется, нажмите внизу «Поделиться» и «Сохранить в Файлы».</p>
+  <p class="how">В типографию нужен только первый файл, визитка в PDF.</p>
+  <h2>Для типографии</h2>
+  <ul class="files">
+    <li><a href="vizitka-94x54-pechat.pdf" download>Визитка для печати<span>PDF, обе стороны. Этот файл отдать в типографию</span></a></li>
+    <li><a href="vizitka-licevaya-300dpi.png" download>Визитка, лицевая сторона<span>картинка, если типография попросит картинки</span></a></li>
+    <li><a href="vizitka-oborot-300dpi.png" download>Визитка, оборот<span>картинка, если типография попросит картинки</span></a></li>
+    <li><a href="znak-matreshka.pdf" download>Матрёшка в PDF<span>для наклеек и вывески, любой размер без потери качества</span></a></li>
+    <li><a href="znak-matreshka.svg" download>Матрёшка в SVG<span>то же для типографии, на телефоне не открывается, это нормально</span></a></li>
+  </ul>
+  <h2>Для соцсетей</h2>
+  <ul class="files">
+    <li><a href="avatarka-temnaya.png" download>Аватарка на тёмном</a></li>
+    <li><a href="avatarka-svetlaya.png" download>Аватарка на светлом</a></li>
+    <li><a href="znak-chorny-fon.png" download>Большая матрёшка на чёрном</a></li>
+    <li><a href="logotip-temny-fon.png" download>Логотип с надписью</a></li>
+    <li><a href="logotip-dlya-storis-prozrachny.png" download>Логотип без фона<span>для тёмных сторис</span></a></li>
+    <li><a href="znak-prozrachny.png" download>Матрёшка без фона</a></li>
+  </ul>
+  <a class="back" href="../">Ваша страничка</a>
+</main>
+</body>
+</html>
