@@ -35,10 +35,10 @@
 html, body { overflow-x: clip; }
 body { margin: 0; background: var(--bg); color: var(--text); font: 400 18px/1.5 var(--sans); -webkit-font-smoothing: antialiased; }
 .page { max-width: 460px; margin: 0 auto; padding: 36px 20px calc(32px + env(safe-area-inset-bottom)); }
-.brand { display: flex; align-items: center; gap: 16px; }
-.brand svg { width: 64px; height: auto; flex: none; }
-.brand__name { margin: 0; font: 500 24px/1 var(--serif); letter-spacing: .14em; }
-.brand__sub { margin: 8px 0 0; font: 400 14px/1 var(--sans); letter-spacing: .1em; color: var(--gold); }
+.brand { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 14px; }
+.brand svg { width: 76px; height: auto; flex: none; }
+.brand__name { margin: 0 0 0 .14em; font: 500 26px/1 var(--serif); letter-spacing: .14em; }
+.brand__sub { margin: 8px 0 0 .1em; font: 400 14px/1 var(--sans); letter-spacing: .1em; color: var(--gold); }
 h1 { margin: 44px 0 16px; font: 500 clamp(38px, 11vw, 48px)/.98 var(--serif); letter-spacing: -0.02em; text-wrap: balance; }
 .intro { margin: 0 0 28px; color: var(--soft); max-width: 34ch; }
 .actions { display: grid; gap: 12px; }
@@ -101,8 +101,8 @@ footer { margin-top: 40px; color: var(--faint); font-size: 14px; }
       Написать в WhatsApp
     </a>
     <div class="row">
-      <a class="btn btn--line" href="#max" hidden>Макс</a>
-      <a class="btn btn--line" href="https://t.me/JULIJAS1">Написать в Telegram</a>
+      <a class="btn btn--line" href="https://max.ru/u/f9LHodD0cOJnuMpM4M6J_39dB0_caO5-dMatp7kq-BRB52zE9cSxUw6U2VM">Макс</a>
+      <a class="btn btn--line" href="https://t.me/JULIJAS1">Telegram</a>
     </div>
   </div>
 
