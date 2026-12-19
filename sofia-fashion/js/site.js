@@ -49,7 +49,7 @@
     <article class="card">
       <button class="icon-btn card__fav" type="button" data-fav="${p.id}" aria-pressed="${wish.includes(p.id)}" aria-label="В избранное">${heart}</button>
       <a class="card__img" href="#${p.id}" data-quick="${p.id}" aria-label="${p.name}: быстрый просмотр">${p.video ? `<video src="${p.video}" poster="${p.img}" muted loop playsinline autoplay preload="metadata" aria-hidden="true"></video>` : pic(p)}</a>
-      <div class="card__meta"><span>${p.name}</span><span class="card__price">Цена</span></div>
+      <div class="card__meta"><span class="card__name">${p.name}</span><span class="card__price">Цена</span></div>
     </article>`;
 
   for (const el of document.querySelectorAll('[data-list]')) {
