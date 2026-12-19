@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SOULÉ MAISON: женская одежда, новая коллекция</title>
+<meta name="description" content="SOULÉ MAISON: платья, костюмы и рубашки. Новинки, коллекции, подарочный сертификат, оплата на сайте.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="preload" href="fonts/eb-garamond-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/jost-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+<script>if (matchMedia('(pointer: coarse)').matches) { const set = () => document.documentElement.style.setProperty('--vh0', innerHeight + 'px'); set(); addEventListener('orientationchange', () => setTimeout(set, 300)); }</script>
+</head>
+<body>
+<a class="skip" href="#main">К содержимому</a>
+
+<header class="top" data-top>
+  <div class="top__in">
+    <div class="top__left">
+      <button class="icon-btn" type="button" data-open="menu" aria-label="Открыть меню" aria-controls="menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+      </button>
+      <nav class="top__nav" aria-label="Разделы">
+        <a href="#new">Новинки</a>
+        <a href="#collections">Коллекции</a>
+        <a href="#gift">Сертификат</a>
+        <a href="#sale">Sale</a>
+      </nav>
+    </div>
+    <a class="logo" href="#main" aria-label="SOULÉ MAISON, на главную">
+      <img class="logo__light" src="img/logo-white.png" alt="" width="900" height="111">
+      <img class="logo__dark" src="img/logo-black.png" alt="" width="900" height="111">
+    </a>
+    <div class="top__right">
+      <a class="top__text" href="#about">О нас</a>
+      <button class="icon-btn" type="button" data-open="wish" aria-label="Избранное">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></svg>
+        <span class="count" data-count="wish" hidden>0</span>
+      </button>
+      <button class="icon-btn" type="button" data-open="cart" aria-label="Корзина">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+        <span class="count" data-count="cart" hidden>0</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-label="Новая коллекция SOULÉ MAISON">
+    <h1 class="sr">SOULÉ MAISON</h1>
+    <video class="hero__video" autoplay muted loop playsinline preload="auto" poster="media/hero-wide.webp" data-hero-video>
+      <source src="media/hero-phone.mp4" type="video/mp4" media="(max-width: 760px)">
+      <source src="media/hero-wide.mp4" type="video/mp4">
+    </video>
+    <a class="hero__link" href="#new">Новая коллекция</a>
+    <button class="hero__pause" type="button" data-pause aria-pressed="false" aria-label="Остановить видео">
+      <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12M15 6v12"/></svg>
+      <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7Z"/></svg>
+    </button>
+  </section>
+
+  <section class="shelf" id="new" aria-labelledby="new-t">
+    <div class="head">
+      <h2 id="new-t">Новинки</h2>
+      <div class="head__tools">
+        <button class="arrow" type="button" data-scroll="-1" aria-label="Назад"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></button>
+        <button class="arrow" type="button" data-scroll="1" aria-label="Вперёд"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 6 6 6-6 6"/></svg></button>
+        <a class="more" href="#new">Все новинки</a>
+      </div>
+    </div>
+    <div class="rail" data-rail data-list="new" tabindex="0" aria-label="Новинки, листается вбок"></div>
+  </section>
+
+  <section class="cats" id="collections" aria-labelledby="col-t">
+    <h2 class="sr" id="col-t">Коллекции</h2>
+    <div class="cat">
+      <a class="cat__photo" href="#collections">
+        <img src="img/cat-dresses.webp" alt="Модель в красном платье в зрительном зале театра" width="1400" height="1867" loading="lazy">
+        <span class="cat__name">Платья</span>
+      </a>
+      <div class="cat__grid" data-list="dresses"></div>
+    </div>
+    <div class="cat cat--flip">
+      <a class="cat__photo" href="#collections">
+        <img src="img/cat-suits.webp" alt="Модель в белом костюме сидит в чёрном кожаном кресле" width="1400" height="2087" loading="lazy">
+        <span class="cat__name">Костюмы</span>
+      </a>
+      <div class="cat__grid" data-list="suits"></div>
+    </div>
+  </section>
+
+  <section class="look" aria-labelledby="look-t">
+    <div class="look__in">
+      <div class="look__photo">
+        <img src="img/look.webp" alt="Модель в белом жилете и юбке в интерьере с деревянными панелями" width="1200" height="1789" loading="lazy">
+      </div>
+      <div class="look__text">
+        <h2 id="look-t">Образ целиком</h2>
+        <p>Вещи с этого фото можно купить вместе или по отдельности.</p>
+        <ul class="look__list" data-list="look"></ul>
+        <button class="btn" type="button" data-add-look>Добавить образ в корзину</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="gift" id="gift" aria-labelledby="gift-t">
+    <div class="gift__card" aria-hidden="true">
+      <img class="gift__mono" src="img/mono-white.png" alt="" width="500" height="810">
+      <span class="gift__word">Подарочный сертификат</span>
+    </div>
+    <div class="gift__text">
+      <h2 id="gift-t">Подарочный сертификат</h2>
+      <p>Сумму выбирает тот, кто дарит. После оплаты сертификат сразу приходит на почту: можно переслать или распечатать.</p>
+      <a class="btn btn--line" href="#gift">Выбрать сумму</a>
+    </div>
+  </section>
+
+  <section class="sale" id="sale" aria-labelledby="sale-t">
+    <a class="sale__in" href="#sale">
+      <span class="sale__photo"><img src="img/sale.webp" alt="Модель в красном бархатном платье лежит среди красных шаров-сердец" width="1400" height="2087" loading="lazy"></span>
+      <span class="sale__field">
+        <h2 class="sale__word" id="sale-t">Sale</h2>
+        <span class="sale__go">Смотреть вещи со скидкой</span>
+      </span>
+    </a>
+  </section>
+
+  <section class="books" aria-labelledby="books-t">
+    <h2 id="books-t">Лукбуки</h2>
+    <div class="books__row">
+      <a class="book" href="#books-t"><span class="book__img"><img src="img/book-hotel.webp" alt="Модель в голубом атласном платье в номере отеля" width="1000" height="1500" loading="lazy"></span><span class="book__name">В отеле</span></a>
+      <a class="book" href="#books-t"><span class="book__img"><img src="img/book-theatre.webp" alt="Модель в красном платье в театральном зале" width="1000" height="1473" loading="lazy"></span><span class="book__name">В театре</span></a>
+      <a class="book" href="#books-t"><span class="book__img"><img src="img/book-roof.webp" alt="Чёрно-белое фото: модель в светлом платье на фоне чёрной ткани на крыше" width="1000" height="1792" loading="lazy"></span><span class="book__name">На крыше</span></a>
+    </div>
+  </section>
+
+  <section class="about" id="about" aria-labelledby="about-t">
+    <div class="about__img"><img src="img/about.webp" alt="Бобины ниток и лента с надписью SOULÉ MAISON" width="768" height="1344" loading="lazy"></div>
+    <div class="about__text">
+      <h2 id="about-t">О нас</h2>
+      <p>Здесь будет короткая история бренда твоими словами: как он появился, где и из чего шьёте, для кого эти вещи.</p>
+      <a class="more" href="#about">История бренда</a>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot__cols">
+    <div>
+      <h3>Покупателям</h3>
+      <a href="#main">Доставка и оплата</a>
+      <a href="#main">Обмен и возврат</a>
+      <a href="#main">Таблица размеров</a>
+      <a href="#gift">Подарочный сертификат</a>
+    </div>
+    <div>
+      <h3>Бренд</h3>
+      <a href="#about">О нас</a>
+      <a href="#books-t">Лукбуки</a>
+      <a href="#main">Контакты</a>
+    </div>
+    <div>
+      <h3>Контакты</h3>
+      <p class="muted">Телефон, WhatsApp, Telegram, Instagram и адрес шоурума появятся, когда пришлёшь.</p>
+    </div>
+    <form class="sub" data-sub novalidate>
+      <h3>Новости и закрытые продажи</h3>
+      <label class="sub__field"><span class="sr">Электронная почта</span><input type="email" name="email" placeholder="Электронная почта" autocomplete="email" required></label>
+      <label class="check"><input type="checkbox" name="consent" required><span>Даю <a href="#main">согласие на обработку персональных данных</a></span></label>
+      <label class="check"><input type="checkbox" name="ads"><span>Хочу получать письма о новинках и скидках</span></label>
+      <button class="btn" type="submit">Подписаться</button>
+      <p class="sub__msg" data-sub-msg aria-live="polite"></p>
+    </form>
+  </div>
+  <img class="foot__logo" src="img/logo-black.png" alt="SOULÉ MAISON" width="900" height="111" loading="lazy">
+  <div class="foot__base">
+    <span>© 2026 SOULÉ MAISON</span>
+    <span>Реквизиты ИП или ООО</span>
+    <a href="#main">Политика конфиденциальности</a>
+  </div>
+</footer>
+
+<div class="veil" data-veil hidden></div>
+
+<aside class="panel panel--left" id="menu" aria-label="Меню" hidden>
+  <div class="panel__top"><span class="panel__title">Меню</span><button class="icon-btn" type="button" data-close aria-label="Закрыть"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <nav class="menu" aria-label="Меню магазина">
+    <a class="menu__big" href="#new">Новинки</a>
+    <a class="menu__big" href="#collections">Коллекции</a>
+    <a class="menu__big" href="#gift">Подарочный сертификат</a>
+    <a class="menu__big" href="#sale">Sale</a>
+    <div class="menu__group">
+      <a href="#collections">Платья</a>
+      <a href="#collections">Костюмы</a>
+      <a href="#collections">Рубашки</a>
+      <a href="#collections">Смотреть всё</a>
+    </div>
+    <div class="menu__group">
+      <a href="#about">О нас</a>
+      <a href="#main">Контакты</a>
+      <a href="#main">Доставка и оплата</a>
+      <a href="#main">Обмен и возврат</a>
+    </div>
+  </nav>
+</aside>
+
+<aside class="panel" id="quick" aria-label="Товар" hidden>
+  <div class="panel__top"><span class="panel__title">Товар</span><button class="icon-btn" type="button" data-close aria-label="Закрыть"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <div class="quick" data-quick-box></div>
+</aside>
+
+<aside class="panel" id="wish" aria-label="Избранное" hidden>
+  <div class="panel__top"><span class="panel__title">Избранное</span><button class="icon-btn" type="button" data-close aria-label="Закрыть"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <div class="list" data-wish-list></div>
+</aside>
+
+<aside class="panel" id="cart" aria-label="Корзина" hidden>
+  <div class="panel__top"><span class="panel__title">Корзина</span><button class="icon-btn" type="button" data-close aria-label="Закрыть"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <div class="list" data-cart-list></div>
+  <div class="cart__foot" data-cart-foot hidden>
+    <label class="check"><input type="checkbox" data-wrap><span>Подарочная упаковка</span></label>
+    <p class="muted">Оформление на одной странице, без регистрации: имя, телефон, доставка, оплата картой, через СБП или частями.</p>
+    <button class="btn btn--wide" type="button" data-checkout>Перейти к оформлению</button>
+    <p class="muted small" data-checkout-msg aria-live="polite"></p>
+  </div>
+</aside>
+
+<div class="toast" data-toast role="status" aria-live="polite"></div>
+
+<script src="js/site.js" defer></script>
+</body>
+</html>
