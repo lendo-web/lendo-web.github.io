@@ -174,16 +174,21 @@ h3 { font-size: 20px; font-weight: 600; line-height: 1.3; }
 .calc__form .check { align-items: center; min-height: 48px; font-size: 16px; }
 
 .stage { position: relative; height: clamp(260px, 34vh, 380px); background: var(--stage); color: var(--base); overflow: hidden; }
-.stage canvas { display: block; width: 100%; height: calc(100% - 60px); touch-action: pan-y; cursor: grab; }
+.stage canvas { display: block; width: 100%; height: 100%; touch-action: pan-y; cursor: grab; }
 .stage canvas:active { cursor: grabbing; }
 .stage__label { position: absolute; left: 0; top: 0; padding: 2px 6px; border-radius: var(--r); background: var(--stage); font-size: 14px; font-weight: 600; white-space: nowrap; pointer-events: none; font-variant-numeric: tabular-nums; }
+.stage__label[data-side="left"]::after, .stage__label[data-side="right"]::after { content: ""; position: absolute; top: 50%; width: var(--lead, 0); height: 1px; background: var(--bronze-ink); }
+.stage__label[data-side="left"]::after { left: 100%; }
+.stage__label[data-side="right"]::after { right: 100%; }
 .stage__wait, .stage__fail { position: absolute; inset: 0; display: grid; place-items: center; padding: 20px; text-align: center; color: var(--ink-muted); pointer-events: none; }
 .stage__fail, .has-model .stage__wait, .no-model .stage__wait, .no-model .stage__tools { display: none; }
 .no-model .stage__fail { display: grid; }
 .stage__tools { position: absolute; right: 12px; bottom: 12px; display: flex; gap: 4px; }
 .stage__tools button { display: grid; place-items: center; min-width: 44px; height: 44px; border-radius: var(--r); background: var(--light); font-size: 14px; font-weight: 600; transition: background-color .2s; }
-.stage__tools [data-frame] { padding: 0 14px; }
-.stage__tools [data-frame][hidden] { display: none; }
+.stage__tools [data-frame], .stage__tools [data-cut] { padding: 0 14px; }
+.stage__tools .short { display: none; }
+.stage__note { position: absolute; left: 14px; bottom: 12px; display: flex; align-items: center; max-width: calc(100% - 130px); min-height: 44px; margin: 0; font-size: 14px; line-height: 1.3; }
+.stage__tools button[hidden] { display: none; }
 .stage__tools [aria-pressed="true"] { background: var(--base); color: var(--light); }
 .stage__tools svg { width: 20px; height: 20px; }
 .result { padding: 24px 28px 28px; }
@@ -365,6 +370,9 @@ dialog::backdrop { background: var(--backdrop); }
   .calc__tabs button { min-width: 0; padding: 8px 10px; }
   .calc { gap: 28px; }
   .stage { height: 280px; margin: 0 -20px; border-radius: 0; }
+  .stage__label { font-size: 13px; }
+  .stage__tools .long { display: none; }
+  .stage__tools .short { display: inline; }
   .result { padding: 24px 20px; }
   .group__in--checks { grid-template-columns: minmax(0, 1fr); }
   .calc__bar { margin: 24px -20px 0; padding-inline: 20px; }

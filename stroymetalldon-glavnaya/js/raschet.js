@@ -69,9 +69,16 @@ export const RASCHET = {
     model: (v, frameOnly) => ({
       type: 'zdanie', L: v['Длина'], W: v['Ширина'], H: v['Высота'], spans: spans(v), roof: v['Форма крыши'], frameOnly,
       cover: v['Работы: кровля'] && v['Кровля'], walls: v['Работы: стены'] && v['Стены'],
-      gates: v['Ворота'], doors: v['Двери'], windows: v['Окна'] > 0, gateSide: v['Назначение'] === 'Склад' ? 'long' : 'end',
+      gates: v['Ворота'], doors: v['Двери'], windows: v['Окна'], base: v['Работы: фундамент'] && v['Фундамент'], gutter: v['Водосток'], vents: v['Вентиляция'], lights: v['Освещение'], gateSide: v['Назначение'] === 'Склад' ? 'long' : 'end',
       shop: v['Назначение'] === 'Коммерческое здание', silos: v['Назначение'] === 'Сельхозобъект',
     }),
+    // Разрез стены и кровли: T и R это толщина в метрах. Для обычного утепления толщину на экране не подписываем
+    cut: (v) => {
+      const thick = (material) => (isPanel(material) ? v['Толщина панелей'] / 1000 : v['Утепление'] ? 0.15 : 0);
+      const wall = v['Работы: стены'] && v['Стены'];
+      const roof = v['Работы: кровля'] && v['Кровля'];
+      return (wall || roof) && { type: 'razrez', wall, roof, T: wall ? thick(wall) : 0, R: roof ? thick(roof) : 0 };
+    },
   },
 
   metall: {
@@ -126,7 +133,7 @@ export const RASCHET = {
         ],
       };
     },
-    model: (v, frameOnly) => ({ type: 'naves', L: v['Длина'], W: v['Ширина'], H: v['Высота'], roof: v['Форма крыши'], cover: v['Кровля'], frameOnly }),
+    model: (v, frameOnly) => ({ type: 'naves', L: v['Длина'], W: v['Ширина'], H: v['Высота'], roof: v['Форма крыши'], cover: v['Кровля'], frameOnly, gutter: v['Водосток'], lights: v['Освещение'] }),
   },
 
   zabor: {
@@ -152,7 +159,8 @@ export const RASCHET = {
         ],
       };
     },
-    model: (v) => ({ type: 'zabor', L: v['Длина'], H: v['Высота'], fill: v['Заполнение'], gate: v['Ворота'] !== 'Без ворот' && v['Ворота'] }),
+    model: (v) => ({ type: 'zabor', L: v['Длина'], H: v['Высота'], fill: v['Заполнение'], gate: v['Ворота'] !== 'Без ворот' && v['Ворота'], wickets: v['Калитка'], base: v['Основание'] }),
+    note: (v) => (v['Длина'] > (v['Ворота'] === 'Без ворот' ? 13 : 17) ? `Показан участок, в расчёте вся длина ${v['Длина'].toLocaleString('ru-RU')} м` : ''),
   },
 };
 

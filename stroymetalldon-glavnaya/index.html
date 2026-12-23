@@ -12,7 +12,7 @@
 <meta property="og:description" content="Здания из металлоконструкций в Ростове и области">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/Geologica-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/style.css?2">
+<link rel="stylesheet" href="css/style.css?3">
 <script>if (matchMedia('(pointer: coarse)').matches) { const set = () => document.documentElement.style.setProperty('--vh0', innerHeight + 'px'); set(); addEventListener('orientationchange', () => setTimeout(set, 300)); }</script>
 </head>
 <body>
@@ -262,8 +262,10 @@
             <span class="stage__label" data-label hidden></span><span class="stage__label" data-label hidden></span><span class="stage__label" data-label hidden></span>
             <p class="stage__wait">Загружаем 3D-модель</p>
             <p class="stage__fail">Браузер не показывает 3D, но расчёт работает</p>
+            <p class="stage__note" data-stage-note></p>
             <div class="stage__tools">
-              <button type="button" data-frame aria-pressed="false">Показать каркас</button>
+              <button type="button" data-frame aria-pressed="false"><span class="long">Показать каркас</span><span class="short">Каркас</span></button>
+              <button type="button" data-cut aria-pressed="false"><span class="long">Показать разрез</span><span class="short">Разрез</span></button>
               <button type="button" data-turn="-0.4" aria-label="Повернуть влево"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
               <button type="button" data-turn="0.4" aria-label="Повернуть вправо"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
             </div>

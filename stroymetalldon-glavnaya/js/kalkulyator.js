@@ -8,6 +8,7 @@ const form = $('[data-calc-form]');
 const state = Object.fromEntries(Object.keys(RASCHET).map((type) => [type, defaults(type)]));
 let current = 'zdanie';
 let frameOnly = false;
+let cutOpen = false;
 let model = null;
 
 const money = (n) => `${n.toLocaleString('ru-RU')} ₽`;
@@ -27,6 +28,8 @@ const render = () => {
   update();
 };
 
+const whole = () => ({ ...RASCHET[current].model(state[current], frameOnly), sizes: current !== 'metall' });
+
 const update = () => {
   const type = current;
   const v = state[type];
@@ -42,7 +45,12 @@ const update = () => {
   $('[data-lines]', root).innerHTML = lines.map(([name, sum]) => `<div><dt>${name}</dt><dd>${money(sum)}</dd></div>`).join('');
   $$('[data-offer], [data-pdf]', root).forEach((b) => { b.disabled = !total; });
   $('[data-frame]', root).hidden = type === 'metall' || type === 'zabor';
-  model?.update({ ...RASCHET[type].model(v, frameOnly), sizes: type !== 'metall' });
+  const cut = RASCHET[type].cut?.(v);
+  const cutButton = $('[data-cut]', root);
+  cutButton.hidden = !cut;
+  if (!cut) { cutOpen = false; cutButton.setAttribute('aria-pressed', false); }
+  $('[data-stage-note]', root).textContent = RASCHET[type].note?.(v) || '';
+  model?.update(cutOpen ? cut : whole());
 };
 
 export const openCalc = (type, values) => {
@@ -91,6 +99,15 @@ $$('[data-tab]', root).forEach((tab) => tab.addEventListener('click', () => open
 $('[data-frame]', root).addEventListener('click', (e) => {
   frameOnly = !frameOnly;
   e.currentTarget.setAttribute('aria-pressed', frameOnly);
+  cutOpen = false;
+  $('[data-cut]', root).setAttribute('aria-pressed', false);
+  update();
+});
+$('[data-cut]', root).addEventListener('click', (e) => {
+  cutOpen = !cutOpen;
+  e.currentTarget.setAttribute('aria-pressed', cutOpen);
+  frameOnly = false;
+  $('[data-frame]', root).setAttribute('aria-pressed', false);
   update();
 });
 $$('[data-turn]', root).forEach((b) => b.addEventListener('click', () => model?.turn(Number(b.dataset.turn))));
@@ -102,7 +119,7 @@ new IntersectionObserver(async ([entry], observer) => {
   observer.disconnect();
   try {
     const { createModel } = await import('./3d.min.js');
-    model = createModel(canvas, { labels: $$('[data-label]', root) });
+    model = createModel(canvas, { labels: $$('[data-label]', root), pad: 60 });
     root.classList.add('has-model');
     update();
   } catch {
@@ -114,7 +131,16 @@ const pdfButton = $('[data-pdf]', root);
 pdfButton.addEventListener('click', async () => {
   pdfButton.disabled = true;
   const { makePdf } = await import('./pdf.js');
-  const blob = await makePdf({ ...currentCalc(), picture: model?.snapshot() });
+  // В расчёт всегда идёт здание целиком, даже если на экране открыт разрез
+  let picture = null;
+  if (model) {
+    if (cutOpen) model.update(whole());
+    const shot = model.snapshot();
+    picture = Object.assign(document.createElement('canvas'), { width: shot.width, height: shot.height });
+    picture.getContext('2d').drawImage(shot, 0, 0);
+    if (cutOpen) update();
+  }
+  const blob = await makePdf({ ...currentCalc(), picture });
   const link = Object.assign(document.createElement('a'), { href: URL.createObjectURL(blob), download: 'raschet-stroymetalldon.pdf' });
   link.click();
   setTimeout(() => URL.revokeObjectURL(link.href), 60000);
