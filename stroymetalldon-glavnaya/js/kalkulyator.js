@@ -10,6 +10,8 @@ let current = 'zdanie';
 let frameOnly = false;
 let cutOpen = false;
 let model = null;
+let turned = false;
+const hint = $('[data-hint]', root);
 
 const money = (n) => `${n.toLocaleString('ru-RU')} ₽`;
 const fields = (type) => RASCHET[type].groups.flatMap((g) => g.fields);
@@ -50,6 +52,7 @@ const update = () => {
   cutButton.hidden = !cut;
   if (!cut) { cutOpen = false; cutButton.setAttribute('aria-pressed', false); }
   $('[data-stage-note]', root).textContent = RASCHET[type].note?.(v) || '';
+  hint.classList.toggle('is-off', turned || Boolean($('[data-stage-note]', root).textContent));
   model?.update(cutOpen ? cut : whole());
 };
 
@@ -110,10 +113,16 @@ $('[data-cut]', root).addEventListener('click', (e) => {
   $('[data-frame]', root).setAttribute('aria-pressed', false);
   update();
 });
-$$('[data-turn]', root).forEach((b) => b.addEventListener('click', () => model?.turn(Number(b.dataset.turn))));
+// Подсказка «Покрутите модель» исчезает, как только модель повернули
+const hideHint = () => { turned = true; hint.classList.add('is-off'); };
+$$('[data-turn]', root).forEach((b) => b.addEventListener('click', () => { model?.turn(Number(b.dataset.turn)); hideHint(); }));
 
 // 3D грузится, только когда посетитель подходит к калькулятору
 const canvas = $('[data-model]', root);
+let startX = null;
+canvas.addEventListener('pointerdown', (e) => { startX = e.clientX; });
+canvas.addEventListener('pointermove', (e) => { if (startX !== null && Math.abs(e.clientX - startX) > 8) hideHint(); });
+for (const name of ['pointerup', 'pointercancel']) canvas.addEventListener(name, () => { startX = null; });
 new IntersectionObserver(async ([entry], observer) => {
   if (!entry.isIntersecting) return;
   observer.disconnect();
