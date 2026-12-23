@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>СтройМеталлДон: здания из металлоконструкций в Ростове и области</title>
+<meta name="description" content="Ангары, склады, производственные и коммерческие здания, металлоконструкции, навесы и заборы. Ростов-на-Дону и область.">
+<meta name="theme-color" content="#1c2025">
+<meta property="og:title" content="СтройМеталлДон">
+<meta property="og:image" content="https://lendo-web.github.io/stroymetalldon-glavnaya/img/karkas.webp">
+<meta property="og:description" content="Здания из металлоконструкций в Ростове и области">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/SofiaSansExtraCondensed-700-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<script>if (matchMedia('(pointer: coarse)').matches) { const set = () => document.documentElement.style.setProperty('--vh0', innerHeight + 'px'); set(); addEventListener('orientationchange', () => setTimeout(set, 300)); }</script>
+</head>
+<body>
+<a class="skip" href="#main">К содержанию</a>
+
+<!-- Шапка: логотип, меню, телефон -->
+<header class="head">
+  <div class="wrap head__in">
+    <a class="logo" href="#main" aria-label="СтройМеталлДон, на главную"><svg class="logo__mark" viewBox="241 104 365 146" aria-hidden="true"><path fill="#f7dc0f" d="M241 155l40 25v70h-40zM252 150l167-46v32l-131 31zM606 155l-40 25v70h40zM596 150l-167-46v32l131 31z"/><path fill="#b9bcbf" d="M292 180l127-32v20l-99 26v56h-28zM328 203l91-24v19l-65 16v36h-26zM556 180l-127-32v20l99 26v56h28zM520 203l-91-24v19l65 16v36h26z"/></svg><span>СтройМеталлДон</span></a>
+    <nav class="nav" aria-label="Главное меню">
+      <div class="nav__item" data-menu>
+        <button class="nav__top" type="button" aria-expanded="false" aria-controls="menu-0">Строительство<svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button>
+        <div class="nav__list" id="menu-0">
+          <a href="#angar" data-usluga="angar">Строительство ангаров</a>
+          <a href="#sklad" data-usluga="sklad">Строительство складов</a>
+          <a href="#ceh" data-usluga="ceh">Строительство производственных цехов</a>
+          <a href="#kommer" data-usluga="kommer">Строительство коммерческих зданий</a>
+          <a href="#selhoz" data-usluga="selhoz">Строительство сельскохозяйственных объектов</a>
+          <a href="#bystro" data-usluga="bystro">Быстровозводимые здания</a>
+        </div>
+      </div>
+      <div class="nav__item" data-menu>
+        <button class="nav__top" type="button" aria-expanded="false" aria-controls="menu-1">Металлоконструкции<svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button>
+        <div class="nav__list" id="menu-1">
+          <a href="#izgotovlenie" data-usluga="izgotovlenie">Изготовление металлоконструкций</a>
+          <a href="#montazh" data-usluga="montazh">Монтаж металлоконструкций</a>
+          <a href="#karkas" data-usluga="karkas">Металлические каркасы зданий</a>
+          <a href="#fermy" data-usluga="fermy">Металлические фермы</a>
+          <a href="#usilenie" data-usluga="usilenie">Усиление существующих конструкций</a>
+          <a href="#naves" data-usluga="naves">Навесы</a>
+          <a href="#zabor" data-usluga="zabor">Заборы и ограждения</a>
+        </div>
+      </div>
+      <div class="nav__item"><a class="nav__top" href="#proekty">Наши проекты</a></div>
+      <div class="nav__item" data-menu>
+        <button class="nav__top" type="button" aria-expanded="false" aria-controls="menu-3">Калькуляторы<svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button>
+        <div class="nav__list" id="menu-3">
+          <a href="#raschet" data-calc="zdanie">Расчёт стоимости строительства здания</a>
+          <a href="#raschet" data-calc="metall">Расчёт стоимости металлоконструкций</a>
+          <a href="#raschet" data-calc="naves">Расчёт стоимости навеса</a>
+          <a href="#raschet" data-calc="zabor">Расчёт стоимости забора</a>
+        </div>
+      </div>
+      <div class="nav__item" data-menu>
+        <button class="nav__top" type="button" aria-expanded="false" aria-controls="menu-4">О компании<svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button>
+        <div class="nav__list" id="menu-4">
+          <a href="#kompaniya">О нас</a>
+          <a href="#" data-soon>Производство и оборудование</a>
+          <a href="#" data-soon>Команда</a>
+          <a href="#" data-soon>Сертификаты и документы</a>
+        </div>
+      </div>
+      <div class="nav__item" data-menu>
+        <button class="nav__top" type="button" aria-expanded="false" aria-controls="menu-5">Полезное<svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button>
+        <div class="nav__list" id="menu-5">
+          <a href="#" data-soon>Статьи</a>
+          <a href="#" data-soon>Часто задаваемые вопросы</a>
+        </div>
+      </div>
+      <div class="nav__item"><a class="nav__top" href="#kontakty">Контакты</a></div>
+    </nav>
+    <a class="head__tel" href="tel:+79518368085">+7 951 836-80-85</a>
+    <button class="burger" type="button" aria-label="Открыть меню" data-open="mobile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
+  </div>
+</header>
+
+<!-- Меню на телефоне: разделы раскрываются по нажатию -->
+<dialog class="mobile" id="mobile" aria-label="Меню">
+  <div class="mobile__top"><span class="logo"><svg class="logo__mark" viewBox="241 104 365 146" aria-hidden="true"><path fill="#f7dc0f" d="M241 155l40 25v70h-40zM252 150l167-46v32l-131 31zM606 155l-40 25v70h40zM596 150l-167-46v32l131 31z"/><path fill="#b9bcbf" d="M292 180l127-32v20l-99 26v56h-28zM328 203l91-24v19l-65 16v36h-26zM556 180l-127-32v20l99 26v56h28zM520 203l-91-24v19l65 16v36h26z"/></svg><span>СтройМеталлДон</span></span><button class="close" type="button" aria-label="Закрыть меню" data-close><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
+  <nav aria-label="Меню на телефоне">
+    <details name="mobile">
+      <summary>Строительство<svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></summary>
+      <div>
+          <a href="#angar" data-usluga="angar">Строительство ангаров</a>
+          <a href="#sklad" data-usluga="sklad">Строительство складов</a>
+          <a href="#ceh" data-usluga="ceh">Строительство производственных цехов</a>
+          <a href="#kommer" data-usluga="kommer">Строительство коммерческих зданий</a>
+          <a href="#selhoz" data-usluga="selhoz">Строительство сельскохозяйственных объектов</a>
+          <a href="#bystro" data-usluga="bystro">Быстровозводимые здания</a>
+      </div>
+    </details>
+    <details name="mobile">
+      <summary>Металлоконструкции<svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></summary>
+      <div>
+          <a href="#izgotovlenie" data-usluga="izgotovlenie">Изготовление металлоконструкций</a>
+          <a href="#montazh" data-usluga="montazh">Монтаж металлоконструкций</a>
+          <a href="#karkas" data-usluga="karkas">Металлические каркасы зданий</a>
+          <a href="#fermy" data-usluga="fermy">Металлические фермы</a>
+          <a href="#usilenie" data-usluga="usilenie">Усиление существующих конструкций</a>
+          <a href="#naves" data-usluga="naves">Навесы</a>
+          <a href="#zabor" data-usluga="zabor">Заборы и ограждения</a>
+      </div>
+    </details>
+    <a class="mobile__single" href="#proekty">Наши проекты</a>
+    <details name="mobile">
+      <summary>Калькуляторы<svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></summary>
+      <div>
+          <a href="#raschet" data-calc="zdanie">Расчёт стоимости строительства здания</a>
+          <a href="#raschet" data-calc="metall">Расчёт стоимости металлоконструкций</a>
+          <a href="#raschet" data-calc="naves">Расчёт стоимости навеса</a>
+          <a href="#raschet" data-calc="zabor">Расчёт стоимости забора</a>
+      </div>
+    </details>
+    <details name="mobile">
+      <summary>О компании<svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></summary>
+      <div>
+          <a href="#kompaniya">О нас</a>
+          <a href="#" data-soon>Производство и оборудование</a>
+          <a href="#" data-soon>Команда</a>
+          <a href="#" data-soon>Сертификаты и документы</a>
+      </div>
+    </details>
+    <details name="mobile">
+      <summary>Полезное<svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></summary>
+      <div>
+          <a href="#" data-soon>Статьи</a>
+          <a href="#" data-soon>Часто задаваемые вопросы</a>
+      </div>
+    </details>
+    <a class="mobile__single" href="#kontakty">Контакты</a>
+  </nav>
+  <a class="btn" href="tel:+79518368085">Позвонить</a>
+</dialog>
+
+<!-- Панель быстрой связи справа -->
+<aside class="side" aria-label="Быстрая связь">
+  <a href="tel:+79518368085" aria-label="Позвонить"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l1.5 4.5L8 10.5a12 12 0 0 0 5.5 5.5l2-2.5L20 15v4a1.5 1.5 0 0 1-1.600 1.5A15.5 15.5 0 0 1 3.5 5.600 1.5 1.5 0 0 1 5 4z"/></svg></a>
+  <a href="https://wa.me/79518368085" aria-label="Написать в WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.2-4A8 8 0 1 1 8 18.800z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.800-2.200-1.200-1 .9c-1-.4-1.800-1.200-2.200-2.200l.9-1L10.800 7.500z"/></svg></a>
+</aside>
+
+<main id="main">
+  <!-- Слайдер на весь экран: только крупные объекты -->
+  <section class="hero" data-slider aria-label="Главные направления" aria-roledescription="слайдер">
+    <div class="slide is-active" data-slide>
+      <img src="img/karkas.webp" width="1920" height="1050" alt="Металлический каркас здания" fetchpriority="high">
+      <div class="wrap slide__text"><h1>Здания из металло&shy;конструкций в&nbsp;Ростове и&nbsp;области</h1><p>Ангары, склады, цеха и коммерческие здания под задачи вашего бизнеса.</p><a class="btn" href="#raschet">Рассчитать стоимость</a></div>
+    </div>
+    <div class="slide" data-slide inert>
+      <img src="img/angar.webp" width="1920" height="1050" alt="Каркас большого ангара с фермами" loading="lazy">
+      <div class="wrap slide__text"><h2>Ангары и&nbsp;складские комплексы</h2><p>Для хранения, техники, логистики и распределительных центров.</p><a class="btn" href="#napravleniya">Смотреть направления</a></div>
+    </div>
+    <div class="slide" data-slide inert>
+      <img src="img/montazh.webp" width="1920" height="1050" alt="Кран поднимает балку на монтаже каркаса" loading="lazy">
+      <div class="wrap slide__text"><h2>Изготовление и&nbsp;монтаж каркасов</h2><p>Балки, колонны, фермы и усиление существующих конструкций.</p><a class="btn" href="#metall">Что изготавливаем</a></div>
+    </div>
+    <div class="wrap hero__nav">
+      <button type="button" data-prev aria-label="Предыдущий слайд"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button type="button" data-next aria-label="Следующий слайд"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+      <button type="button" data-pause aria-label="Остановить смену слайдов" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-pause" d="M9 6v12M15 6v12"/><path class="i-play" d="M8 5l11 7-11 7z"/></svg></button>
+      <div class="dots"><button type="button" data-dot aria-label="Слайд 1" aria-current="true"></button><button type="button" data-dot aria-label="Слайд 2"></button><button type="button" data-dot aria-label="Слайд 3"></button></div>
+    </div>
+  </section>
+
+  <!-- Основные направления строительства -->
+  <section class="section section--light" id="napravleniya">
+    <div class="wrap">
+      <div class="intro"><h2>Строительство зданий и&nbsp;сооружений из металло&shy;конструкций</h2><p>Создаём современные промышленные, коммерческие и сельскохозяйственные объекты с учётом задач вашего бизнеса.</p></div>
+      <div class="cards">
+        <article class="card">
+          <a class="card__img" href="#angar" data-usluga="angar" tabindex="-1" aria-hidden="true"><img src="img/m-angar.webp" width="960" height="640" alt="" loading="lazy"></a>
+          <h3>Строительство ангаров</h3>
+          <p>Многофункциональные металлические ангары для бизнеса, хранения техники и оборудования.</p>
+          <a class="more" href="#angar" data-usluga="angar" aria-label="Подробнее: Строительство ангаров">Подробнее</a>
+        </article>
+        <article class="card">
+          <a class="card__img" href="#sklad" data-usluga="sklad" tabindex="-1" aria-hidden="true"><img src="img/m-sklad.webp" width="960" height="640" alt="" loading="lazy"></a>
+          <h3>Строительство складов</h3>
+          <p>Складские здания, логистические комплексы и распределительные центры.</p>
+          <a class="more" href="#sklad" data-usluga="sklad" aria-label="Подробнее: Строительство складов">Подробнее</a>
+        </article>
+        <article class="card">
+          <a class="card__img" href="#ceh" data-usluga="ceh" tabindex="-1" aria-hidden="true"><img src="img/m-ceh.webp" width="960" height="640" alt="" loading="lazy"></a>
+          <h3>Производственные здания</h3>
+          <p>Промышленные предприятия, производственные цеха и технические сооружения.</p>
+          <a class="more" href="#ceh" data-usluga="ceh" aria-label="Подробнее: Производственные здания">Подробнее</a>
+        </article>
+        <article class="card">
+          <a class="card__img" href="#kommer" data-usluga="kommer" tabindex="-1" aria-hidden="true"><img src="img/m-kommer.webp" width="960" height="640" alt="" loading="lazy"></a>
+          <h3>Коммерческие здания</h3>
+          <p>Торговые павильоны, автосалоны, магазины и здания коммерческого назначения.</p>
+          <a class="more" href="#kommer" data-usluga="kommer" aria-label="Подробнее: Коммерческие здания">Подробнее</a>
+        </article>
+        <article class="card">
+          <a class="card__img" href="#selhoz" data-usluga="selhoz" tabindex="-1" aria-hidden="true"><img src="img/m-selhoz.webp" width="960" height="640" alt="" loading="lazy"></a>
+          <h3>Сельскохозяйственные объекты</h3>
+          <p>Зернохранилища, фермы, ангары для сельскохозяйственной техники.</p>
+          <a class="more" href="#selhoz" data-usluga="selhoz" aria-label="Подробнее: Сельскохозяйственные объекты">Подробнее</a>
+        </article>
+        <article class="card">
+          <a class="card__img" href="#bystro" data-usluga="bystro" tabindex="-1" aria-hidden="true"><img src="img/m-bystro.webp" width="960" height="640" alt="" loading="lazy"></a>
+          <h3>Быстровозводимые здания</h3>
+          <p>Здания на основе металлических каркасов с применением современных ограждающих конструкций.</p>
+          <a class="more" href="#bystro" data-usluga="bystro" aria-label="Подробнее: Быстровозводимые здания">Подробнее</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Преимущества -->
+  <section class="section" id="preimushchestva">
+    <div class="wrap">
+      <div class="intro"><h2>Почему бизнес выбирает «СтройМеталлДон»</h2><p>Ответственный подход к строительству: от первого расчёта до сдачи объекта.</p></div>
+      <dl class="why" data-reveal>
+        <div><dt><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M5 41V17l19-10 19 10v24M5 17h38M15 41V25h18v16M15 33h18"/></svg>Строительство под ключ</dt><dd>Комплексная реализация проекта: от проектирования и изготовления металлоконструкций до монтажа и сдачи объекта.</dd></div>
+        <div><dt><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M10 5h20l8 8v30H10zM30 5v8h8M17 21h14M17 28h14M17 35h8"/></svg>Прозрачная стоимость</dt><dd>Детализированная смета и согласование бюджета до начала строительных работ.</dd></div>
+        <div><dt><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 11h36v31H6zM6 20h36M15 6v9M33 6v9M14 28h8v7h-8z"/></svg>Соблюдение сроков</dt><dd>Планирование каждого этапа строительства согласно согласованному графику работ.</dd></div>
+        <div><dt><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M5 31h38v10H5zM12 31v5M19 31v5M26 31v5M33 31v5M14 25V7h20v18M14 13h20M24 13v12"/></svg>Контроль качества</dt><dd>Контроль материалов, изготовления металлоконструкций и качества монтажных работ на каждом этапе.</dd></div>
+        <div><dt><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6v7M24 13 9 42M24 13l15 29M14 32c6 4 14 4 20 0M24 6a3.5 3.5 0 1 0 .01 0"/></svg>Индивидуальные инженерные решения</dt><dd>Разрабатываем решения с учётом назначения объекта, требований заказчика и особенностей строительной площадки.</dd></div>
+        <div><dt><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M9 6h30v26H9zM16 14h16M16 21h10M31 26a6 6 0 1 0 .01 0M28 37v7l3-2 3 2v-7"/></svg>Ответственность и гарантии</dt><dd>Работа по официальному договору с закреплёнными обязательствами и гарантийными условиями.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- Реализованные проекты. Визуализации и пустые параметры заменим на объекты заказчика -->
+  <section class="section section--light" id="proekty">
+    <div class="wrap">
+      <div class="intro"><h2>Наши реализованные проекты</h2><p>От металлических каркасов до масштабных промышленных и коммерческих объектов. Оцените наш подход к строительству на примере выполненных работ.</p></div>
+      <div class="filter" role="group" aria-label="Категория проектов">
+        <button type="button" data-filter="" aria-pressed="true">Все проекты</button><button type="button" data-filter="angar" aria-pressed="false">Ангары</button><button type="button" data-filter="sklad" aria-pressed="false">Склады</button><button type="button" data-filter="prom" aria-pressed="false">Промышленные</button><button type="button" data-filter="kommer" aria-pressed="false">Коммерческие</button><button type="button" data-filter="metall" aria-pressed="false">Металлоконструкции</button>
+      </div>
+      <div class="works">
+        <a class="work" href="#angar" data-proekt="angar" data-kind="angar"><span class="work__img"><img src="img/m-p_angar.webp" width="960" height="640" alt="Строительство металлического ангара" loading="lazy"></span><b>Строительство металлического ангара</b><span class="work__facts"><span>Площадь</span><span>Регион</span><span>Год</span></span></a>
+        <a class="work" href="#sklad" data-proekt="sklad" data-kind="sklad"><span class="work__img"><img src="img/m-p_sklad.webp" width="960" height="640" alt="Складской комплекс" loading="lazy"></span><b>Складской комплекс</b><span class="work__facts"><span>Площадь</span><span>Регион</span><span>Год</span></span></a>
+        <a class="work" href="#ceh" data-proekt="ceh" data-kind="prom"><span class="work__img"><img src="img/m-p_ceh.webp" width="960" height="640" alt="Производственный цех" loading="lazy"></span><b>Производственный цех</b><span class="work__facts"><span>Площадь</span><span>Регион</span><span>Год</span></span></a>
+        <a class="work" href="#kommer" data-proekt="kommer" data-kind="kommer"><span class="work__img"><img src="img/m-p_kommer.webp" width="960" height="640" alt="Коммерческий объект" loading="lazy"></span><b>Коммерческий объект</b><span class="work__facts"><span>Площадь</span><span>Регион</span><span>Год</span></span></a>
+        <a class="work" href="#karkas" data-proekt="karkas" data-kind="metall"><span class="work__img"><img src="img/s-karkas.webp" width="960" height="640" alt="Монтаж металлического каркаса" loading="lazy"></span><b>Монтаж металлического каркаса</b><span class="work__facts"><span>Тоннаж</span><span>Регион</span><span>Год</span></span></a>
+        <a class="work" href="#usilenie" data-proekt="usilenie" data-kind="metall"><span class="work__img"><img src="img/s-uzel.webp" width="960" height="640" alt="Усиление несущих конструкций" loading="lazy"></span><b>Усиление несущих конструкций</b><span class="work__facts"><span>Объём работ</span><span>Регион</span><span>Год</span></span></a>
+        <a class="work" href="#naves1" data-proekt="naves1" data-kind="metall" data-extra hidden><span class="work__img"><img src="img/rabota-2.webp" width="1024" height="768" alt="Арочный навес у дома" loading="lazy"></span><b>Арочный навес у дома</b><span class="work__facts"><span>Площадь</span><span>Регион</span><span>Год</span></span></a>
+        <a class="work" href="#naves2" data-proekt="naves2" data-kind="metall" data-extra hidden><span class="work__img"><img src="img/rabota-3.webp" width="768" height="1024" alt="Навес на фермах" loading="lazy"></span><b>Навес на фермах</b><span class="work__facts"><span>Площадь</span><span>Регион</span><span>Год</span></span></a>
+        <a class="work" href="#naves3" data-proekt="naves3" data-kind="metall" data-extra hidden><span class="work__img"><img src="img/rabota-5.webp" width="768" height="1024" alt="Навес с прозрачной кровлей" loading="lazy"></span><b>Навес с прозрачной кровлей</b><span class="work__facts"><span>Площадь</span><span>Регион</span><span>Год</span></span></a>
+      </div>
+      <div class="works__end"><button class="btn" type="button" data-all>Смотреть все проекты</button><p>Пока здесь примеры оформления. Поставим ваши объекты, когда пришлёте фото и данные.</p></div>
+    </div>
+  </section>
+
+  <!-- Калькулятор: расценки в js/ceny.js, формулы в js/raschet.js -->
+  <section class="section" id="raschet" data-calc-root>
+    <div class="wrap">
+      <div class="intro"><h2>Рассчитайте стоимость вашего объекта</h2><p>Укажите основные параметры будущего здания и получите предварительный расчёт стоимости строительства.</p></div>
+      <div class="calc__tabs" role="group" aria-label="Что считаем">
+        <button type="button" data-tab="zdanie" aria-pressed="true">Здание</button><button type="button" data-tab="metall" aria-pressed="false">Металло&shy;конструкции</button><button type="button" data-tab="naves" aria-pressed="false">Навес</button><button type="button" data-tab="zabor" aria-pressed="false">Забор</button>
+      </div>
+      <div class="calc">
+        <div class="calc__side">
+          <div class="stage">
+            <canvas data-model role="img" aria-label="3D-модель объекта по выбранным размерам"></canvas>
+            <span class="stage__label" data-label hidden></span><span class="stage__label" data-label hidden></span><span class="stage__label" data-label hidden></span>
+            <p class="stage__wait">Загружаем 3D-модель</p>
+            <p class="stage__fail">Браузер не показывает 3D, но расчёт работает</p>
+            <div class="stage__tools">
+              <button type="button" data-frame aria-pressed="false">Показать каркас</button>
+              <button type="button" data-turn="-0.4" aria-label="Повернуть влево"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+              <button type="button" data-turn="0.4" aria-label="Повернуть вправо"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+            </div>
+          </div>
+          <div class="result">
+            <p class="result__label">Предварительная стоимость</p>
+            <p class="result__total" data-total aria-live="polite"></p>
+            <p class="result__facts" data-facts></p>
+            <details class="result__more"><summary>Из чего складывается<svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></summary><dl data-lines></dl></details>
+            <div class="result__go"><button class="btn" type="button" data-offer>Получить коммерческое предложение</button><button class="btn btn--line" type="button" data-pdf>Скачать расчёт в PDF</button></div>
+            <p class="result__note">Расценки пока примерные. Точная цена будет после инженерного расчёта с учётом нагрузок и условий строительства.</p>
+          </div>
+        </div>
+        <form class="calc__form" data-calc-form aria-label="Параметры объекта"></form>
+      </div>
+      <div class="calc__bar"><span><small>Предварительно</small><b data-total></b></span><button class="btn" type="button" data-offer>Получить КП</button></div>
+    </div>
+  </section>
+
+  <!-- Изготовление и монтаж металлоконструкций -->
+  <section class="section section--light" id="metall">
+    <div class="wrap">
+      <div class="intro"><h2>Изготовление и&nbsp;монтаж металло&shy;конструкций любой сложности</h2><p>Комплексные решения для промышленного, коммерческого и частного строительства. От отдельных металлических элементов до масштабных несущих конструкций.</p></div>
+      <div class="cards cards--four">
+        <article class="card">
+          <a class="card__img" href="#izgotovlenie" data-usluga="izgotovlenie" tabindex="-1" aria-hidden="true"><img src="img/s-rezka.webp" width="960" height="640" alt="" loading="lazy"></a>
+          <h3>Изготовление металлоконструкций</h3>
+          <p>Производство металлических конструкций по индивидуальным чертежам и технической документации заказчика.</p>
+          <a class="more" href="#izgotovlenie" data-usluga="izgotovlenie" aria-label="Подробнее: Изготовление металлоконструкций">Подробнее</a>
+        </article>
+        <article class="card">
+          <a class="card__img" href="#montazh" data-usluga="montazh" tabindex="-1" aria-hidden="true"><img src="img/s-montazh.webp" width="960" height="640" alt="" loading="lazy"></a>
+          <h3>Монтаж металлоконструкций</h3>
+          <p>Монтаж несущих и вспомогательных металлических конструкций зданий и сооружений.</p>
+          <a class="more" href="#montazh" data-usluga="montazh" aria-label="Подробнее: Монтаж металлоконструкций">Подробнее</a>
+        </article>
+        <article class="card">
+          <a class="card__img" href="#karkas" data-usluga="karkas" tabindex="-1" aria-hidden="true"><img src="img/s-karkas.webp" width="960" height="640" alt="" loading="lazy"></a>
+          <h3>Металлические каркасы зданий</h3>
+          <p>Изготовление и монтаж колонн, балок, связей и несущих каркасов.</p>
+          <a class="more" href="#karkas" data-usluga="karkas" aria-label="Подробнее: Металлические каркасы зданий">Подробнее</a>
+        </article>
+        <article class="card">
+          <a class="card__img" href="#fermy" data-usluga="fermy" tabindex="-1" aria-hidden="true"><img src="img/s-angar.webp" width="960" height="640" alt="" loading="lazy"></a>
+          <h3>Металлические фермы</h3>
+          <p>Изготовление и монтаж стропильных и подстропильных ферм для промышленных и коммерческих объектов.</p>
+          <a class="more" href="#fermy" data-usluga="fermy" aria-label="Подробнее: Металлические фермы">Подробнее</a>
+        </article>
+        <article class="card">
+          <a class="card__img" href="#usilenie" data-usluga="usilenie" tabindex="-1" aria-hidden="true"><img src="img/m-usilenie.webp" width="960" height="640" alt="" loading="lazy"></a>
+          <h3>Усиление несущих конструкций</h3>
+          <p>Усиление колонн, балок, перекрытий и существующих конструкций зданий.</p>
+          <a class="more" href="#usilenie" data-usluga="usilenie" aria-label="Подробнее: Усиление несущих конструкций">Подробнее</a>
+        </article>
+        <article class="card">
+          <a class="card__img" href="#nestandart" data-usluga="nestandart" tabindex="-1" aria-hidden="true"><img src="img/m-lestnitsa.webp" width="960" height="640" alt="" loading="lazy"></a>
+          <h3>Нестандартные металлоконструкции</h3>
+          <p>Изготовление металлических лестниц, площадок, эстакад и конструкций по индивидуальным проектам.</p>
+          <a class="more" href="#nestandart" data-usluga="nestandart" aria-label="Подробнее: Нестандартные металлоконструкции">Подробнее</a>
+        </article>
+        <article class="card">
+          <a class="card__img" href="#naves" data-usluga="naves" tabindex="-1" aria-hidden="true"><img src="img/m-naves.webp" width="960" height="640" alt="" loading="lazy"></a>
+          <h3>Металлические навесы</h3>
+          <p>Навесы для парковок, складских территорий, предприятий и частных объектов.</p>
+          <a class="more" href="#naves" data-usluga="naves" aria-label="Подробнее: Металлические навесы">Подробнее</a>
+        </article>
+        <article class="card">
+          <a class="card__img" href="#zabor" data-usluga="zabor" tabindex="-1" aria-hidden="true"><img src="img/m-zabor.webp" width="960" height="640" alt="" loading="lazy"></a>
+          <h3>Заборы и ограждения</h3>
+          <p>Изготовление и монтаж ограждений для промышленных территорий, коммерческих и частных объектов.</p>
+          <a class="more" href="#zabor" data-usluga="zabor" aria-label="Подробнее: Заборы и ограждения">Подробнее</a>
+        </article>
+      </div>
+      <div class="project"><div><h3>Есть готовый проект или чертежи?</h3><p>Предоставьте техническую документацию, и мы подготовим индивидуальное коммерческое предложение на изготовление и монтаж металлоконструкций.</p></div><button class="btn" type="button" data-order="Есть готовый проект, прошу рассчитать">Отправить проект на расчёт</button></div>
+    </div>
+  </section>
+
+  <!-- Этапы сотрудничества -->
+  <section class="section" id="etapy">
+    <div class="wrap">
+      <h2>Этапы сотрудничества</h2>
+      <ol class="steps">
+        <li><h3>Заявка</h3><p>Звоните или пишете, что нужно построить.</p></li>
+        <li><h3>Замер</h3><p>Приезжаем на площадку и снимаем размеры.</p></li>
+        <li><h3>Проект и смета</h3><p>Согласуем конструкцию и цену.</p></li>
+        <li><h3>Изготовление</h3><p>Готовим каркас и элементы под ваш проект.</p></li>
+        <li><h3>Монтаж</h3><p>Собираем на месте и сдаём объект.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- О компании: превью видео, по нажатию запускается -->
+  <section class="section section--panel" id="kompaniya">
+    <div class="wrap about">
+      <div class="video" data-video>
+        <video src="video/stroymetalldon.mp4" poster="img/ceh.webp" width="848" height="464" preload="none" playsinline></video>
+        <button type="button" aria-label="Смотреть видео о компании"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg><span>Смотреть видео</span></button>
+      </div>
+      <div>
+        <h2>Создаём надёжную основу для&nbsp;развития вашего бизнеса</h2>
+        <p>Компания «СтройМеталлДон» специализируется на строительстве промышленных и коммерческих зданий, изготовлении и монтаже металлоконструкций в <span class="nobr">Ростове-на-Дону</span>.</p>
+        <p>Наше основное направление: возведение ангаров, складских комплексов, производственных цехов и сооружений на основе металлических каркасов.</p>
+      </div>
+      <dl class="numbers">
+        <div><dt>12 лет</dt><dd>опыта в строительстве</dd></div>
+        <div><dt>200+</dt><dd>реализованных проектов</dd></div>
+        <div><dt>70&nbsp;000&nbsp;м²</dt><dd>построенных объектов</dd></div>
+        <div><dt>3540&nbsp;тонн</dt><dd>смонтированных металлоконструкций</dd></div>
+      </dl>
+      <div class="about__more">
+        <p>Мы понимаем, что строительство для бизнеса это долгосрочная инвестиция. Именно поэтому уделяем особое внимание качеству исполнения, рациональным техническим решениям, оптимизации затрат и соблюдению согласованных сроков.</p>
+        <p>Наша цель: создать функциональный и надёжный объект, соответствующий задачам вашего предприятия.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Форма заявки -->
+  <section class="section" id="zayavka">
+    <div class="wrap order">
+      <div><h2>Расскажите, что&nbsp;нужно построить</h2><p>Перезвоним, уточним размеры и подскажем по стоимости.</p></div>
+      <form id="form-main" novalidate data-form>
+        <div class="form" data-fields>
+          <label>Имя<input type="text" name="name" autocomplete="name"></label>
+          <label>Телефон<input type="tel" name="phone" autocomplete="tel" inputmode="tel" required aria-describedby="form-main-err"></label>
+          <label class="form__wide">Что нужно построить<textarea name="message" rows="3"></textarea></label>
+          <div class="files form__wide" data-files><label class="files__add"><input type="file" multiple accept=".pdf,.dwg,.dxf,.xlsx,.docx,.zip"><span>Прикрепить чертежи или ТЗ</span></label><small>PDF, DWG, DXF, XLSX, DOCX, ZIP до 20 МБ</small><p class="form__error" data-files-note role="alert"></p><ul></ul></div>
+          <input class="form__trap" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <label class="check form__wide"><input type="checkbox" name="agree" required><span>Даю <a href="#" data-soon>согласие на обработку персональных данных</a>, с <a href="#" data-soon>политикой</a> ознакомлен</span></label>
+          <p class="form__error form__wide" id="form-main-err" role="alert" hidden></p>
+          <button class="btn form__wide" type="submit">Отправить заявку</button>
+        </div>
+        <div class="form__done" tabindex="-1" role="status" hidden><p>Форма работает. На готовом сайте заявка придёт вам в Telegram в таком виде:</p><pre data-preview></pre><button class="btn btn--line" type="button" data-again>Заполнить ещё раз</button></div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<!-- Контакты и подвал -->
+<footer class="foot" id="kontakty">
+  <div class="wrap">
+    <div class="foot__contacts">
+      <a class="foot__tel" href="tel:+79518368085">+7 951 836-80-85</a>
+      <a class="btn btn--line" href="https://wa.me/79518368085">Написать в WhatsApp</a>
+      <p>Ростов-на-Дону и область</p>
+    </div>
+    <nav class="foot__map" aria-label="Все разделы">
+      <div><a class="foot__title" href="#napravleniya">Строительство</a>
+        <a href="#angar" data-usluga="angar">Строительство ангаров</a>
+        <a href="#sklad" data-usluga="sklad">Строительство складов</a>
+        <a href="#ceh" data-usluga="ceh">Строительство производственных цехов</a>
+        <a href="#kommer" data-usluga="kommer">Строительство коммерческих зданий</a>
+        <a href="#selhoz" data-usluga="selhoz">Строительство сельскохозяйственных объектов</a>
+        <a href="#bystro" data-usluga="bystro">Быстровозводимые здания</a></div>
+      <div><a class="foot__title" href="#metall">Металлоконструкции</a>
+        <a href="#izgotovlenie" data-usluga="izgotovlenie">Изготовление металлоконструкций</a>
+        <a href="#montazh" data-usluga="montazh">Монтаж металлоконструкций</a>
+        <a href="#karkas" data-usluga="karkas">Металлические каркасы зданий</a>
+        <a href="#fermy" data-usluga="fermy">Металлические фермы</a>
+        <a href="#usilenie" data-usluga="usilenie">Усиление существующих конструкций</a>
+        <a href="#naves" data-usluga="naves">Навесы</a>
+        <a href="#zabor" data-usluga="zabor">Заборы и ограждения</a></div>
+      <div><a class="foot__title" href="#proekty">Наши проекты</a>
+        <a href="#proekty">Каталог объектов</a></div>
+      <div><a class="foot__title" href="#raschet">Калькуляторы</a>
+        <a href="#raschet" data-calc="zdanie">Расчёт стоимости строительства здания</a>
+        <a href="#raschet" data-calc="metall">Расчёт стоимости металлоконструкций</a>
+        <a href="#raschet" data-calc="naves">Расчёт стоимости навеса</a>
+        <a href="#raschet" data-calc="zabor">Расчёт стоимости забора</a></div>
+      <div><a class="foot__title" href="#kompaniya">О компании</a>
+        <a href="#kompaniya">О нас</a>
+        <a href="#" data-soon>Производство и оборудование</a>
+        <a href="#" data-soon>Команда</a>
+        <a href="#" data-soon>Сертификаты и документы</a></div>
+      <div><span class="foot__title">Полезное</span>
+        <a href="#" data-soon>Статьи</a>
+        <a href="#" data-soon>Часто задаваемые вопросы</a></div>
+    </nav>
+    <div class="foot__end"><span class="logo"><svg class="logo__mark" viewBox="241 104 365 146" aria-hidden="true"><path fill="#f7dc0f" d="M241 155l40 25v70h-40zM252 150l167-46v32l-131 31zM606 155l-40 25v70h40zM596 150l-167-46v32l131 31z"/><path fill="#b9bcbf" d="M292 180l127-32v20l-99 26v56h-28zM328 203l91-24v19l-65 16v36h-26zM556 180l-127-32v20l99 26v56h28zM520 203l-91-24v19l65 16v36h26z"/></svg><span>СтройМеталлДон</span></span><a href="#" data-soon>Политика конфиденциальности</a><span>© 2026 СтройМеталлДон</span></div>
+  </div>
+</footer>
+
+<!-- Окно заявки, открывается кнопкой «Обсудить ваш проект» -->
+<dialog class="modal" id="zayavka-okno" aria-labelledby="modal-title">
+  <button class="close" type="button" aria-label="Закрыть" data-close><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+  <h2 id="modal-title">Обсудить ваш проект</h2>
+  <p class="modal__calc" data-calc-summary hidden></p>
+  <form id="form-modal" novalidate data-form>
+    <div class="form" data-fields>
+      <label>Имя<input type="text" name="name" autocomplete="name"></label>
+      <label>Название организации<input type="text" name="org" autocomplete="organization"></label>
+      <label>Телефон<input type="tel" name="phone" autocomplete="tel" inputmode="tel" required aria-describedby="form-modal-err"></label>
+      <label>Электронная почта<input type="email" name="email" autocomplete="email" aria-describedby="form-modal-err"></label>
+      <label class="form__wide">Где будет объект<input type="text" name="place" autocomplete="off"></label>
+      <label class="form__wide">Дополнительные пожелания<textarea name="message" rows="3"></textarea></label>
+      <div class="files form__wide" data-files><label class="files__add"><input type="file" multiple accept=".pdf,.dwg,.dxf,.xlsx,.docx,.zip"><span>Прикрепить чертежи или ТЗ</span></label><small>PDF, DWG, DXF, XLSX, DOCX, ZIP до 20 МБ</small><p class="form__error" data-files-note role="alert"></p><ul></ul></div>
+      <input class="form__trap" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <label class="check form__wide"><input type="checkbox" name="agree" required><span>Даю <a href="#" data-soon>согласие на обработку персональных данных</a>, с <a href="#" data-soon>политикой</a> ознакомлен</span></label>
+      <p class="form__error form__wide" id="form-modal-err" role="alert" hidden></p>
+      <button class="btn form__wide" type="submit">Получить коммерческое предложение</button>
+    </div>
+    <div class="form__done" tabindex="-1" role="status" hidden><p>Форма работает. На готовом сайте заявка придёт вам в Telegram в таком виде:</p><pre data-preview></pre><button class="btn btn--line" type="button" data-again>Заполнить ещё раз</button></div>
+  </form>
+</dialog>
+
+<!-- Окно услуги: содержимое подставляется из js/uslugi.js -->
+<dialog class="modal modal--wide" id="usluga" aria-labelledby="usluga-title">
+  <button class="close" type="button" aria-label="Закрыть" data-close><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+  <img class="modal__img" src="data:," width="960" height="640" alt="">
+  <div class="modal__body">
+    <h2 id="usluga-title"></h2>
+    <p data-text></p>
+    <p>Можно посчитать предварительную стоимость сразу или прислать чертежи, если проект уже есть.</p>
+    <div class="modal__go"><button class="btn" type="button" data-count-usluga>Рассчитать стоимость</button><button class="btn btn--line" type="button" data-ask-usluga>Обсудить проект</button></div>
+  </div>
+</dialog>
+
+<!-- Окно проекта -->
+<dialog class="modal modal--wide" id="proekt" aria-labelledby="proekt-title">
+  <button class="close" type="button" aria-label="Закрыть" data-close><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+  <button class="modal__zoom" type="button" data-zoom aria-label="Открыть фото на весь экран"><img class="modal__img" src="data:," width="960" height="640" alt=""></button>
+  <div class="modal__body">
+    <h2 id="proekt-title"></h2>
+    <dl class="passport">
+      <div><dt>Назначение</dt><dd data-purpose></dd></div>
+      <div><dt>Местоположение</dt><dd>уточняется</dd></div>
+      <div><dt>Площадь</dt><dd>уточняется</dd></div>
+      <div><dt>Габариты</dt><dd>уточняется</dd></div>
+      <div><dt>Тоннаж металла</dt><dd>уточняется</dd></div>
+      <div><dt>Срок работ</dt><dd>уточняется</dd></div>
+      <div><dt>Выполненные работы</dt><dd>уточняется</dd></div>
+      <div><dt>Технические решения</dt><dd>уточняется</dd></div>
+    </dl>
+    <div class="modal__cta"><h3>Хотите построить аналогичный объект?</h3><p>Оставьте заявку, и мы подготовим предварительный расчёт стоимости строительства с учётом ваших требований.</p><button class="btn" type="button" data-count-proekt>Рассчитать похожий проект</button></div>
+  </div>
+</dialog>
+
+<!-- Фото на весь экран -->
+<dialog class="photo" id="foto" aria-label="Фото проекта">
+  <button class="close" type="button" aria-label="Закрыть" data-close><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+  <img src="data:," alt="">
+</dialog>
+
+<p class="toast" role="status" data-toast></p>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
